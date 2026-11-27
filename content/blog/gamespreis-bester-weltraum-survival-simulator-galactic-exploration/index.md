@@ -14,4 +14,4 @@ image: "cover.png"
 
 Nach einem verhängnisvollen Meteoriteneinschlag musst du in „Galactic Exploration“ dein autonomes Raumschiff reparieren. Mit 15 Jahren hat der Entwickler eine beeindruckende 2D-Weltraum-Überlebenssimulation geschaffen, die durch ihre komplexe Story, die atmosphärische Grafik und die gelungenen Rauminteraktionen besticht. Die Jury war von dem „Among Us“-ähnlichen Feeling und der aufwendigen Programmierung begeistert. Ein Spiel, das uns die Weiten des Weltraums und die Herausforderungen des Überlebens spüren lässt!
 
-(scratch: 1144525813)
+{{< scratch-embed id="1144525813" >}}

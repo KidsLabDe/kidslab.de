@@ -11,4 +11,4 @@ image: "cover.png"
 
 Mit nur 7 Jahren hat dieser junge Entwickler gemeinsam mit seinem Vater ein beeindruckendes Weltraumabenteuer geschaffen. „Raumschiff gegen Asteroiden“ überzeugt durch fehlerfreie Programmierung, atemberaubende Soundeffekte und eine intuitive Steuerung. Die Jury war besonders von der ausgereiften Umsetzung und den „hammermäßigen Sounds“ (alle selbst produziert) begeistert. Dieses Spiel beweist, dass großartige Ideen keine Altersgrenzen kennen und gemeinsames Programmieren Generationen verbinden kann!
 
-(scratch: 1142074011)
+{{< scratch-embed id="1142074011" >}}

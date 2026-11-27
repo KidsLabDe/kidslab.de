@@ -25,6 +25,5 @@ Dominik hat mit „Pape World“ bewiesen, dass manchmal weniger mehr ist. Mit k
 
 Herzlichen Glückwunsch zum wohlverdienten zweiten Platz, Dominik! Wir sind gespannt, was du als Nächstes zauberst!
 
-(scratch: 1120735173)
-
+{{< scratch-embed id="1120735173" >}}
 {{< youtube fQPnXP25hnQ >}}

@@ -23,8 +23,7 @@ Wisst ihr übrigens, wann die beiden ihr Spiel eingereicht haben? Um 23:16 Uhr �
 
 Herzlichen Glückwunsch an Yann und Ben für dieses rundum gelungene Spiel, das uns alle begeistert hat! Ihr habt den ersten Platz mehr als verdient!
 
-(scratch: 1144545468)
-
+{{< scratch-embed id="1144545468" >}}
 GamesPreis 2025: Platz : Katz und Maus
 
 {{< youtube 1Qvf3G1bxbo >}}

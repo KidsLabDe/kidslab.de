@@ -14,4 +14,4 @@ image: "cover.png"
 
 Mit viel Humor und Spielwitz bringt „Elfmeter Survival“ frischen Wind ins Fußballgenre. Der 10-jährige Entwickler hat ein Spiel geschaffen, bei dem nicht nur die präzise Schussrichtung, sondern auch der Umgang mit einem wunderbar schlecht gelaunten Torwart entscheidend ist. 8 Tore zum Sieg, 5 gehaltene Schüsse bedeuten Niederlage – einfache Regeln, maximaler Spielspaß! Die Jury war besonders von den witzigen Dialogen begeistert, die dieses Spiel zu einem echten Hingucker machen.
 
-(scratch: 1144146453)
+{{< scratch-embed id="1144146453" >}}

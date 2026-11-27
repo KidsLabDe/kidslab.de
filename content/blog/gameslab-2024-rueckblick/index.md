@@ -28,54 +28,49 @@ Die sichtlich stolzen Gewinner freuten sich über ihre Pokale und die von AUFWIN
 
 ## Platz 1 – Gravity Glide
 
-<iframe loading="lazy" src="(scratch: 971388807)embed" allowtransparency="true" width="485" height="402" frameborder="0" scrolling="no" allowfullscreen></iframe>
+{{< scratch-embed id="971388807" >}}
 
-(scratch: 971388807)
+[Projekt auf Scratch ansehen](https://scratch.mit.edu/projects/971388807/)
 
 ## Platz 2 – Water Facility
 
-<iframe loading="lazy" src="(scratch: 966666194)embed" allowtransparency="true" width="485" height="402" frameborder="0" scrolling="no" allowfullscreen></iframe>
+{{< scratch-embed id="966666194" >}}
 
-(scratch: 966666194)
+[Projekt auf Scratch ansehen](https://scratch.mit.edu/projects/966666194/)
 
 ## Platz 3 – Immersion 2009
 
-<iframe loading="lazy" src="(scratch: 964668818)embed" allowtransparency="true" width="485" height="402" frameborder="0" scrolling="no" allowfullscreen></iframe>
+{{< scratch-embed id="964668818" >}}
 
-(scratch: 964668818)
+[Projekt auf Scratch ansehen](https://scratch.mit.edu/projects/964668818/)
 
 ## Kategorie-Gewinner
 
 ### Kategorie Health – Legend of Apples
 
-(scratch: 957960718)
+[Projekt auf Scratch ansehen](https://scratch.mit.edu/projects/957960718/)
 
-<iframe loading="lazy" src="(scratch: 957960718)embed" allowtransparency="true" width="485" height="402" frameborder="0" scrolling="no" allowfullscreen></iframe>
+{{< scratch-embed id="957960718" >}}
 
 ### Kategorie Knickers Only – Taxi in Paris
 
-(scratch: 964387808)
+[Projekt auf Scratch ansehen](https://scratch.mit.edu/projects/964387808/)
 
-<iframe loading="lazy" src="(scratch: 964387808)embed" allowtransparency="true" width="485" height="402" frameborder="0" scrolling="no" allowfullscreen></iframe>
+{{< scratch-embed id="964387808" >}}
 
 ### Kategorie Mix – Schattenbrecher
 
-(scratch: 971395834)
+[Projekt auf Scratch ansehen](https://scratch.mit.edu/projects/971395834/)
 
-<iframe loading="lazy" src="(scratch: 971395834)embed" allowtransparency="true" width="485" height="402" frameborder="0" scrolling="no" allowfullscreen></iframe>
+{{< scratch-embed id="971395834" >}}
 
 ### Kategorie Fun – Die große Igelfütterung
 
-<iframe loading="lazy" src="(scratch: 970859947)embed" allowtransparency="true" width="485" height="402" frameborder="0" scrolling="no" allowfullscreen></iframe>
+{{< scratch-embed id="970859947" >}}
 
 ### Kategorie 8-Bit – The BeeGame
 
-<figure >
-(scratch: 971662940)embed
-
-</figure>
-
-<iframe loading="lazy" src="(scratch: 971662940)embed" allowtransparency="true" width="485" height="402" frameborder="0" scrolling="no" allowfullscreen></iframe>
+{{< scratch-embed id="971662940" >}}
 
 ## Danke, Danke, Danke!
 

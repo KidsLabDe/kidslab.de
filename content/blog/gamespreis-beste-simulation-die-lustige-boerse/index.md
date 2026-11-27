@@ -14,4 +14,4 @@ image: "cover.png"
 
 „Die lustige Börse“ macht Finanzhandel zum spannenden Abenteuer! Mit dynamischen Aktienkursen, die sich alle drei Sekunden ändern, hat der 15-jährige Entwickler eine fesselnde Wirtschaftssimulation geschaffen. Die Jury lobt die aufwendig gestaltete Grafik, die cleveren Einstellungsmöglichkeiten und das versteckte Easter Egg. Mit einer Programmierkompetenz von beeindruckenden 4 Punkten beweist dieses Spiel: Börsenhandel kann nicht nur lehrreich, sondern auch richtig unterhaltsam sein!
 
-(scratch: 1139914212)
+{{< scratch-embed id="1139914212" >}}

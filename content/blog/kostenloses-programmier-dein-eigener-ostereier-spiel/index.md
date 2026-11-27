@@ -29,7 +29,7 @@ Wenn es Fragen oder Probleme gibt, meldet Euch gerne bei mir: (mailto:Gregor.wal
 
 
 
-Das fertige Spiel findest Du hier: (scratch: 384292216)
+Das fertige Spiel findest Du hier: [Ostereier-Spiel auf Scratch](https://scratch.mit.edu/projects/384292216/)
 
 
 

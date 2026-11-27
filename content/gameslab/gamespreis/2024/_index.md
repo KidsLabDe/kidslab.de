@@ -12,12 +12,12 @@ aliases:
 
 ## 1. Platz "Graviti Glide"
 
-(scratch: 1144525813)
+{{< scratch-embed id="971388807" >}}
 
 ## 2. Platz "Water Facility"
 
-(scratch: 966666194)
+{{< scratch-embed id="966666194" >}}
 
 ## 3. Platz "Immersion 2009"
 
-(scratch: 964668818)
+{{< scratch-embed id="964668818" >}}

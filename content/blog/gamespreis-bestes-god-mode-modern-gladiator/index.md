@@ -14,4 +14,4 @@ image: "cover.png"
 
 Vergiss Schwerter – in „Modern Gladiator“ zählt nur Feuerkraft! Dieser 14-jährige Entwickler hat einen packenden rundenbasierten Shooter erschaffen, in dem du als moderner Gladiator gegen Wellen von Gegnern kämpfst. Die Jury lobt besonders die solide Umsetzung der Grafiken und das clever implementierte Upgrade-System. Dieses Spiel beweist: Wer überleben will, braucht nicht nur schnelle Reflexe, sondern auch strategisches Denken. Bist du bereit für die Arena?
 
-(scratch: 1133725612)
+{{< scratch-embed id="1133725612" >}}

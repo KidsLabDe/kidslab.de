@@ -3,6 +3,8 @@ title: KidsLab Schaufenster
 type: schaufenster
 layout: schaufenster
 duration: 7000
+sitemap:
+  disable: true
 sidebar:
   exclude: true
 

@@ -14,4 +14,4 @@ image: "cover.png"
 
 „Quest RPG“ entführt uns in eine nostalgische Spielwelt, die an die goldene Ära von Zelda und Pokémon erinnert. Der 16-jährige Entwickler beeindruckt mit ausgefeilter Spielmechanik, charmanten Charakteren und einer Geschichte, die zum Erkunden einlädt. Die Jury war besonders von der technisch anspruchsvollen Programmierung und dem stimmigen Gesamtkonzept begeistert. Auch wenn es sich noch um einen Prototypen handelt – dieses RPG verspricht schon jetzt ein entspanntes und gleichzeitig tiefgründiges Spielerlebnis!
 
-(scratch: 1144423406)
+{{< scratch-embed id="1144423406" >}}

@@ -1,10 +1,15 @@
 {{- $file := .Get "file" -}}
 {{- $name := .Get "name" | default (path.Base ($file | default "")) -}}
 {{- $size := .Get "size" -}}
+{{- /* Page Resource auflösen, damit der Link auch auf Übersetzungen (/en/...) stimmt */ -}}
+{{- $href := $file -}}
+{{- with .Page.Resources.Get $file -}}
+  {{- $href = .RelPermalink -}}
+{{- end -}}
 
 {{- if $file -}}
 <a
-  href="{{ $file }}"
+  href="{{ $href }}"
   download
   class="kidslab-download"
   style="

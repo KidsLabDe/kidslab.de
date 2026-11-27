@@ -14,4 +14,4 @@ image: "cover.png"
 
 Freiheit und Kreativität sind die Stärken von „Chaos Lab“. Dieses von einem 12-jährigen entwickelte Sandboxspiel lässt Spieler in verschiedene Welten reisen – von einer Bar bis zum verlassenen Hotelzimmer. Die Möglichkeit, NPCs zu spawnen und eigene Geschichten zu erfinden, sowie der herausfordernde Arena-Modus bieten grenzenlose Spielmöglichkeiten. Die Jury würdigt besonders die Vielfalt an Items und Waffen, die dieses Spiel zu einem wahren Spielplatz der Fantasie machen!
 
-(scratch: 1142540378)
+{{< scratch-embed id="1142540378" >}}

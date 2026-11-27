@@ -14,4 +14,4 @@ image: "cover.png"
 
 Wer ist der Täter? In „The Hidden Truth“ schlüpfst du in die Rolle eines Detektivs, der durch clevere Verhöre den Schuldigen finden muss. Die Jury war begeistert von der Mischung aus selbstgemalten und fotografierten Elementen, die teilweise sogar Orte aus Augsburg zeigen. Mit 12 Jahren hat die Entwicklerin eine interaktive Graphic Novel geschaffen, die durch ihre Kriminalgeschichte fesselt und mit überraschenden Wendungen aufwartet. Ein Spiel, das beweist: Gute Geschichten brauchen mehr als nur schöne Bilder!
 
-(scratch: 1134452705)
+{{< scratch-embed id="1134452705" >}}
