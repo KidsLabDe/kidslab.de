@@ -28,4 +28,4 @@ You can **select the 50% discount directly when booking** — just click the mat
 You don't need to prove or justify anything. Digital education shouldn't have barriers.
 {{< /callout >}}
 
-{{< button href="/kurse" >}}To the courses{{< /button >}}
+{{< button href="/kurse/" >}}To the courses{{< /button >}}

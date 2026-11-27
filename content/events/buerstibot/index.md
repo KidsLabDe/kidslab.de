@@ -37,7 +37,7 @@ Für alle ab ca. 7 Jahren — Kinder, Jugendliche und Erwachsene. Keine Vorkennt
 
 Eine ausführliche Schritt-für-Schritt-Anleitung findest du hier:
 
-{{< button href="/blog/buerstibot-die-anleitung" >}}BürstiBot-Bauanleitung ansehen{{< /button >}}
+{{< button href="/blog/buerstibot-die-anleitung/" >}}BürstiBot-Bauanleitung ansehen{{< /button >}}
 
 ## Wann ist die Station zugänglich?
 

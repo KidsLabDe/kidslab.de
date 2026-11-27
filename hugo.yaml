@@ -94,13 +94,13 @@ languages:
     menu:
       main:
         - name: Kurse
-          pageRef: /kurse
+          pageRef: /kurse/
           weight: 1
         - name: Für Schulen
-          pageRef: /schulen
+          pageRef: /schulen/
           weight: 2
         - name: Kontakt & Anfahrt
-          pageRef: /ueber-kidslab/kontakt
+          pageRef: /ueber-kidslab/kontakt/
           weight: 3
         - name: Suche
           weight: 4
@@ -132,13 +132,13 @@ languages:
     menu:
       main:
         - name: Courses
-          pageRef: /kurse
+          pageRef: /kurse/
           weight: 1
         - name: For Schools
-          pageRef: /schulen
+          pageRef: /schulen/
           weight: 2
         - name: Contact
-          pageRef: /ueber-kidslab/kontakt
+          pageRef: /ueber-kidslab/kontakt/
           weight: 3
         - name: Search
           weight: 4

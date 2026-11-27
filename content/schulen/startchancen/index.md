@@ -109,14 +109,14 @@ KidsLab ist eine gemeinnützige Organisation aus Augsburg, die seit Jahren Codin
 Wir kommen direkt an eure Schule — mit allem Equipment, das ihr braucht. Kein Aufwand für die Lehrkraft, keine Anschaffungskosten.
 
 {{< cards >}}
-{{< card link="/schulen/roboter-maus" title="Roboter-Maus" subtitle="Ab Klasse 1 – Programmieren ohne Bildschirm, 2–4 Stunden" emoji="🐭" >}}
-{{< card link="/schulen/scratchjr" title="ScratchJr & OctoStudio" subtitle="Ab Klasse 1 – Interaktive Geschichten und Spiele, 2–4 Stunden" emoji="🐱" >}}
-{{< card link="/schulen/lego-robotik" title="LEGO Robotik (Spike Prime)" subtitle="Ab Klasse 3 – Roboter bauen und programmieren, ab 2 Stunden" emoji="🦾" >}}
-{{< card link="/schulen/gameslab-workshop" title="GamesLab" subtitle="Ab Klasse 5 – Eigene Spiele mit Scratch entwickeln, ab 3 Stunden" emoji="🎮" >}}
-{{< card link="/schulen/3d-druck" title="3D-Druck & CAD" subtitle="Ab Klasse 3 – Vom Design zum Objekt mit TinkerCAD, ab 3 Stunden" emoji="🖨️" >}}
-{{< card link="/schulen/ki-robolehrer" title="KI: Robolehrer an die Macht?" subtitle="Ab Klasse 7 – KI-Ethik per Rollenspiel, kostenfrei!" emoji="🤖" >}}
-{{< card link="/schulen/ki-fuer-lehrkraefte" title="KI für Lehrkräfte" subtitle="Fortbildung – Praxisnah & rechtssicher" emoji="🧑‍🏫" >}}
-{{< card link="/schulen/makerspace" title="MakerSpace in der Schule" subtitle="Projekttag & Beratung – 3D-Druck, Robotik & Coding" emoji="🔧" >}}
+{{< card link="/schulen/roboter-maus/" title="Roboter-Maus" subtitle="Ab Klasse 1 – Programmieren ohne Bildschirm, 2–4 Stunden" emoji="🐭" >}}
+{{< card link="/schulen/scratchjr/" title="ScratchJr & OctoStudio" subtitle="Ab Klasse 1 – Interaktive Geschichten und Spiele, 2–4 Stunden" emoji="🐱" >}}
+{{< card link="/schulen/lego-robotik/" title="LEGO Robotik (Spike Prime)" subtitle="Ab Klasse 3 – Roboter bauen und programmieren, ab 2 Stunden" emoji="🦾" >}}
+{{< card link="/schulen/gameslab-workshop/" title="GamesLab" subtitle="Ab Klasse 5 – Eigene Spiele mit Scratch entwickeln, ab 3 Stunden" emoji="🎮" >}}
+{{< card link="/schulen/3d-druck/" title="3D-Druck & CAD" subtitle="Ab Klasse 3 – Vom Design zum Objekt mit TinkerCAD, ab 3 Stunden" emoji="🖨️" >}}
+{{< card link="/schulen/ki-robolehrer/" title="KI: Robolehrer an die Macht?" subtitle="Ab Klasse 7 – KI-Ethik per Rollenspiel, kostenfrei!" emoji="🤖" >}}
+{{< card link="/schulen/ki-fuer-lehrkraefte/" title="KI für Lehrkräfte" subtitle="Fortbildung – Praxisnah & rechtssicher" emoji="🧑‍🏫" >}}
+{{< card link="/schulen/makerspace/" title="MakerSpace in der Schule" subtitle="Projekttag & Beratung – 3D-Druck, Robotik & Coding" emoji="🔧" >}}
 {{< /cards >}}
 
 Alle Workshops werden von unseren Mentoren durchgeführt. Die Lehrkraft muss keine Vorkenntnisse mitbringen und kann die Stunde als Begleitung oder Pause nutzen.

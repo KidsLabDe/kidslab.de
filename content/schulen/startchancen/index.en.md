@@ -109,14 +109,14 @@ KidsLab is a nonprofit organisation from Augsburg that has been running coding a
 We come right to your school — with all the equipment you need. No effort for the teacher, no purchase costs.
 
 {{< cards >}}
-{{< card link="/schulen/roboter-maus" title="Robot Mouse" subtitle="From grade 1 – coding without a screen, 2–4 hours" emoji="🐭" >}}
-{{< card link="/schulen/scratchjr" title="ScratchJr & OctoStudio" subtitle="From grade 1 – interactive stories and games, 2–4 hours" emoji="🐱" >}}
-{{< card link="/schulen/lego-robotik" title="LEGO Robotics (Spike Prime)" subtitle="From grade 3 – build and program robots, from 2 hours" emoji="🦾" >}}
-{{< card link="/schulen/gameslab-workshop" title="GamesLab" subtitle="From grade 5 – develop your own games with Scratch, from 3 hours" emoji="🎮" >}}
-{{< card link="/schulen/3d-druck" title="3D Printing & CAD" subtitle="From grade 3 – from design to object with TinkerCAD, from 3 hours" emoji="🖨️" >}}
-{{< card link="/schulen/ki-robolehrer" title="AI: Robot Teachers Take Over?" subtitle="From grade 7 – AI ethics through role-play, free!" emoji="🤖" >}}
-{{< card link="/schulen/ki-fuer-lehrkraefte" title="AI for Teachers" subtitle="Training – hands-on & legally sound" emoji="🧑‍🏫" >}}
-{{< card link="/schulen/makerspace" title="MakerSpace at School" subtitle="Project day & consulting – 3D printing, robotics & coding" emoji="🔧" >}}
+{{< card link="/schulen/roboter-maus/" title="Robot Mouse" subtitle="From grade 1 – coding without a screen, 2–4 hours" emoji="🐭" >}}
+{{< card link="/schulen/scratchjr/" title="ScratchJr & OctoStudio" subtitle="From grade 1 – interactive stories and games, 2–4 hours" emoji="🐱" >}}
+{{< card link="/schulen/lego-robotik/" title="LEGO Robotics (Spike Prime)" subtitle="From grade 3 – build and program robots, from 2 hours" emoji="🦾" >}}
+{{< card link="/schulen/gameslab-workshop/" title="GamesLab" subtitle="From grade 5 – develop your own games with Scratch, from 3 hours" emoji="🎮" >}}
+{{< card link="/schulen/3d-druck/" title="3D Printing & CAD" subtitle="From grade 3 – from design to object with TinkerCAD, from 3 hours" emoji="🖨️" >}}
+{{< card link="/schulen/ki-robolehrer/" title="AI: Robot Teachers Take Over?" subtitle="From grade 7 – AI ethics through role-play, free!" emoji="🤖" >}}
+{{< card link="/schulen/ki-fuer-lehrkraefte/" title="AI for Teachers" subtitle="Training – hands-on & legally sound" emoji="🧑‍🏫" >}}
+{{< card link="/schulen/makerspace/" title="MakerSpace at School" subtitle="Project day & consulting – 3D printing, robotics & coding" emoji="🔧" >}}
 {{< /cards >}}
 
 All workshops are run by our mentors. Teachers need no prior knowledge and can use the lesson as supervision time or a break.

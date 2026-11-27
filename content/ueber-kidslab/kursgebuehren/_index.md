@@ -28,4 +28,4 @@ Die 50%-Ermäßigung kannst du **direkt beim Buchen selbst auswählen** — einf
 Du musst nichts nachweisen und nichts begründen. Digitale Bildung sollte keine Hürden kennen.
 {{< /callout >}}
 
-{{< button href="/kurse" >}}Zu den Kursen{{< /button >}}
+{{< button href="/kurse/" >}}Zu den Kursen{{< /button >}}

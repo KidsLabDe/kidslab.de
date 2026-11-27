@@ -32,13 +32,13 @@ Unsere TinkerCAD-Tutorials auf YouTube — Schritt für Schritt erklärt:
 Vom einfachen Namensschild bis zum kompletten Schachspiel — unsere Anleitungen zum Selbermachen:
 
 {{< cards >}}
-{{< card link="/selber-machen/tinkercad-3d-design/namensschild" title="Namensschild" subtitle="Einfach — ab 9 Jahre, 1 Stunde" >}}
-{{< card link="/selber-machen/tinkercad-3d-design/tinkercad-namensschild" title="3D-Namensschild (mit Lernkarte)" subtitle="Einfach — ab 9 Jahre, 1 Stunde" >}}
-{{< card link="/selber-machen/tinkercad-3d-design/dein-pokal-designen" title="Pokal designen" subtitle="Einfach — ab 9 Jahre, 1 Stunde" >}}
-{{< card link="/selber-machen/tinkercad-3d-design/tinkercad-wurfel-challenge" title="Würfel-Challenge" subtitle="Mittel — ab 9 Jahre, 1 Stunde" >}}
-{{< card link="/selber-machen/tinkercad-3d-design/lustiger-zahnburstenhalter" title="Zahnbürstenhalter" subtitle="Mittel — ab 9 Jahre, 1 Stunde" >}}
-{{< card link="/selber-machen/tinkercad-3d-design/schachspiel" title="Schachspiel designen" subtitle="Mittel — ab 12 Jahre" >}}
-{{< card link="/selber-machen/tinkercad-3d-design/spardose" title="Spardose" subtitle="Mittel — ab 9 Jahre" >}}
+{{< card link="/selber-machen/tinkercad-3d-design/namensschild/" title="Namensschild" subtitle="Einfach — ab 9 Jahre, 1 Stunde" >}}
+{{< card link="/selber-machen/tinkercad-3d-design/tinkercad-namensschild/" title="3D-Namensschild (mit Lernkarte)" subtitle="Einfach — ab 9 Jahre, 1 Stunde" >}}
+{{< card link="/selber-machen/tinkercad-3d-design/dein-pokal-designen/" title="Pokal designen" subtitle="Einfach — ab 9 Jahre, 1 Stunde" >}}
+{{< card link="/selber-machen/tinkercad-3d-design/tinkercad-wurfel-challenge/" title="Würfel-Challenge" subtitle="Mittel — ab 9 Jahre, 1 Stunde" >}}
+{{< card link="/selber-machen/tinkercad-3d-design/lustiger-zahnburstenhalter/" title="Zahnbürstenhalter" subtitle="Mittel — ab 9 Jahre, 1 Stunde" >}}
+{{< card link="/selber-machen/tinkercad-3d-design/schachspiel/" title="Schachspiel designen" subtitle="Mittel — ab 12 Jahre" >}}
+{{< card link="/selber-machen/tinkercad-3d-design/spardose/" title="Spardose" subtitle="Mittel — ab 9 Jahre" >}}
 {{< /cards >}}
 
 ## Beispiele von Kindern
@@ -70,8 +70,8 @@ Hier einige coole Designs, die Kinder mit TinkerCAD erstellt und mit dem 3D-Druc
 TinkerCAD eignet sich hervorragend für den Einsatz im Unterricht. Lehrkräfte können Klassen anlegen und alle Entwürfe der Schüler einsehen. Die Kinder erhalten einen Klassencode und können auch nach dem Workshop zuhause weiterarbeiten.
 
 {{< cards >}}
-{{< card link="/blog/einsatz-von-tinkercad-und-3d-druck-im-unterricht" title="TinkerCAD im Unterricht" subtitle="Tipps, Materialien & Ressourcen für Lehrkräfte" >}}
-{{< card link="/schulen/3d-druck" title="3D-Druck Workshop buchen" subtitle="Workshops für Schulklassen ab Klasse 3" >}}
+{{< card link="/blog/einsatz-von-tinkercad-und-3d-druck-im-unterricht/" title="TinkerCAD im Unterricht" subtitle="Tipps, Materialien & Ressourcen für Lehrkräfte" >}}
+{{< card link="/schulen/3d-druck/" title="3D-Druck Workshop buchen" subtitle="Workshops für Schulklassen ab Klasse 3" >}}
 {{< /cards >}}
 
 {{< newsletter title="TinkerCAD-Tipps & neue Workshops" text="Neue Tutorials, Workshop-Termine und 3D-Druck-Projekte — direkt per E-Mail." >}}

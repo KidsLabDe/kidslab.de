@@ -37,7 +37,7 @@ For everyone from about age 7 — kids, teenagers, and adults. No prior knowledg
 
 You'll find a detailed step-by-step guide here:
 
-{{< button href="/blog/buerstibot-die-anleitung" >}}View the BürstiBot build guide{{< /button >}}
+{{< button href="/blog/buerstibot-die-anleitung/" >}}View the BürstiBot build guide{{< /button >}}
 
 ## When is the station open?
 
