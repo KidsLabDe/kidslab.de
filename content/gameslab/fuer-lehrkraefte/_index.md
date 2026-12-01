@@ -4,86 +4,63 @@ linkTitle: Für Lehrkräfte
 weight: 99
 ---
 
-> IT-Unterricht, der begeistert — statt PowerPoint-Präsentationen über "Was ist ein Algorithmus?".
+> IT-Unterricht, der begeistert – statt PowerPoint über „Was ist ein Algorithmus?".
 
-Sie wollen Ihren Schülerinnen und Schülern zeigen, was mit Programmieren wirklich möglich ist? Wir haben alles, was Sie dafür brauchen: Workshops, Materialien, Plattform, Schulungen. Und das Beste: **kostenlos**.
-
-{{< callout type="info" title="Jetzt mitmachen!" >}}
-Melden Sie sich — wir bringen das GamesLab an Ihre Schule. Egal ob Mittelschule, Realschule oder Gymnasium, Klasse 5 bis 13.
-
-**Kontakt:** [gregor@kidslab.de](mailto:gregor@kidslab.de)
-{{< /callout >}}
-
-## Was wir Ihnen bieten
-
-{{< cards >}}
-  {{< card link="/gameslab/" title="Kostenloser Workshop" subtitle="Ein ganzer Schulvormittag Game Design & Programmierung mit Scratch — wir kommen zu Ihnen oder Sie kommen zu uns" >}}
-  {{< card link="/gameslab/gameslab-handbuch/" title="Handbücher" subtitle="Didaktisches Lehrkräfte-Handbuch + Schüler-Handbuch als PDF, eBook und Word — zum Weiterarbeiten im Unterricht" >}}
-  {{< card link="/gameslab/studio/" title="GamesLab Studio" subtitle="Kostenlose Online-Plattform mit Emoji-Login, Challenges, XP-System — Schüler arbeiten eigenständig weiter" >}}
-{{< /cards >}}
-
-## Das Komplettpaket für Ihren Unterricht
-
-### 1. Workshop an Ihrer Schule
-
-Wir kommen mit unserem Team und allem Equipment zu Ihnen. Ein GamesLab-Workshop dauert einen Schulvormittag (ca. 3–4 Stunden). Die Schüler:innen lernen:
-
-- **Game Design** — Was macht ein gutes Spiel aus? Storytelling, Spielmechanik, Leveldesign
-- **Programmieren mit Scratch** — Visuell, browserbasiert, keine Installation nötig
-- **Teamarbeit** — In kleinen Teams entstehen spielbare Prototypen
-
-Am Ende des Tages hat jedes Team ein eigenes Spiel — und die Erfahrung, dass Programmieren nichts mit Langeweile zu tun hat.
-
-### 2. Handbücher für Unterricht und Nachbereitung
-
-Unser didaktisches **Lehrkräfte-Handbuch** bereitet die Workshop-Inhalte für den regulären Unterricht auf. Das **Schüler-Handbuch** unterstützt beim eigenständigen Weiterarbeiten. Beide Handbücher sind **Open Source** (CC BY 4.0) — kopieren, anpassen, weitergeben ausdrücklich erwünscht.
-
-Verfügbar als PDF, eBook (ePUB) und Word:
-
-{{< button href="/gameslab/gameslab-handbuch/" >}}Handbücher herunterladen{{< /button >}}
-
-### 3. GamesLab Studio — die Plattform
-
-Nach dem Workshop können Ihre Schüler:innen auf dem [GamesLab Studio](/gameslab/studio/) eigenständig weiterarbeiten:
-
-- **Emoji-Login** — Kein Passwort, keine E-Mail. 5 Emojis reichen.
-- **Challenges** — Strukturierte Programmieraufgaben mit steigendem Schwierigkeitsgrad
-- **XP & Bestenliste** — Motivation durch Gamification
-- **Klassen verwalten** — Sie behalten den Überblick über Fortschritte
-
-Das Studio ist kostenlos, browserbasiert und DSGVO-konform — keine persönlichen Daten nötig.
-
-### 4. Fortbildungen & Schulungen
-
-Auf Wunsch bieten wir Fortbildungen für Ihr Kollegium an:
-
-- **Scratch im Unterricht** — Einstieg in die visuelle Programmierung
-- **Game Design als Methode** — Spieleentwicklung als Unterrichtsprojekt
-- **GamesLab Studio nutzen** — Plattform einrichten, Klassen anlegen, Challenges zuweisen
-
-## Was Lehrkräfte sagen
-
-Lehrkräfte bewerten das GamesLab mit **4,51 von 5 Punkten**. **72%** planen, die Inhalte in ihren regulären Unterricht zu integrieren.
-
-Die Schüler:innen bewerten mit **4,03 von 5 Punkten** — und **59%** geben an, danach selbst Spiele entwickeln zu wollen.
-
-## Für wen ist das GamesLab?
+Workshop, Handbücher, Plattform und Fortbildung – alles, damit Ihre Schüler:innen erleben, was mit Programmieren möglich ist. **Kostenlos.**
 
 - **Schularten:** Mittelschule, Realschule, Gymnasium, FOS/BOS, Wirtschaftsschule
 - **Klassen:** 5 bis 13
 - **Fächer:** Informatik, IT, Medienbildung, Kunst, Projekttage
-- **Vorkenntnisse:** Keine — weder bei Schüler:innen noch bei Lehrkräften
-- **Kosten:** Keine
+- **Vorkenntnisse:** keine – weder bei Schüler:innen noch bei Lehrkräften
+- **Kosten:** keine
 
-## So geht's los
+{{< button href="mailto:gregor@kidslab.de" text="Jetzt anfragen" />}} Schreiben Sie uns Ihre Schule und Klassenstufe – wir melden uns innerhalb weniger Tage.
 
-{{< callout type="warning" title="In 3 Schritten zum GamesLab" >}}
-**1.** Schreiben Sie uns eine kurze Mail an [gregor@kidslab.de](mailto:gregor@kidslab.de) mit Ihrer Schule, Klassenstufe 
+## Was wir Ihnen bieten
 
-**2.** Wir melden uns innerhalb weniger Tage mit mehr Infos!.
-{{< /callout >}}
+{{< cards >}}
+  {{< card link="/gameslab/" title="Kostenloser Workshop" subtitle="Ein Schulvormittag Game Design und Programmieren mit Scratch – bei Ihnen oder bei uns" emoji="🎮" >}}
+  {{< card link="/gameslab/gameslab-handbuch/" title="Handbücher" subtitle="Lehrkräfte- und Schüler-Handbuch als PDF, eBook und Word – Open Source" emoji="📘" >}}
+  {{< card link="/gameslab/studio/" title="GamesLab Studio" subtitle="Online-Plattform mit Emoji-Login, Challenges und XP – zum Weiterarbeiten" emoji="🕹️" >}}
+{{< /cards >}}
 
-{{< button href="mailto:gregor@kidslab.de" >}}Jetzt anfragen: gregor@kidslab.de{{< /button >}}
+{{< mehr-wissen title="Mehr wissen" >}}
 
----
+{{< bereich title="Der Workshop" emoji="🏫" farbe="orange" >}}
+Wir kommen mit Team und Equipment zu Ihnen. Ein Workshop dauert einen Schulvormittag (ca. 3–4 Stunden):
 
+- **Game Design** – Was macht ein gutes Spiel aus? Storytelling, Spielmechanik, Leveldesign
+- **Programmieren mit Scratch** – visuell, browserbasiert, keine Installation
+- **Teamarbeit** – in kleinen Teams entstehen spielbare Prototypen
+
+Am Ende hat jedes Team ein eigenes Spiel.
+{{< /bereich >}}
+
+{{< bereich title="Handbücher" emoji="📘" farbe="teal" >}}
+Das **Lehrkräfte-Handbuch** bereitet die Workshop-Inhalte für den Unterricht auf, das **Schüler-Handbuch** hilft beim eigenständigen Weiterarbeiten. Beide sind Open Source (CC BY 4.0) – kopieren, anpassen und weitergeben ist ausdrücklich erwünscht.
+
+{{< button href="/gameslab/gameslab-handbuch/" >}}Handbücher herunterladen{{< /button >}}
+{{< /bereich >}}
+
+{{< bereich title="GamesLab Studio" emoji="🕹️" farbe="lila" >}}
+- **Emoji-Login** – kein Passwort, keine E-Mail, 5 Emojis reichen
+- **Challenges** – Programmieraufgaben mit steigendem Schwierigkeitsgrad
+- **XP und Bestenliste** – Motivation durch Gamification
+- **Klassen verwalten** – Sie sehen die Fortschritte
+
+Kostenlos, browserbasiert und DSGVO-konform – keine persönlichen Daten nötig. [Mehr zum Studio](/gameslab/studio/)
+{{< /bereich >}}
+
+{{< bereich title="Fortbildungen" emoji="🧑‍🏫" farbe="blau" >}}
+Auf Wunsch für Ihr Kollegium:
+
+- **Scratch im Unterricht** – Einstieg in die visuelle Programmierung
+- **Game Design als Methode** – Spieleentwicklung als Unterrichtsprojekt
+- **GamesLab Studio nutzen** – Plattform einrichten, Klassen anlegen, Challenges zuweisen
+{{< /bereich >}}
+
+{{< bereich title="Bewertungen" emoji="⭐" farbe="coral" >}}
+Lehrkräfte bewerten das GamesLab mit **4,51 von 5 Punkten**, **72 %** wollen die Inhalte in ihren Unterricht übernehmen. Schüler:innen geben **4,03 von 5 Punkten**, **59 %** wollen danach selbst Spiele entwickeln.
+{{< /bereich >}}
+
+{{< /mehr-wissen >}}

@@ -13,111 +13,85 @@ cascade:
 
 {{< img src="gameslab-logo-quer.png" width="50%" alt="GamesLab Logo" >}}
 
-> Kostenlose Game-Design-Workshops für Schülerinnen und Schüler der Klassen 5 bis 13.
+> Kostenlose Game-Design-Workshops für Schüler:innen der Klassen 5 bis 13.
 
-Seit 2024 veranstalten wir in Augsburg das GamesLab — drei Mal, über 1.500 Schülerinnen und Schüler, alle Schularten. In eintägigen Workshops entwickeln Jugendliche in Teams echte Computerspiele: mit eigenem Code, eigenem Design, eigener Geschichte.
+An einem Schulvormittag entwickeln Jugendliche in Teams echte Computerspiele – mit eigenem Code, eigenem Design, eigener Geschichte. Seit 2024 haben über 1.500 Schüler:innen aller Schularten mitgemacht.
 
-**Keine Vorkenntnisse nötig. Kostenlos.**
+- Klassen 5 bis 13, alle Schularten
+- Ein Schulvormittag, programmiert wird mit Scratch im Browser
+- Keine Vorkenntnisse nötig
+- Kostenlos – inklusive Handbuch und Zugang zum GamesLab Studio
 
----
+{{< button href="mailto:gregor@kidslab.de" text="Klasse anmelden" />}}
 
-## Was passiert in einem Workshop?
-
-Ein GamesLab-Tag dauert einen Schulvormittag. Die Schülerinnen und Schüler kommen als Klasse — und gehen als Spieleentwickler.
-
-Am Vormittag geht es darum, was ein gutes Spiel ausmacht: Game Design, Storytelling, die Frage, warum man ein Spiel eigentlich nochmal spielen will. Dann wird programmiert — mit Scratch, browserbasiert, ohne Installation. In kleinen Teams entstehen in wenigen Stunden erste spielbare Prototypen.
-
-Was dabei passiert, erleben wir jedes Mal neu: Schülerinnen und Schüler, die im normalen Unterricht unauffällig sind, blühen auf. Gruppen, die sich kaum kennen, arbeiten plötzlich konzentriert zusammen. Und am Ende des Tages hat fast jedes Team etwas, das tatsächlich funktioniert — und auf das es stolz sein kann.
-
-{{< img src="075_20231206_bbw_kidslab_stw_em220032-300x225.jpg" width="80%" alt="GamesLab Workshop — Kinder programmieren Spiele" >}}
-
----
+{{< img src="075_20231206_bbw_kidslab_stw_em220032-300x225.jpg" width="80%" alt="GamesLab Workshop – Kinder programmieren Spiele" >}}
 
 ## Der GamesPreis
 
-Am Ende jedes GamesLab steht der **Augsburger GamesPreis**: eine Abendgala, bei der die besten Spiele von einer Jury begutachtet und ausgezeichnet werden.
-
-Schirmherr ist Bayerns Digitalminister Dr. Fabian Mehring — der die Hauptpreise seit 2025 persönlich überreicht. Der GamesPreis ist Ansporn, Abschluss und Beweis zugleich: Was in einem Schultag entstehen kann, ist mehr als ein Schulprojekt.
-
-{{< img src="gamespreis-gewinner.jpg" width="80%" alt="GamesPreis Gewinner auf der Bühne" >}}
+Am Ende jedes GamesLab steht der **Augsburger GamesPreis**: eine Abendgala, bei der eine Jury die besten Spiele auszeichnet. Schirmherr ist Bayerns Digitalminister Dr. Fabian Mehring, der die Hauptpreise seit 2025 persönlich überreicht.
 
 {{< button href="/gameslab/gamespreis/" >}}Alle Gewinner und Spiele anspielen{{< /button >}}
 
----
+{{< mehr-wissen title="Mehr wissen" >}}
 
-## Zahlen aus drei Jahren
+{{< bereich title="Ablauf des Workshops" emoji="🎮" farbe="orange" >}}
+Die Schüler:innen kommen als Klasse – und gehen als Spieleentwickler:innen.
 
+Zuerst geht es darum, was ein gutes Spiel ausmacht: Game Design, Storytelling, warum man ein Spiel nochmal spielen will. Dann wird programmiert – mit Scratch, browserbasiert, ohne Installation. In kleinen Teams entstehen in wenigen Stunden erste spielbare Prototypen.
+
+Was wir jedes Mal erleben: Schüler:innen, die im Unterricht unauffällig sind, blühen auf. Gruppen, die sich kaum kennen, arbeiten konzentriert zusammen. Am Ende hat fast jedes Team etwas, das funktioniert – und auf das es stolz sein kann.
+{{< /bereich >}}
+
+{{< bereich title="Für Schulen" emoji="🏫" farbe="teal" >}}
+Wir kommen zu Ihnen, oder Sie kommen mit Ihrer Klasse zu uns. Teilnehmende Schulen bekommen:
+
+- Einen kostenlosen eintägigen Workshop mit professioneller Betreuung
+- Ein didaktisches Handbuch für die Nachbereitung im Unterricht
+- Zugang zum [GamesLab Studio](/gameslab/studio/) zum Weiterarbeiten
+- Auf Wunsch: Begleitung bei der Unterrichtsintegration
+
+Mehr für Lehrkräfte: [GamesLab für Lehrkräfte](/gameslab/fuer-lehrkraefte/)
+{{< /bereich >}}
+
+{{< bereich title="Zahlen und Bewertungen" emoji="📊" farbe="lila" >}}
 | | 2024 | 2025 | 2026 |
 |---|---|---|---|
 | **Teilnehmende** | ~500 | ~700 | ~500 |
 | **Standorte** | Augsburg | Augsburg, Traunstein | Augsburg + Landkreise |
 
-Insgesamt haben damit mehr als **1.500 Schülerinnen und Schüler** das GamesLab durchlaufen.
-
-Die Bewertungen: **4,03 von 5 Punkten** im Durchschnitt, **83,8 %** positive Bewertungen (4–5 Sterne). **59 %** der Teilnehmenden geben an, danach selbst Spiele entwickeln zu wollen.
-
-Lehrkräfte bewerten das Programm mit **4,51 von 5 Punkten**. 72 % planen, die Inhalte in ihren regulären Unterricht zu integrieren.
+- Schüler:innen bewerten das GamesLab mit **4,03 von 5 Punkten**, **83,8 %** vergeben 4–5 Sterne.
+- **59 %** wollen danach selbst Spiele entwickeln.
+- Lehrkräfte geben **4,51 von 5 Punkten**, 72 % wollen die Inhalte in ihren Unterricht übernehmen.
 
 {{< img src="gamespreis-mentoren.jpg" width="80%" alt="GamesLab Mentoren-Team" >}}
+{{< /bereich >}}
 
----
-
-## GamesLab Studio — die Plattform
+{{< bereich title="GamesLab Studio" emoji="🕹️" farbe="blau" >}}
+Mit dem [GamesLab Studio](/gameslab/studio/) arbeiten Schüler:innen eigenständig weiter: Challenges lösen, XP sammeln, Spiele einreichen. Lehrkräfte behalten den Überblick. Für fleißige Entwickler:innen gibt es echte Belohnungen.
 
 {{< gallery cols="3" >}}
 ![GamesLab App Dashboard](gameslab-app-dashboard.png)
 ![GamesLab App Belohnungen](gameslab-app-belohnungen.png)
 ![GamesLab App Lernen](gameslab-app-lernen.png)
-{{< /gallery >}}
-
-Mit dem [GamesLab Studio](/gameslab/studio/) können Schüler eigenständig weiterarbeiten: Challenges lösen, XP sammeln, Spiele einreichen. Lehrkräfte behalten den Überblick.
-
-{{< button href="/gameslab/studio/" >}}Mehr zum GamesLab Studio{{< /button >}}
-
----
-
-## Für Schulen
-
-Du willst deinen IT-Unterricht aufpeppen — oder deinen Schülerinnen und Schülern zeigen, was mit Programmieren möglich ist?
-
-Wir kommen zu euch, oder ihr kommt zu uns. Teilnehmende Schulen bekommen:
-
-- Einen kostenlosen eintägigen Workshop mit professioneller Betreuung
-- Ein didaktisches Handbuch für die Nachbereitung im Unterricht
-- Zugang zum [GamesLab Studio](/gameslab/studio/) für eigenständiges Weiterarbeiten
-- Auf Wunsch: Begleitung bei der Unterrichtsintegration
-
-{{< button href="mailto:gregor@kidslab.de" >}}Kontakt: gregor@kidslab.de{{< /button >}}
-
----
-
-## GamesLab in deiner Stadt?
-
-Wir wollen das GamesLab wachsen lassen — über Augsburg hinaus, perspektivisch bayernweit.
-
-Wenn du eine Organisation, Schule oder Initiative bist und das GamesLab an deinen Standort bringen willst: Wir haben die Materialien, die Erfahrung und das Konzept. Was wir suchen, sind Partner vor Ort, die ihre Stadt kennen.
-
-{{< button href="mailto:gregor@kidslab.de" >}}Meld dich: gregor@kidslab.de{{< /button >}}
-
-### Belohnungen die motivieren
-
-{{< gallery cols="3" >}}
 ![Infinity Cube](infinity-cube.png)
 ![Pixel-Anhänger](pixl-anhaenger.jpg)
 ![Wackel-Dino](wackel-dino.png)
 {{< /gallery >}}
+{{< /bereich >}}
 
----
+{{< bereich title="GamesLab in Ihrer Stadt" emoji="🗺️" farbe="coral" >}}
+Wir wollen das GamesLab über Augsburg hinaus wachsen lassen, perspektivisch bayernweit. Materialien, Erfahrung und Konzept haben wir – wir suchen Partner vor Ort, die ihre Stadt kennen: Organisationen, Schulen, Initiativen.
 
-## Screenshots & Einblicke
+{{< button href="mailto:gregor@kidslab.de" >}}Melden Sie sich: gregor@kidslab.de{{< /button >}}
 
-{{< gallery cols="2" >}}
+{{< gallery cols="3" >}}
 ![Screenshot der GamesLab-Website](screenshot-gameslab-site.png)
-![GamesLab Workshop — Schüler programmieren Spiele](bildschirmfoto-vom-2026-02-09-17-26-31.png)
+![GamesLab Workshop – Schüler programmieren Spiele](bildschirmfoto-vom-2026-02-09-17-26-31.png)
 ![GamesLab Workshop Übersicht](width_550.png)
 {{< /gallery >}}
+{{< /bereich >}}
 
----
+{{< /mehr-wissen >}}
 
 ## Aktuelles zum GamesLab
 

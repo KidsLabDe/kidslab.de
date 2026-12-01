@@ -3,96 +3,79 @@ title: GamesLab Studio
 weight: 3
 ---
 
-> Die kostenlose Plattform für Scratch im Unterricht — mit Emoji-Login, Challenges und Bestenliste.
+> Die kostenlose Plattform für Scratch im Unterricht – mit Emoji-Login, Challenges und Bestenliste.
 
-Programmieren lernen ist für Kinder oft mit Hürden verbunden: komplizierte Zugänge, fehlende Motivation, kein Feedback. Das **GamesLab Studio** löst genau diese Probleme.
-
-{{< github-repo repo="KidsLabDe/GamesLab-Studio" text="Open Source auf GitHub" >}}
-
-## Was macht das GamesLab Studio besonders?
-
-- **Emoji-Login** — Kinder loggen sich mit 5 Emojis ein. Kein Passwort-Vergessen, keine E-Mail nötig
-- **Challenges** — strukturierte Programmieraufgaben mit XP-Belohnung
-- **Bestenliste** — freundschaftlicher Wettbewerb in der Klasse (Top 3 mit Medaillen)
-- **Projekte teilen** — Scratch-Spiele direkt auf der Plattform präsentieren
-- **Kostenlos** — komplett kostenloses Angebot der KidsLab gGmbH
-- **Datenschutzfreundlich** — keine persönlichen Daten der Schüler nötig
-
-## So funktioniert's
-
-### Emoji-Login
-
-Vergiss komplizierte Passwörter! Im GamesLab loggen sich Schüler mit **5 Emojis als Benutzername** und **5 Emojis als Passwort** ein.
+- **Emoji-Login** – 5 Emojis als Benutzername, 5 als Passwort. Keine E-Mail nötig
+- **Challenges** – Programmieraufgaben in Level 1–5 mit XP-Belohnung
+- **Bestenliste** – freundschaftlicher Wettbewerb in der Klasse
+- **Projekte teilen** – Scratch-Spiele direkt auf der Plattform zeigen
+- **Kostenlos und datenschutzfreundlich** – keine persönlichen Daten der Schüler:innen nötig
 
 ![Emoji-Login](login.png)
 
-### Challenges — Aufgaben mit Belohnung
+{{< github-repo repo="KidsLabDe/GamesLab-Studio" text="Open Source auf GitHub" >}}
 
-Challenges sind strukturierte Programmieraufgaben — ähnlich wie Hausaufgaben, aber mit Belohnungssystem:
+{{< mehr-wissen title="Mehr wissen" >}}
 
-- Verschiedene Schwierigkeitsstufen (Level 1–5)
-- XP-Punkte als Belohnung
-- GamesPreis-Challenges für den Wettbewerb
+{{< bereich title="Funktionen im Detail" emoji="🕹️" farbe="orange" >}}
+### Challenges
+
+Strukturierte Programmieraufgaben – ähnlich wie Hausaufgaben, aber mit Belohnung: Schwierigkeitsstufen 1–5, XP-Punkte und eigene GamesPreis-Challenges.
 
 ![Challenges im GamesLab](challenges.png)
 
 ### Bestenliste
 
-Die Klassenrangliste zeigt, wer die meisten XP gesammelt hat. Fördert freundschaftlichen Wettbewerb und motiviert zum Weiterlernen.
+Die Klassenrangliste zeigt, wer die meisten XP gesammelt hat – die Top 3 bekommen Medaillen.
 
 ![Bestenliste](scoreboard.png)
 
-### Projekte & Studios
+### Projekte und Studios
 
-Schüler können ihre Scratch-Projekte direkt auf der Plattform teilen. Projekte werden in Studios (Sammlungen) organisiert — perfekt für Präsentationen im Unterricht.
+Projekte werden in Studios (Sammlungen) organisiert – ideal für Präsentationen im Unterricht.
 
 ![Studios und Projekte](studios.png)
+{{< /bereich >}}
 
-## Für Lehrkräfte
-
-### Warum GamesLab Studio?
-
-- **Einfacher Einstieg** — kein kompliziertes Passwort-Management
-- **Motivation durch Gamification** — Challenges, XP und Bestenlisten spornen an
-- **Kein Account-Chaos** — Sie erstellen die Zugänge, Schüler brauchen keine E-Mail
-- **GamesPreis** — die besten Projekte können am Wettbewerb teilnehmen
-
-### So starten Sie
-
-1. **Klasse erstellen** — Name, Klassenstufe und Willkommensnachricht festlegen
+{{< bereich title="So starten Sie als Lehrkraft" emoji="🧑‍🏫" farbe="teal" >}}
+1. **Klasse erstellen** – Name, Klassenstufe und Willkommensnachricht festlegen
 
    ![Klasse erstellen im GamesLab Studio](klasse-erstellen.png)
 
-2. **Schüler generieren** — automatisch Emoji-Zugänge für die ganze Klasse
+2. **Schüler:innen generieren** – automatisch Emoji-Zugänge für die ganze Klasse
 
    ![Schüler anlegen und Emoji-Zugänge generieren](schueler-anlegen.png)
 
-3. **Als Lehrkraft einloggen** — Übersicht über alle Klassen und Schüler
+3. **Als Lehrkraft einloggen** – Übersicht über alle Klassen
 
    ![Lehrkräfte-Login im GamesLab Studio](lehler-login.png)
 
-4. **Login-Kärtchen drucken** — PDF mit QR-Codes und Emoji-Logins (2×4 pro A4)
-5. **Challenges zuweisen** — Aufgaben auswählen und Deadlines setzen
-6. **Einreichungen bewerten** — Projekte freigeben oder mit Feedback zurückgeben
+4. **Login-Kärtchen drucken** – PDF mit QR-Codes und Emoji-Logins (2×4 pro A4)
+5. **Challenges zuweisen** – Aufgaben auswählen und Deadlines setzen
+6. **Einreichungen bewerten** – Projekte freigeben oder mit Feedback zurückgeben
+{{< /bereich >}}
 
-### Tipps für den Unterricht
+{{< bereich title="Tipps für den Unterricht" emoji="💡" farbe="lila" >}}
+- **Wöchentliche Challenges** – regelmäßige kleine Aufgaben funktionieren besser als wenige große
+- **Bestenliste besprechen** – Top-Performer loben, andere ermutigen
+- **Projekte präsentieren** – Schüler:innen zeigen ihre Spiele der Klasse
+- **GamesPreis** – die besten Projekte können am Wettbewerb teilnehmen
+{{< /bereich >}}
 
-- **Wöchentliche Challenges** — regelmäßige kleine Aufgaben funktionieren besser als wenige große
-- **Bestenliste besprechen** — Top-Performer loben, andere ermutigen
-- **Projekte präsentieren** — Schüler zeigen ihre Spiele der Klasse
+{{< bereich title="Häufige Fragen" emoji="❓" farbe="blau" >}}
+**Ein Kind hat seine Emojis vergessen?**\
+Kein Problem – Zugangsdaten jederzeit in der Klassenverwaltung nachschauen oder neu vergeben.
 
-## Häufige Fragen
+**Kann ich mehrere Klassen haben?**\
+Ja, beliebig viele.
 
-{{< callout type="info" >}}
-**"Ein Schüler hat seine Emojis vergessen"** — Kein Problem! Zugangsdaten jederzeit in der Klassenverwaltung nachschauen oder neu vergeben.
+**Sind die Daten sicher?**\
+Ja. Es sind keine persönlichen Daten nötig, die Emoji-Logins sind anonym.
 
-**"Kann ich mehrere Klassen haben?"** — Ja! Beliebig viele Klassen anlegen und verwalten.
+**Kostet das etwas?**\
+Nein, das Studio ist komplett kostenlos.
+{{< /bereich >}}
 
-**"Sind die Daten sicher?"** — Ja. Keine persönlichen Daten nötig. Die Emoji-Logins sind anonym.
+{{< /mehr-wissen >}}
 
-**"Kostet das etwas?"** — Nein! Komplett kostenlos.
-{{< /callout >}}
-
-## Kontakt
-
-Interesse am GamesLab Studio für eure Schule? Schreib uns: [gameslab@kidslab.de](mailto:gameslab@kidslab.de)
+**Interesse am GamesLab Studio für Ihre Schule?** Schreiben Sie uns: [gameslab@kidslab.de](mailto:gameslab@kidslab.de)

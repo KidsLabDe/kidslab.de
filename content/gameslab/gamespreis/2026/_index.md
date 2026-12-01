@@ -2,13 +2,13 @@
 title: GamesPreis 2026
 ---
 
-> 500 Schüler, 20 Klassen, 12 Preise — Bayerns Digitalminister zeichnet junge Programmiertalente aus.
+> 500 Schüler:innen, 20 Klassen, 12 Preise — Bayerns Digitalminister zeichnet junge Programmiertalente aus.
 
 **12. März 2026 · Kleiner Goldener Saal, Augsburg**
 
 | | |
 |---|---|
-| **500 Schüler** | aus 20 Klassen |
+| **500 Schüler:innen** | aus 20 Klassen |
 | **3 Landkreise** | Augsburg & Umgebung |
 | **12 Preise** | 3 Haupt- & 9 Kategoriepreise |
 | **3. Durchgang** | Seit 2024 |
@@ -39,18 +39,6 @@ Das Ergebnis: Dutzende selbst entwickelte Computerspiele, von denen die besten a
 ![GamesPreis 2026 Teamarbeit](071_augsburgergamespreis2026_em213600.jpg)
 ![GamesPreis 2026 Abschluss](074_augsburgergamespreis2026_em213633.jpg)
 {{< /slider >}}
-
-## Digitalminister Mehring überreicht die Hauptpreise
-
-Bayerns Digitalminister Dr. Fabian Mehring, selbst gebürtiger Augsburger, überreichte persönlich die drei Hauptpreise.
-
-> *„Unser Land steckt in der tiefsten Wirtschaftskrise seit dem Zweiten Weltkrieg. Um unseren Wohlstand in die Zukunft zu tragen, brauchen wir frische Ideen auf neuen Märkten. Umso mehr müssen wir jungen Leuten Bock auf Zukunft machen — und auf die Technologien des KI-Zeitalters, in dem sie ihr Leben verbringen werden."*
-
-> *„Games sind Sport, Hightech und Zukunftsbranche zugleich. Wer heute programmieren lernt oder sich im Game Design ausprobiert, erwirbt Fähigkeiten, die in der digitalen Wirtschaft von morgen dringend gebraucht werden."*
-
-> *„Veranstaltungen wie der Augsburger GamesPreis zeigen, wie viel Kreativität, Begeisterungsfähigkeit und technisches Talent bereits heute in der nächsten Generation unserer Heimat steckt."*
-
-— **Dr. Fabian Mehring**, Bayerischer Staatsminister für Digitales
 
 ## Die Gewinner
 
@@ -96,8 +84,9 @@ Ein cleveres Rätsel- und Reaktionsspiel: einfache Steuerung, überraschend knif
 
 ---
 
-## Kategoriepreise
+{{< mehr-wissen title="Mehr wissen" >}}
 
+{{< bereich title="Kategoriepreise" emoji="🏅" farbe="teal" >}}
 Neben den drei Hauptpreisen vergab die Jury **neun Kategoriepreise** und einen **Publikumspreis**:
 
 - **Affigstes Spiel** — Leonie: „Coco's Adventure"
@@ -113,6 +102,21 @@ Neben den drei Hauptpreisen vergab die Jury **neun Kategoriepreise** und einen *
 - **Menti-Preis** (Publikumsvoting) — Hannah: „Gaumenschmaus oder Garaus"
 
 {{< button href="/blog/gamespreis-2026-kategoriepreise/" >}}Alle Kategoriepreise im Detail{{< /button >}}
+{{< /bereich >}}
+
+{{< bereich title="Digitalminister Mehring" emoji="🎤" farbe="lila" >}}
+Bayerns Digitalminister Dr. Fabian Mehring, selbst gebürtiger Augsburger, überreichte persönlich die drei Hauptpreise.
+
+> *„Unser Land steckt in der tiefsten Wirtschaftskrise seit dem Zweiten Weltkrieg. Um unseren Wohlstand in die Zukunft zu tragen, brauchen wir frische Ideen auf neuen Märkten. Umso mehr müssen wir jungen Leuten Bock auf Zukunft machen — und auf die Technologien des KI-Zeitalters, in dem sie ihr Leben verbringen werden."*
+
+> *„Games sind Sport, Hightech und Zukunftsbranche zugleich. Wer heute programmieren lernt oder sich im Game Design ausprobiert, erwirbt Fähigkeiten, die in der digitalen Wirtschaft von morgen dringend gebraucht werden."*
+
+> *„Veranstaltungen wie der Augsburger GamesPreis zeigen, wie viel Kreativität, Begeisterungsfähigkeit und technisches Talent bereits heute in der nächsten Generation unserer Heimat steckt."*
+
+— **Dr. Fabian Mehring**, Bayerischer Staatsminister für Digitales
+{{< /bereich >}}
+
+{{< /mehr-wissen >}}
 
 ## Alle GamesPreis-Artikel
 

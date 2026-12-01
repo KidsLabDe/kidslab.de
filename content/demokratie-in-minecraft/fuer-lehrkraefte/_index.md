@@ -5,40 +5,45 @@ weight: 99
 
 > Materialien und Konzepte für Demokratiebildung mit Minecraft im Unterricht.
 
-Hier finden Sie alle Informationen und Materialien, um eine Zukunftswerkstatt an Ihrer Schule durchzuführen — ob als ganztägiger Projekttag oder als Übernachtungsveranstaltung.
+Hier finden Sie alles, um eine Zukunftswerkstatt an Ihrer Schule durchzuführen – als Projekttag oder als Übernachtung.
 
 ## Handreichungen zum Download
 
 {{< cards >}}
-  {{< card link="handreichung-zukunftstage.pdf" title="Handreichung Digitale Zukunftstage" subtitle="Aktuelle Version 2025/26 — Projekttag-Format (8–16 Uhr), vierteiliges Konzept mit Unterrichtseinheit und Diskussionsveranstaltung" >}}
-  {{< card link="handreichung-zukunftsnaechte-2024.pdf" title="Handreichung Digitale Zukunftsnächte" subtitle="Version 2023/24 — Übernachtungsformat (16 Uhr bis nächster Morgen), mit Checkliste, Packliste und Kostenerstattung" >}}
+  {{< card link="handreichung-zukunftstage.pdf" title="Handreichung Digitale Zukunftstage" subtitle="Aktuelle Version 2025/26 – Projekttag (8–16 Uhr), vierteiliges Konzept mit Unterrichtseinheit und Diskussionsveranstaltung" emoji="📄" >}}
+  {{< card link="handreichung-zukunftsnaechte-2024.pdf" title="Handreichung Digitale Zukunftsnächte" subtitle="Version 2023/24 – Übernachtung (16 Uhr bis 10 Uhr), mit Checkliste, Packliste und Kostenerstattung" emoji="🌙" >}}
 {{< /cards >}}
 
----
+## Aufgaben für die Schule
 
-## Die zwei Formate im Überblick
+- Anmeldung als Schulveranstaltung
+- **Laptops und Mäuse** bereitstellen (ein Gerät pro Schüler:in)
+- **Minetest** auf allen Laptops installieren (kostenlos, [minetest.net](https://www.minetest.net/))
+- **WLAN-Zugangsdaten** bereitstellen
+- Erziehungsberechtigte informieren und Foto-Einwilligungen einholen (Vorlage in der Handreichung)
+- Verpflegung organisieren (Richtwert 15–20 € pro Person, die BLZ erstattet die Kosten)
+- Öffentlichkeitsarbeit (Pressetext-Vorlage in der Handreichung Zukunftstage)
 
-### Digitale Zukunftstage (aktuell, seit 2025/26)
+Die vollständige Checkliste steht in den Handreichungen.
 
-Das neuere Tagesformat läuft von **8:00 bis 16:00 Uhr** und ist als **vierteiliges Konzept** aufgebaut:
+{{< mehr-wissen title="Mehr wissen" >}}
 
-1. **Digitaler Zukunftstag** an der Schule — Input-Phase zu Kommunalpolitik, dann Kreativphase in Minetest
-2. **Unterrichtseinheit** — Vertiefung der Themen politische Ebenen und Partizipation (Materialien von der BLZ)
-3. **Außerschulisches Treffen** — Schüler:innen verschiedener Schulen einer Kommune konkretisieren gemeinsam mit dem Bayerischen Jugendring ihre Projektideen
-4. **Diskussionsveranstaltung** — Präsentation vor Vertreter:innen der Kommunalpolitik
+{{< bereich title="Die zwei Formate" emoji="🔄" farbe="orange" >}}
+### Digitale Zukunftstage (seit 2025/26)
 
-{{< callout type="info" >}}
-Kooperation zwischen der [Bayerischen Landeszentrale für politische Bildungsarbeit](https://www.blz.bayern.de), der [Fach- und Servicestelle Partizipation des Bayerischen Jugendrings](https://www.bjr.de), [KidsLab](https://kidslab.de) und [Q3 – Quartier für Medien.Bildung.Abenteuer](https://www.qdrei.info/).
-{{< /callout >}}
+Projekttag von **8 bis 16 Uhr**, vierteilig:
 
-### Digitale Zukunftsnächte (Originalformat, 2022–2024)
+1. **Zukunftstag** an der Schule – Input zu Kommunalpolitik, dann Kreativphase in Minetest
+2. **Unterrichtseinheit** – politische Ebenen und Partizipation (Material der BLZ)
+3. **Außerschulisches Treffen** – Schüler:innen einer Kommune konkretisieren mit dem Bayerischen Jugendring ihre Ideen
+4. **Diskussionsveranstaltung** – Präsentation vor der Kommunalpolitik
 
-Das Übernachtungsformat läuft von **16:00 Uhr bis zum nächsten Morgen 10:00 Uhr**. Die Schüler:innen übernachten in der Schule und arbeiten die ganze Nacht an ihren Minetest-Projekten. Dieses Format wurde im "Bayerischen Jahr der Jugend 2022" ins Leben gerufen und an über 27 Schulen in allen bayerischen Schulaufsichtsbezirken durchgeführt.
+### Digitale Zukunftsnächte (2022–2024)
 
----
+Übernachtung von **16 Uhr bis 10 Uhr am nächsten Morgen**. Im „Bayerischen Jahr der Jugend 2022" gestartet und an über 27 Schulen in allen bayerischen Schulaufsichtsbezirken durchgeführt.
+{{< /bereich >}}
 
-## Ablauf eines Digitalen Zukunftstags
-
+{{< bereich title="Tagesablauf" emoji="🕗" farbe="teal" >}}
 | Zeit | Inhalt |
 |---|---|
 | 08:00–08:10 | Begrüßung, Vorstellung, Warm-Up |
@@ -52,58 +57,29 @@ Das Übernachtungsformat läuft von **16:00 Uhr bis zum nächsten Morgen 10:00 U
 | 13:00–15:15 | Selbstständiges Arbeiten in Minetest |
 | 15:15–15:45 | Präsentation der Ergebnisse |
 | 15:45–16:00 | Evaluation und Ausblick |
+{{< /bereich >}}
 
----
+{{< bereich title="Warum das Projekt?" emoji="💡" farbe="lila" >}}
+- **Kommunalpolitik hautnah** – Selbstwirksamkeit erleben
+- **Hürden abbauen** zwischen Politik und Schule
+- **Bayernweit** – gerade auch im ländlichen Raum
+- **Lebensweltbezug** – die eigene Kommune steht im Mittelpunkt
+- **Politische Bildung trifft Medienbildung**
 
-## Was macht dieses Projekt besonders?
+Was daraus wurde: In **Schweinfurt** übernahmen Schüler:innen den Instagram-Kanal der Stadt, in **Regenstauf** gibt es jetzt ein Jugendparlament, in **Wurmannsquick** eine Boulderwand auf dem Schulgelände. Alle Projekte auf [zukunftsnacht.de](https://zukunftsnacht.de/).
+{{< /bereich >}}
 
-- **Kommunalpolitik hautnah erleben** — Selbstwirksamkeitserfahrungen ermöglichen
-- **Abbau von Hürden** zwischen Politik und Schule
-- **Bayernweit** — insbesondere auch im ländlichen Raum
-- **Starker Lebensweltbezug** — die eigene Kommune steht im Mittelpunkt
-- **Methodische Innovation** — Politische Bildung trifft Medienbildung
-
----
-
-## Aufgaben für die Schule
-
-{{< callout type="warning" title="Checkliste" >}}
-Die vollständige Checkliste mit allen Details finden Sie in den Handreichungen oben.
-{{< /callout >}}
-
-- Anmeldung als Schulveranstaltung
-- **Laptops und Mäuse** bereitstellen (ein Gerät pro Schüler:in)
-- **Minetest** auf allen Laptops installieren (kostenlos, [minetest.net](https://www.minetest.net/))
-- **WLAN-Zugangsdaten** bereitstellen
-- Information der Erziehungsberechtigten
-- Foto-Einwilligungserklärungen einholen (Vorlage in der Handreichung)
-- Verpflegung organisieren (Richtwert: 15–20 € pro Person, Kosten werden von der BLZ erstattet)
-- Öffentlichkeitsarbeit zum Projekt (Pressetext-Vorlage in der Handreichung Zukunftstage)
-
----
-
-## Ergebnisse: Was ist bisher passiert?
-
-Viele der Ideen aus den Zukunftswerkstätten sind bereits Realität geworden:
-
-- Schüler:innen aus **Schweinfurt** haben den Instagram-Kanal ihrer Stadt übernommen
-- Jugendliche aus **Regenstauf** setzten sich erfolgreich für ein eigenes Jugendparlament ein
-- In **Wurmannsquick** wurde eine Boulderwand auf dem Schulgelände gebaut
-
-Alle Projekte und Zukunftsverträge sind auf [zukunftsnacht.de](https://zukunftsnacht.de/) dokumentiert.
-
----
-
-## Kontakt und weitere Infos
-
+{{< bereich title="Kontakt" emoji="✉️" farbe="blau" >}}
 **Bayerische Landeszentrale für politische Bildungsarbeit**
 - [www.blz.bayern.de/digitale-zukunftstage.html](https://www.blz.bayern.de/digitale-zukunftstage.html)
 - Maximilian Nominacher: maximilian.nominacher@blz.bayern.de
 - Saskia Jouaux: saskia.jouaux@blz.bayern.de
 
-**KidsLab gGmbH** (Durchführung)
-- [kidslab.de](https://kidslab.de)
-- Gregor Walter: gregor@kidslab.de
+**KidsLab gGmbH** (Durchführung) – Gregor Walter: gregor@kidslab.de
 
-**Q3 – Quartier für Medien.Bildung.Abenteuer** (Durchführung)
-- [www.qdrei.info](https://www.qdrei.info/)
+**Q3 – Quartier für Medien.Bildung.Abenteuer** (Durchführung) – [www.qdrei.info](https://www.qdrei.info/)
+
+Kooperation von BLZ, der Fach- und Servicestelle Partizipation des [Bayerischen Jugendrings](https://www.bjr.de), KidsLab und Q3.
+{{< /bereich >}}
+
+{{< /mehr-wissen >}}
