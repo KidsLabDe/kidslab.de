@@ -18,8 +18,6 @@ cascade:
 
 [Alle aktuellen Workshops →](/kurse/workshops/)
 
-{{< schaufenster-preview >}}
-
 ---
 
 ## Unsere Angebote für Schulen und Lehrkräfte

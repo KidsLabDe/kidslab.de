@@ -20,8 +20,6 @@ Welcome to KidsLab! Here you'll learn how technology works — and how to use it
 - Experience democracy in digital worlds
 - Workshops for schools and teachers
 
-{{< schaufenster-preview >}}
-
 ---
 
 ## Our offers for schools and teachers
