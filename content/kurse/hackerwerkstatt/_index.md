@@ -19,7 +19,7 @@ Die HackerWerkstatt läuft in **Staffeln von 4–6 Wochen**, jede mit einem eige
 
 ## Aktuelle Staffel
 
-{{< card link="/kurse/workshops/hackerwerkstatt/" title="Staffel #4 – Robo-Buddy: Bau deinen eigenen WLAN-Roboter" subtitle="Start: Freitag, 16. Oktober 2026 – 8 Termine" >}}
+{{< card link="/kurse/workshops/hackerwerkstatt/" title="Staffel #4 – Robo-Buddy: Bau deinen eigenen WLAN-Roboter" subtitle="Freitags, 6. November bis 18. Dezember 2026 – 6 Termine" >}}
 
 ## Tickets & Termine
 

@@ -1,0 +1,20 @@
+# Kundenstimmen – eingebunden per {{< kundenstimmen >}} (optional tag="zefix")
+# Kindernamen werden nicht veröffentlicht: im Zitat durch [eckige Klammern] ersetzen,
+# Eltern nur mit Vornamen + Initial oder als „Familie X.“
+- text: |
+    Ganz vielen herzlichen Dank, dass Sie diese Veranstaltung organisieren und anbieten, es ist ein Riesenaufwand für die Organisatoren und bis ins Detail geplant, und das Essen war auch ein Knüller.
+
+    [Unser Sohn] frickelt und schraubt gern rum, er hatte an diesem Wochenende einen Riesenspaß und hat für sich viel vom Zefix mitgenommen, und auch uns Eltern hat die Präsentation später auf der Bühne gut gefallen. Wir halten die Augen offen und hoffen, wir kriegen es nächstes Jahr wieder mit, falls Zefix wieder auf die Beine gestemmt werden kann, dann wären wir gern wieder dabei.
+  autor: "Familie R."
+  kontext: "ZeFix! 2026"
+  datum: 2026-11-16
+  tags: [zefix]
+
+- text: |
+    Ganz herzlichen Dank für den tollen Zefix-Hackathon an diesem Wochenende! [Meine Tochter] war total begeistert von dem Hackathon. Vom Programm, den Organisatorinnen und Organisatoren, den Mentis, der Auswahl beim Makerspace, den anderen Teilnehmenden (und dem Essen, dem Amerikahaus, …) – und vor allem von der Freiheit, ein eigenes Projekt realisieren zu können. [Sie] konnte sich am Anfang kaum vorstellen, dass das wirklich gelingt. Sie fand es toll, dass sie zu ihrer eigenen Idee ermutigt wurde (auch bei anderen Gruppen hat sie das so gehört).
+
+    [Sie] hat übrigens beim Festival vom Deutschen Museum von dem Hackathon erfahren. Sie war im Nachhinein ganz beeindruckt, dass ihr sogar von Augsburg angereist seid, um Flyer zu verteilen. Also danke auch für diese Werbung!!
+  autor: "Astrid B., Mutter einer Teilnehmerin"
+  kontext: "ZeFix! 2026"
+  datum: 2026-11-16
+  tags: [zefix]

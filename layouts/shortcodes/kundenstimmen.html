@@ -1,0 +1,22 @@
+{{- /*
+  Kundenstimmen aus data/kundenstimmen.yaml
+  Params: tag (optional, filtert nach tags), limit (optional)
+*/ -}}
+{{- $tag := .Get "tag" -}}
+{{- $items := site.Data.kundenstimmen | default slice -}}
+{{- if $tag }}{{ $items = where $items "tags" "intersect" (slice $tag) }}{{ end -}}
+{{- $items = sort $items "datum" "desc" -}}
+{{- with .Get "limit" }}{{ $items = first (int .) $items }}{{ end -}}
+<div class="kundenstimmen" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap:1.5rem; margin:1.5rem 0;">
+  {{- range $items }}
+  <figure style="margin:0; padding:1.5rem 1.5rem 1.25rem; border-radius:0.75rem; background:rgba(127,127,127,0.08); border-left:4px solid #FF6B6B; display:flex; flex-direction:column; gap:1rem;">
+    <div aria-hidden="true" style="font-size:3rem; line-height:0.6; color:#FF6B6B; font-family:Georgia, serif; height:1.25rem;">&bdquo;</div>
+    <blockquote style="margin:0; padding:0; border:0; font-style:normal; line-height:1.6;">
+      {{ .text | markdownify }}
+    </blockquote>
+    <figcaption style="margin-top:auto; font-size:0.9rem; opacity:0.85;">
+      <strong>{{ .autor }}</strong>{{ with .kontext }} · {{ . }}{{ end }}
+    </figcaption>
+  </figure>
+  {{- end }}
+</div>

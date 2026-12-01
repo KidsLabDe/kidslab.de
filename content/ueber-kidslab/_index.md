@@ -32,6 +32,12 @@ Das KidsLab ist eine gemeinnützige Organisation in Augsburg. Wir machen Maker E
 
 {{< button href="/ueber-kidslab/kursgebuhren-und-ermassigungen/" >}}Kursgebühren und Ermäßigungen{{< /button >}}
 
+## Das sagen Eltern
+
+{{< kundenstimmen limit="2" >}}
+
+{{< button href="/ueber-kidslab/kundenstimmen/" >}}Alle Kundenstimmen{{< /button >}}
+
 ## Unsere Partner
 
 {{< slider >}}
