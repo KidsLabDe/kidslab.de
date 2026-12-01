@@ -30,7 +30,7 @@ Mit unseren Workshops erreichen wir Schülerinnen und Schüler direkt im Klassen
 
 ## Neuigkeiten – was machen wir alles so!
 
-{{< recent-posts count="5" >}}
+{{< recent-posts count="6" >}}
 
 {{< button href="/blog/" >}}Alle Neuigkeiten{{< /button >}}
 

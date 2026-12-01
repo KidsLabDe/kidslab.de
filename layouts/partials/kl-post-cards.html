@@ -1,0 +1,59 @@
+{{- /*
+Blog-Artikel als Kartenraster im KidsLab-Stil (Bild, Datum, Titel, Teaser, Tag-Chips).
+
+@param pages    Liste der Seiten (bereits sortiert und gekürzt)
+@param skipTag  Optional: Tag, der nicht als Chip angezeigt wird (z.B. der gefilterte Tag)
+@param moreHref Optional: Link für "Alle Artikel"
+@param moreText Optional: Text für den Link
+*/ -}}
+{{- $farben := slice "orange" "teal" "lila" "coral" "blau" "gelb" "rot" -}}
+{{- $skip := lower (.skipTag | default "") -}}
+<div class="kl-posts">
+{{- range .pages }}
+  {{- $post := . -}}
+  <a class="kl-post" href="{{ .RelPermalink }}">
+    <div class="kl-post__media">
+      {{- $img := "" -}}
+      {{- with .Params.image -}}
+        {{- with $post.Resources.GetMatch . -}}
+          {{- if ne .MediaType.SubType "svg" -}}
+            {{- $img = (.Fill "640x400 webp q80 Center").RelPermalink -}}
+          {{- else -}}
+            {{- $img = .RelPermalink -}}
+          {{- end -}}
+        {{- else -}}
+          {{- $img = printf "%s%s" $post.RelPermalink . -}}
+        {{- end -}}
+      {{- end -}}
+      {{- if $img }}
+      <img src="{{ $img }}" alt="" loading="lazy" decoding="async" width="640" height="400">
+      {{- else }}
+      <span class="kl-post__placeholder" aria-hidden="true">💡</span>
+      {{- end }}
+    </div>
+    <div class="kl-post__body">
+      <time class="kl-post__date" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format "2. January 2006" }}</time>
+      <span class="kl-post__title">{{ .Title }}</span>
+      {{- $teaser := .Description | plainify -}}
+      {{- if and $teaser (not (hasPrefix (lower $teaser) (lower (substr .Title 0 20)))) }}
+      <span class="kl-post__teaser">{{ $teaser }}</span>
+      {{- end }}
+      {{- $tags := slice -}}
+      {{- range .Params.tags -}}
+        {{- if ne (lower .) $skip -}}{{- $tags = $tags | append . -}}{{- end -}}
+      {{- end -}}
+      {{- with first 3 $tags }}
+      <span class="kl-post__tags">
+        {{- range . }}
+        {{- $f := index $farben (mod (hash.FNV32a (lower .)) (len $farben)) }}
+        <span class="kl-tag kl-tag--{{ $f }}">{{ . }}</span>
+        {{- end }}
+      </span>
+      {{- end }}
+    </div>
+  </a>
+{{- end }}
+</div>
+{{- with .moreHref }}
+<p class="kl-posts-more"><a href="{{ . }}">{{ $.moreText | default "Alle Artikel anzeigen" }}</a></p>
+{{- end }}

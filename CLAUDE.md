@@ -41,6 +41,8 @@ hugo --minify
 - `button`, `cta`, `video`, `scratch-embed`, `download` – weitere Shortcodes
 - `mehr-wissen` + `bereich` – Aufklapp-Chips: Hauptinfos (für wen, wann, Preis, Anmeldung) bleiben sichtbar, Vertiefendes (Ablauf, Finanzierung, FAQ, Technik) kommt in Bereiche. `{{</* mehr-wissen title="Mehr wissen" */>}}{{</* bereich title="FAQ" emoji="❓" farbe="blau" */>}}Markdown{{</* /bereich */>}}{{</* /mehr-wissen */>}}`. Farben: orange, teal, lila, coral, blau, gelb, rot. Skript: `assets/js/mehr-wissen.js` (über `layouts/partials/custom/head-end.html`), Styles in `assets/css/custom.css`.
 - `button` mit `text=`-Parameter muss self-closing sein: `{{< button href="..." text="..." />}}`
+- `posts-by-tag "Tag"` / `recent-posts` – Blog-Artikel als Kartenraster mit Tag-Chips (Partial `layouts/partials/kl-post-cards.html`). `count` (Standard 6); bei `posts-by-tag` erscheint bei mehr Artikeln ein Link zur Tag-Seite, bei `recent-posts` nur mit `more="true"`.
+- Shortcodes innerhalb von `bereich` müssen ihr HTML einzeilig ausgeben – mehrzeiliges HTML wird dort als Markdown gelesen und zerfällt.
 
 ### Workshop-Sync aus MentiPlanner
 
