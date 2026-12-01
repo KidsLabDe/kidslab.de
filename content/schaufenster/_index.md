@@ -33,53 +33,10 @@ slides:
       - title: "Open Source"
         desc: "Alles frei verfügbar — zuhause weitermachen."
 
-  - type: course
-    num: 1
-    title: "MinniMaker"
-    subtitle: "Basteln · Bauen · Entdecken"
-    age: "8 – 12 Jahre"
-    when: "Montag · 16:00 – 18:00"
-    teaser: "Ein Thema, mehrere Wochen — tüfteln mit rotem Faden, Teamgefühl und greifbaren Ergebnissen."
-    highlights:
-      - "3D-Drucken"
-      - "Löten"
-      - "LED-Projekte"
-    image: "/schaufenster/assets/course-minnimaker-1.webp"
-    qr: "/schaufenster/assets/qr-minnimaker.png"
-    qr_label: "anmelden"
-    bg: "#FF6B6B"
-    fg: "#FFFFFF"
-    accent: "#FFE66D"
-
-  - type: course-featured
-    num: 2
-    title: "Lego Robotics"
-    subtitle: "Roboter bauen · Programmieren"
-    age: "8 – 12 Jahre"
-    when: "Wöchentlich · KidsLab Augsburg"
-    teaser: "Mit LEGO Spike Prime entstehen Roboter, die sich bewegen, greifen und auf ihre Umgebung reagieren."
-    image: "/schaufenster/assets/course-lego-1.webp"
-    qr: "/schaufenster/assets/qr-lego.png"
-    qr_label: "jetzt anmelden →"
-    flag: "Highlight-Kurs"
-    bg: "#0066FF"
-    fg: "#FFFFFF"
-    accent: "#FFE66D"
-
-  - type: course-featured
-    num: 3
-    title: "HackerWerkstatt 12+"
-    subtitle: "Technik verstehen, nicht nur benutzen"
-    age: "12 – 18 Jahre"
-    when: "Freitag · 15:00 – 16:30"
-    teaser: "Staffel #3 — ESP32 & NeoPixel: Leuchtende Pixelkunst. 5 Termine ab 27. März 2026."
-    image: "/schaufenster/assets/course-lego-3.webp"
-    qr: "/schaufenster/assets/qr-hackerwerkstatt.png"
-    qr_label: "jetzt anmelden →"
-    flag: "Aktuelle Staffel"
-    bg: "#0D1B2A"
-    fg: "#FFE66D"
-    accent: "#FF6B6B"
+  # Aktuelle Kurse kommen automatisch aus MentiPlanner (content/kurse/workshops):
+  # eine Folie pro Workshop mit kommendem Termin, sortiert nach Datum.
+  - type: workshops
+    max: 6
 
   - type: project
     title: "GamesLab"

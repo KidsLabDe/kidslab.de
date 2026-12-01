@@ -23,13 +23,31 @@
 <body>
 <div id="stage-wrap">
   <div id="stage">
-    {{ range $i, $slide := .Params.slides }}
+    {{- /* Slide-Typ "workshops" wird zu je einer Folie pro aktuellem MentiPlanner-Workshop */ -}}
+    {{- $heute := (now.AddDate 0 0 -1).Format "2006-01-02" -}}
+    {{- $ws := slice -}}
+    {{- with site.GetPage "/kurse/workshops" }}{{ range .RegularPages }}{{ if and (not .Params.archiviert) .Params.naechster_termin (ge .Params.naechster_termin $heute) }}{{ $ws = $ws | append . }}{{ end }}{{ end }}{{ end -}}
+    {{- $ws = sort $ws "Params.naechster_termin" -}}
+    {{- $folien := slice -}}
+    {{- range .Params.slides -}}
+      {{- if eq .type "workshops" -}}
+        {{- $max := .max | default 6 -}}
+        {{- range $n, $w := first $max $ws }}{{ $folien = $folien | append (dict "type" "workshop" "w" $w "n" $n) }}{{ end -}}
+      {{- else -}}
+        {{- $folien = $folien | append (dict "type" .type "s" .) -}}
+      {{- end -}}
+    {{- end -}}
+    {{ range $i, $f := $folien }}
     <div class="slide{{ if eq $i 0 }} active{{ end }}">
-      {{ partial (printf "schaufenster/slide-%s.html" $slide.type) (dict "s" $slide "c" $.Params.contact) }}
+      {{- if eq $f.type "workshop" }}
+      {{ partial "schaufenster/slide-workshop.html" (dict "w" $f.w "n" $f.n) }}
+      {{- else }}
+      {{ partial (printf "schaufenster/slide-%s.html" $f.type) (dict "s" $f.s "c" $.Params.contact) }}
+      {{- end }}
     </div>
     {{ end }}
     <div id="dots">
-      {{ range .Params.slides }}<div class="dot"></div>{{ end }}
+      {{ range $folien }}<div class="dot"></div>{{ end }}
     </div>
   </div>
 </div>
@@ -47,9 +65,15 @@ function show(n) {
   dots[i].className  = 'dot active';
 }
 
+// Neu laden, damit neue Kurse aus MentiPlanner erscheinen: frühestens nach
+// einer Stunde, immer am Ende einer Runde (nie mitten in einer Folie).
+var gestartet = Date.now();
 function tick() {
   clearTimeout(t);
-  if (!paused) t = setTimeout(function(){ show(i + 1); tick(); }, dur);
+  if (!paused) t = setTimeout(function(){
+    if (i === slides.length - 1 && Date.now() - gestartet > 3600000) { location.reload(); return; }
+    show(i + 1); tick();
+  }, dur);
 }
 
 var stageEl = document.getElementById('stage');

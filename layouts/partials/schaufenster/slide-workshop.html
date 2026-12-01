@@ -1,0 +1,60 @@
+{{- /* Ein Workshop aus MentiPlanner (content/kurse/workshops), automatisch erzeugt */ -}}
+{{- $w := .w -}}
+{{- $p := $w.Params -}}
+{{- $farben := slice
+    (dict "bg" "#F39A1B" "fg" "#111111" "accent" "#FFFFFF")
+    (dict "bg" "#4AB8A6" "fg" "#111111" "accent" "#FFFFFF")
+    (dict "bg" "#A57BC3" "fg" "#FFFFFF" "accent" "#F7D94C")
+    (dict "bg" "#E98685" "fg" "#111111" "accent" "#FFFFFF")
+    (dict "bg" "#4FBFE8" "fg" "#111111" "accent" "#FFFFFF") -}}
+{{- $f := index $farben (mod .n (len $farben)) -}}
+{{- $frei := where $p.termine "frei" true -}}
+{{- $alle := slice -}}{{- range $p.termine }}{{ range .daten }}{{ $alle = $alle | append . }}{{ end }}{{ end -}}
+{{- $next := "" -}}{{- range sort $alle "datum" }}{{ if and (not $next) (ge (time.AsTime .datum).Unix (now.AddDate 0 0 -1).Unix) }}{{ $next = . }}{{ end }}{{ end -}}
+{{- $titel := $w.Title -}}
+{{- /* Schriftgröße so wählen, dass das längste Wort in 880px passt (Pixelify ~0.6em pro Zeichen) */ -}}
+{{- $lang := 1 -}}{{- range split $titel " " }}{{ if gt (strings.RuneCount .) $lang }}{{ $lang = strings.RuneCount . }}{{ end }}{{ end -}}
+{{- $gr := math.Min 130 (math.Floor (div 880.0 (mul 0.6 $lang))) -}}
+<div style="position:absolute;inset:0;background:{{ $f.bg }};color:{{ $f.fg }};font-family:system-ui,sans-serif;overflow:hidden">
+  <div style="position:absolute;top:70px;left:90px;right:90px;display:flex;justify-content:space-between;align-items:center">
+    <div class="px" style="background:#111;color:{{ if $frei }}#F7D94C{{ else }}#FFFFFF{{ end }};padding:14px 26px;font-size:30px">{{ if $frei }}★ Jetzt anmelden{{ else }}Ausgebucht – nächste Runde folgt{{ end }}</div>
+    <div class="px" style="font-size:28px">plan.kidslab.de</div>
+  </div>
+  <div style="position:absolute;top:190px;left:90px;width:900px">
+    <div class="px" style="font-size:{{ $gr }}px;line-height:.95">{{ $titel }}</div>
+    {{- with $w.Description }}
+    <div style="font-size:30px;line-height:1.35;margin-top:32px;max-width:880px">{{ . | plainify | truncate 150 }}</div>
+    {{- end }}
+  </div>
+  {{- with $p.image }}{{ with $w.Resources.GetMatch . }}
+  {{- $img := .Fill "720x500 webp q80 Smart" }}
+  <img src="{{ $img.RelPermalink }}" width="720" height="500" alt="" loading="eager" style="position:absolute;top:190px;right:90px;object-fit:cover;border:6px solid #111;border-radius:24px;box-shadow:14px 14px 0 #111;transform:rotate(1.5deg)">
+  {{- end }}{{ end }}
+  <div style="position:absolute;bottom:70px;left:90px;right:90px;display:flex;gap:56px;align-items:flex-end;border-top:4px solid #111;padding-top:24px">
+    {{- with $next }}
+    <div>
+      <div style="font-size:18px;opacity:.75;letter-spacing:2px;text-transform:uppercase">Nächster Termin</div>
+      <div class="px" style="font-size:40px;margin-top:6px;white-space:nowrap">{{ time.AsTime .datum | time.Format "Mon, 2. Jan" }} · {{ .start }}{{ with .ende }}–{{ . }}{{ end }}</div>
+    </div>
+    {{- end }}
+    {{- with $p.preis }}
+    <div>
+      <div style="font-size:18px;opacity:.75;letter-spacing:2px;text-transform:uppercase">Preis</div>
+      <div class="px" style="font-size:40px;margin-top:6px;white-space:nowrap">{{ . }}</div>
+    </div>
+    {{- end }}
+    {{- with $p.ort }}
+    <div>
+      <div style="font-size:18px;opacity:.75;letter-spacing:2px;text-transform:uppercase">Ort</div>
+      <div class="px" style="font-size:40px;margin-top:6px;white-space:nowrap">{{ . }}</div>
+    </div>
+    {{- end }}
+    <div style="flex:1"></div>
+    {{- with $p.booking_url }}{{ with images.QR . (dict "level" "medium" "scale" 6 "targetDir" "schaufenster/qr") }}
+    <div style="background:#FFF;padding:12px;text-align:center;flex-shrink:0;border:4px solid #111">
+      <img src="{{ .RelPermalink }}" width="170" height="170" style="display:block;image-rendering:pixelated" loading="eager" alt="QR-Code zur Anmeldung">
+      <div class="px" style="color:#111;font-size:18px;margin-top:6px">anmelden</div>
+    </div>
+    {{- end }}{{ end }}
+  </div>
+</div>
