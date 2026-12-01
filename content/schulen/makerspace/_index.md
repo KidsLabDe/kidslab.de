@@ -5,30 +5,16 @@ weight: 5
 description: "KidsLab bringt MakerSpace-Erlebnisse direkt an Ihre Schule in Augsburg und Bayern – 3D-Druck, Robotik, Elektronik und Coding für Schülerinnen und Schüler ab Klasse 1. Kein eigener Raum nötig."
 ---
 
-> KidsLab bringt den MakerSpace zu Ihrer Schule – mit 3D-Druck, Robotik und digitalen Kreativprojekten direkt im Klassenzimmer.
+Wir machen Ihr Klassenzimmer zur Werkstatt – mit 3D-Druck, Robotik, Elektronik und Coding. Material, Technik und Mentor:innen bringen wir mit, einen eigenen Raum brauchen Sie nicht.
 
-Ein **MakerSpace in der Schule** ist mehr als ein Raum: Es ist eine Lernkultur, in der Schülerinnen und Schüler von passiven Konsumenten zu aktiven Machern werden. Sie experimentieren, bauen, programmieren – und erleben, dass sie selbst etwas in der digitalen Welt bewegen können.
+- Ab Klasse 1 – für alle Schulformen
+- Als Projekttag, AG, mehrteilige Reihe oder Fortbildung
+- Keine Vorkenntnisse nötig
+- Mit 50 % Förderung über Schule+ buchbar
 
-**KidsLab** bringt genau diese Erfahrungen direkt an Ihre Schule in Augsburg und der Region Bayern – ohne aufwändige Raumausstattung, ohne teure Anschaffungen, mit allem Material und Technik inklusive.
+{{< button href="mailto:gregor@kidslab.de" text="Kostenlos beraten lassen" />}} oder telefonisch unter [0821-99951920](tel:+498219995192)
 
----
-
-## Was ist ein MakerSpace?
-
-Ein MakerSpace (auch: Kreativwerkstatt, FabLab oder Tüftellabor) ist ein offener Lernraum, in dem Kinder und Jugendliche mit Technik, Design und digitalen Werkzeugen arbeiten. Typische MakerSpace-Aktivitäten in der Schule:
-
-- **3D-Drucker** – eigene Objekte am Computer entwerfen und drucken
-- **Roboter & Elektronik** – Calliope mini, LEGO Technic, Löten
-- **Coding** – von ScratchJr bis Python
-- **KI & digitale Medien** – Algorithmen verstehen, Spiele entwickeln
-
-Das Besondere: Beim Making gibt es keine richtigen oder falschen Antworten – es geht ums **Ausprobieren, Scheitern und Weiterdenken**. Genau das stärkt Kreativität, Teamfähigkeit und Problemlösekompetenz.
-
----
-
-## MakerSpace-Projekttag – wir kommen zu Ihnen
-
-KidsLab kommt mit allem, was für einen MakerSpace-Projekttag gebraucht wird: Materialien, Technik und erfahrene Mentorinnen und Mentoren. Kein Raum muss umgebaut werden – wir machen das Klassenzimmer zur Werkstatt.
+## Workshops für den MakerSpace-Projekttag
 
 {{< cards >}}
 {{< card link="../3d-druck" title="3D-Druck & CAD" subtitle="Ab Klasse 3 – Vom Design zum gedruckten Objekt" emoji="🖨️" >}}
@@ -39,48 +25,48 @@ KidsLab kommt mit allem, was für einen MakerSpace-Projekttag gebraucht wird: Ma
 {{< card link="../ki-fuer-lehrkraefte" title="KI für Lehrkräfte" subtitle="Fortbildung – MakerSpace-Methoden praxisnah" emoji="🧑‍🏫" >}}
 {{< /cards >}}
 
----
+{{< mehr-wissen title="Mehr wissen" text="Was ein MakerSpace ist, wie wir beim Aufbau helfen und wie Sie ihn finanzieren." >}}
 
-## Eigenen MakerSpace an der Schule aufbauen
+{{< bereich title="Was ist ein MakerSpace?" emoji="🛠️" farbe="teal" >}}
+Ein MakerSpace (auch Kreativwerkstatt, FabLab oder Tüftellabor) ist ein offener Lernraum, in dem Kinder und Jugendliche mit Technik, Design und digitalen Werkzeugen arbeiten. Aus Konsument:innen werden Macher:innen.
 
-Sie möchten einen dauerhaften MakerSpace an Ihrer Schule einrichten? KidsLab unterstützt Schulen in Augsburg und der Region:
+- **3D-Drucker** – eigene Objekte am Computer entwerfen und drucken
+- **Roboter und Elektronik** – Calliope mini, LEGO Technic, Löten
+- **Coding** – von ScratchJr bis Python
+- **KI und digitale Medien** – Algorithmen verstehen, Spiele entwickeln
 
-- **Beratung zur Ausstattung** – Was braucht ein Schul-MakerSpace wirklich? Wir helfen, sinnvoll und günstig einzukaufen.
-- **Lernkoffer als Einstieg** – [Roboter-Mäuse und Calliope mini kostenlos ausleihen](../koffer-leihen/) und erste Erfahrungen sammeln
-- **Lehrkräfte-Fortbildung** – Unsere [Fortbildung für Lehrkräfte](../ki-fuer-lehrkraefte/) zeigt, wie Making-Methoden in den Unterricht integriert werden
-- **Begleitung beim ersten Projekttag** – Wir machen es vor, Ihre Klasse macht mit
+Beim Making gibt es keine richtigen oder falschen Antworten. Es geht ums Ausprobieren, Scheitern und Weiterdenken – das stärkt Kreativität, Teamfähigkeit und Problemlösen.
+{{< /bereich >}}
 
----
+{{< bereich title="Eigenen MakerSpace aufbauen" emoji="🏗️" farbe="orange" >}}
+- **Beratung zur Ausstattung** – was ein Schul-MakerSpace wirklich braucht, sinnvoll und günstig eingekauft
+- **Lernkoffer als Einstieg** – [Roboter-Mäuse und Calliope mini kostenlos ausleihen](../koffer-leihen/)
+- **Fortbildung** – unsere [Fortbildung für Lehrkräfte](../ki-fuer-lehrkraefte/) zeigt, wie Making in den Unterricht passt
+- **Begleitung beim ersten Projekttag** – wir machen es vor, Ihre Klasse macht mit
+{{< /bereich >}}
 
-## Förderung & Finanzierung
-
-Ein MakerSpace muss kein Luxus sein. Für Schulen in Augsburg und Bayern gibt es gute Fördermöglichkeiten:
-
+{{< bereich title="Förderung" emoji="💶" farbe="lila" >}}
 {{< callout type="info" >}}
-**Schule+** – Unsere MakerSpace-Workshops können über [kulturkiesel.de/schuleplus](https://kulturkiesel.de/schuleplus) mit **50% Förderung** gebucht werden.
+**Schule+** – Unsere MakerSpace-Workshops können über [kulturkiesel.de/schuleplus](https://kulturkiesel.de/schuleplus) mit **50 % Förderung** gebucht werden.
 {{< /callout >}}
 
-- **Startchancen-Programm** – bundesweite Förderung für Schulen in herausfordernden Lagen, nutzbar für MakerSpace-Ausstattung und Workshops
-- **DigiPakt Bayern / Medienkonzept** – viele MakerSpace-Geräte (3D-Drucker, Microcontroller) sind über das schulische Medienkonzept förderfähig
-- **Sponsoring & Gemeinnützigkeit** – als gemeinnützige Organisation können wir Angebote für alle Schulen erschwinglich gestalten
+- **[Startchancen-Programm](/schulen/startchancen/)** – für Schulen in herausfordernden Lagen, nutzbar für Ausstattung und Workshops
+- **DigiPakt Bayern / Medienkonzept** – viele Geräte (3D-Drucker, Microcontroller) sind über das schulische Medienkonzept förderfähig
+- **Gemeinnützigkeit** – faire Preise, jeder Euro fließt zurück in die Bildungsarbeit
+{{< /bereich >}}
 
----
+{{< bereich title="Warum KidsLab?" emoji="💡" farbe="blau" >}}
+Wir sind eine **gemeinnützige Organisation aus Augsburg** mit jahrelanger Erfahrung in Making und digitaler Bildung – von der Grundschule bis zum Gymnasium.
 
-## Warum KidsLab für MakerSpace in der Schule?
-
-KidsLab ist eine **gemeinnützige Organisation aus Augsburg** mit jahrelanger Erfahrung in Making und digitaler Bildung an Schulen der Region – von der Grundschule bis zum Gymnasium.
-
-- Junge, engagierte Mentorinnen und Mentoren aus IT- und Kreativberufen
+- Junge, engagierte Mentor:innen aus IT- und Kreativberufen
 - Erfahrung mit allen Schulformen und Altersgruppen (ab 6 Jahren)
-- Praxisnahe Formate ohne Vorkenntnisse nötig
-- Flexible Buchung: Projekttag, AG, mehrteilige Reihe oder Fortbildung
-- Faire Preise als gemeinnützige Organisation – jeder Euro fließt zurück in die Bildungsarbeit
+- Praxisnahe Formate, keine Vorkenntnisse nötig
+{{< /bereich >}}
 
+{{< /mehr-wissen >}}
 
----
-
-**Interesse? Wir beraten Sie gerne – kostenlos und unverbindlich:**
-
-[gregor@kidslab.de](mailto:gregor@kidslab.de) | 0821-99951920 (Telefon/WhatsApp)
+{{< cta title="Interesse?" href="mailto:gregor@kidslab.de" button="Kostenlos beraten lassen" >}}
+Wir beraten Sie gern – kostenlos und unverbindlich. [gregor@kidslab.de](mailto:gregor@kidslab.de) oder 0821-99951920 (Telefon und WhatsApp).
+{{< /cta >}}
 
 {{< newsletter title="Infos für Schulen & Lehrkräfte" text="Neue MakerSpace-Workshops, Fortbildungen und Fördermöglichkeiten — direkt per E-Mail." >}}

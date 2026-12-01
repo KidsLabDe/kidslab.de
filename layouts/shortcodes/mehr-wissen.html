@@ -1,0 +1,73 @@
+{{- /*
+Vertiefende Infos hinter farbigen Chips. Immer nur ein Bereich offen,
+dazu "Alles anzeigen". Panels nutzen hidden="until-found", damit die
+Browsersuche (Strg+F) auch eingeklappten Text findet.
+
+@param {string} title  Optionale Überschrift (h2), z.B. "Mehr wissen"
+@param {string} text   Optionale Einleitungszeile
+
+@example
+{{< mehr-wissen title="Mehr wissen" >}}
+{{< bereich title="Finanzierung" emoji="💶" farbe="orange" >}}...{{< /bereich >}}
+{{< bereich title="Häufige Fragen" emoji="❓" farbe="blau" >}}...{{< /bereich >}}
+{{< /mehr-wissen >}}
+*/ -}}
+{{- .Inner -}}
+{{- $items := .Store.Get "bereiche" | default slice -}}
+{{- $farben := slice "orange" "teal" "lila" "blau" "coral" "gelb" "rot" -}}
+{{- $gid := printf "mw-%d" .Ordinal -}}
+{{- with .Get "title" }}
+<h2 id="{{ . | anchorize }}">{{ . }}</h2>
+{{- end }}
+{{- with .Get "text" }}
+<p class="kl-mw-intro">{{ . | markdownify }}</p>
+{{- end }}
+<div class="kl-mw" data-mehr-wissen>
+<div class="kl-mw-chips" role="group" aria-label="{{ .Get "title" | default "Weitere Informationen" }}">
+{{- range $i, $b := $items }}
+{{- $f := $b.farbe | default (index $farben (mod $i (len $farben))) }}
+<button type="button" class="kl-chip kl-chip--{{ $f }}" aria-expanded="false" aria-controls="{{ $gid }}-{{ $b.id }}">{{ with $b.emoji }}<span class="kl-chip__emoji" aria-hidden="true">{{ . }}</span>{{ end }}<span>{{ $b.title }}</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5"/></svg></button>
+{{- end }}
+{{- if gt (len $items) 1 }}
+<button type="button" class="kl-mw-all" data-label-open="Alles anzeigen" data-label-close="Alles zuklappen">Alles anzeigen</button>
+{{- end }}
+</div>
+{{- range $i, $b := $items }}
+{{- $f := $b.farbe | default (index $farben (mod $i (len $farben))) }}
+<div class="kl-mw-panel kl-mw-panel--{{ $f }}" id="{{ $gid }}-{{ $b.id }}" hidden="until-found">
+<div class="kl-mw-panel__title">{{ with $b.emoji }}<span aria-hidden="true">{{ . }}</span> {{ end }}{{ $b.title }}</div>
+{{ $.Page.RenderString (dict "display" "block") $b.content }}
+</div>
+{{- end }}
+</div>
+{{- if not (.Page.Store.Get "mehrWissenJS") }}
+{{- .Page.Store.Set "mehrWissenJS" true }}
+<script>
+(function(){
+  function init(root){
+    var chips=[].slice.call(root.querySelectorAll('.kl-chip'));
+    var panels=chips.map(function(c){return document.getElementById(c.getAttribute('aria-controls'));});
+    var all=root.querySelector('.kl-mw-all');
+    function set(i,open){
+      chips[i].setAttribute('aria-expanded',open?'true':'false');
+      if(open){panels[i].removeAttribute('hidden');}else{panels[i].setAttribute('hidden','until-found');}
+    }
+    function allOpen(){return chips.every(function(c){return c.getAttribute('aria-expanded')==='true';});}
+    function sync(){if(all){all.textContent=allOpen()?all.dataset.labelClose:all.dataset.labelOpen;}}
+    chips.forEach(function(c,i){
+      c.addEventListener('click',function(){
+        var open=c.getAttribute('aria-expanded')!=='true';
+        chips.forEach(function(_,j){set(j,j===i&&open);});
+        sync();
+      });
+      panels[i].addEventListener('beforematch',function(){chips[i].setAttribute('aria-expanded','true');sync();});
+    });
+    if(all){all.addEventListener('click',function(){var o=!allOpen();chips.forEach(function(_,j){set(j,o);});sync();});}
+    var h=location.hash&&document.getElementById(location.hash.slice(1));
+    if(h){panels.forEach(function(p,i){if(p.contains(h)){set(i,true);sync();}});}
+  }
+  function run(){[].forEach.call(document.querySelectorAll('[data-mehr-wissen]'),init);}
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}else{run();}
+})();
+</script>
+{{- end }}

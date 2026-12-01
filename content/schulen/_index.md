@@ -6,15 +6,11 @@ cascade:
   type: docs
 ---
 
-> Workshops, Koffer und Fortbildungen für Schulen — wir kommen auch zu euch.
+> Workshops, Koffer und Fortbildungen für Schulen – wir kommen auch zu Ihnen.
 
+Sie wollen Maker Education an Ihre Schule bringen? Wir bieten Workshops direkt im Klassenzimmer, Materialkoffer zum Ausleihen und Fortbildungen für Lehrkräfte.
 
-
-
-
-Du willst Maker Education an deine Schule bringen? Wir bieten Workshops direkt im Klassenzimmer, Materialkoffer zum Ausleihen und Fortbildungen für Lehrkräfte.
-
-- Workshops direkt im Klassenzimmer – alle Materialien, Technik und Mentoren inklusive
+- Workshops direkt im Klassenzimmer – alle Materialien, Technik und Mentor:innen inklusive
 - Flexible Formate: Projekttag, Unterrichtsergänzung oder mehrteilige Reihe
 - Förderung über Schule+ oder Startchancen-Programm möglich – 50% Rabatt
 
@@ -33,8 +29,6 @@ Du willst Maker Education an deine Schule bringen? Wir bieten Workshops direkt i
 
 ---
 
-
-
 {{< img src="flyer-angebote-fur-schulen.jpg" width="30%" alt="Flyer mit Übersicht aller Angebote für Schulen" >}}
 
 {{< button href="angebote-schulen.pdf" >}}Alle Angebote als PDF herunterladen{{< /button >}}
@@ -50,8 +44,6 @@ Du willst Maker Education an deine Schule bringen? Wir bieten Workshops direkt i
 ![Schüler beim Workshop mit Tablets und Robotern](img_5598-1-768x1024.jpg)
 ![Kinder bauen und programmieren gemeinsam im Klassenzimmer](img_6851-1024x987.jpg)
 {{< /gallery >}}
-
-
 
 ---
 

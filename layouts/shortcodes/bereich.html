@@ -1,0 +1,17 @@
+{{- /*
+Ein aufklappbarer Bereich innerhalb von {{< mehr-wissen >}}.
+
+@param {string} title   Beschriftung des Chips (Pflicht)
+@param {string} emoji   Optionales Emoji vor der Beschriftung
+@param {string} farbe   orange | teal | lila | coral | blau | gelb | rot (Standard: reihum)
+
+@example {{< bereich title="Finanzierung" emoji="💶" farbe="orange" >}}Markdown{{< /bereich >}}
+*/ -}}
+{{- $items := .Parent.Store.Get "bereiche" | default slice -}}
+{{- .Parent.Store.Set "bereiche" ($items | append (dict
+    "id" .Ordinal
+    "title" (.Get "title" | default (printf "Bereich %d" (add .Ordinal 1)))
+    "emoji" (.Get "emoji")
+    "farbe" (.Get "farbe")
+    "content" .InnerDeindent
+  )) -}}

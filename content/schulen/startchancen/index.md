@@ -102,134 +102,118 @@ weight: 5
 }
 </script>
 
-KidsLab ist eine gemeinnützige Organisation aus Augsburg, die seit Jahren Coding- und Maker-Workshops an Schulen in Schwaben durchführt — von der Grundschule bis zum Gymnasium, mit Material und Technik inklusive. Unsere Angebote sind über das **Chancenbudget (Säule II)** des Startchancen-Programms finanzierbar.
+Wir kommen mit Material und Technik an Ihre Schule – von Klasse 1 bis zum Gymnasium. Finanzierbar über das **Chancenbudget (Säule II)** des Startchancen-Programms.
 
-## Unsere Angebote für Schulen
+- Ab Klasse 1 – für alle Schulformen
+- Material und Technik bringen wir mit
+- Lehrkräfte brauchen keine Vorkenntnisse
+- Gemeinnützig – in Augsburg und ganz Schwaben
 
-Wir kommen direkt an eure Schule — mit allem Equipment, das ihr braucht. Kein Aufwand für die Lehrkraft, keine Anschaffungskosten.
+{{< button href="mailto:gregor@kidslab.de" text="Angebot anfragen" />}} oder telefonisch unter [0821-99951920](tel:+498219995192)
+
+## Unsere Workshops
+
+Alle Workshops leiten unsere Mentor:innen.
 
 {{< cards >}}
 {{< card link="/schulen/roboter-maus/" title="Roboter-Maus" subtitle="Ab Klasse 1 – Programmieren ohne Bildschirm, 2–4 Stunden" emoji="🐭" >}}
 {{< card link="/schulen/scratchjr/" title="ScratchJr & OctoStudio" subtitle="Ab Klasse 1 – Interaktive Geschichten und Spiele, 2–4 Stunden" emoji="🐱" >}}
 {{< card link="/schulen/lego-robotik/" title="LEGO Robotik (Spike Prime)" subtitle="Ab Klasse 3 – Roboter bauen und programmieren, ab 2 Stunden" emoji="🦾" >}}
-{{< card link="/schulen/gameslab-workshop/" title="GamesLab" subtitle="Ab Klasse 5 – Eigene Spiele mit Scratch entwickeln, ab 3 Stunden" emoji="🎮" >}}
 {{< card link="/schulen/3d-druck/" title="3D-Druck & CAD" subtitle="Ab Klasse 3 – Vom Design zum Objekt mit TinkerCAD, ab 3 Stunden" emoji="🖨️" >}}
+{{< card link="/schulen/gameslab-workshop/" title="GamesLab" subtitle="Ab Klasse 5 – Eigene Spiele mit Scratch entwickeln, ab 3 Stunden" emoji="🎮" >}}
 {{< card link="/schulen/ki-robolehrer/" title="KI: Robolehrer an die Macht?" subtitle="Ab Klasse 7 – KI-Ethik per Rollenspiel, kostenfrei!" emoji="🤖" >}}
-{{< card link="/schulen/ki-fuer-lehrkraefte/" title="KI für Lehrkräfte" subtitle="Fortbildung – Praxisnah & rechtssicher" emoji="🧑‍🏫" >}}
 {{< card link="/schulen/makerspace/" title="MakerSpace in der Schule" subtitle="Projekttag & Beratung – 3D-Druck, Robotik & Coding" emoji="🔧" >}}
+{{< card link="/schulen/ki-fuer-lehrkraefte/" title="KI für Lehrkräfte" subtitle="Fortbildung – Praxisnah & rechtssicher" emoji="🧑‍🏫" >}}
 {{< /cards >}}
 
-Alle Workshops werden von unseren Mentoren durchgeführt. Die Lehrkraft muss keine Vorkenntnisse mitbringen und kann die Stunde als Begleitung oder Pause nutzen.
+## So läuft es ab
 
----
+{{% steps %}}
 
-## Finanzierung über das Startchancen-Programm
+### Kontakt aufnehmen
 
-Das Startchancen-Programm (Laufzeit 2024–2034) stellt Schulen in herausfordernden Lagen zusätzliche Mittel zur Verfügung. Für externe Partner wie KidsLab ist **Säule II (Chancenbudget)** relevant:
+Per E-Mail an [gregor@kidslab.de](mailto:gregor@kidslab.de) oder unter 0821-99951920. Wir beraten, welches Angebot zu Ihrer Schule passt.
 
-- **Wer entscheidet?** Die Schulleitung entscheidet eigenständig und bedarfsorientiert — Bayern gibt keinen verbindlichen Maßnahmenkatalog vor.
-- **Wie viel Budget?** Durchschnittlich rund **82.000 € pro Schule und Jahr** (Säule II Chancenbudget).
-- **Wie wird abgerechnet?** Per Honorar- oder Dienstleistungsvertrag; staatliche Schulen wickeln Zahlungen über das Portal **at:las** des Bayerischen Landesamts für Schule ab.
-- **Wie viele Schulen?** Allein in Augsburg-Stadt nehmen **25 Schulen** teil, bayernweit rund **580 Schulen**.
+### Angebot erhalten
+
+Schriftlich, als Honorar- oder Dienstleistungsvertrag.
+
+### Workshop
+
+Wir kommen mit allem Equipment an Ihre Schule.
+
+### Abrechnung
+
+Staatliche Schulen zahlen bequem über das Portal at:las.
+
+{{% /steps %}}
+
+{{< mehr-wissen title="Mehr wissen" text="Details zu Finanzierung, Praxis und häufigen Fragen – zum Aufklappen." >}}
+
+{{< bereich title="Finanzierung" emoji="💶" farbe="orange" >}}
+Das Startchancen-Programm läuft von 2024 bis 2034. Für externe Partner wie uns ist **Säule II, das Chancenbudget**, relevant.
+
+- **Wer entscheidet?** Die Schulleitung – eigenständig und nach Bedarf. Bayern gibt keinen verbindlichen Maßnahmenkatalog vor.
+- **Wie viel Budget?** Durchschnittlich rund **82.000 € pro Schule und Jahr**.
+- **Wie wird abgerechnet?** Per Honorar- oder Dienstleistungsvertrag. Staatliche Schulen zahlen über **at:las** (Bayerisches Landesamt für Schule).
+- **Wie viele Schulen?** 25 in Augsburg-Stadt, rund 580 in Bayern.
 
 {{< callout type="info" >}}
-**Nicht am Startchancen-Programm?** Kein Problem. KidsLab-Workshops sind auch über das Förderprogramm **Schule+** mit 50 % Rabatt buchbar — oder direkt aus dem Schulbudget.
+**Nicht im Startchancen-Programm?** Dann geht es über das Förderprogramm **Schule+** mit 50 % Rabatt – oder direkt aus dem Schulbudget.
 {{< /callout >}}
+{{< /bereich >}}
 
-### So läuft die Beauftragung ab
+{{< bereich title="Praxisbeispiele" emoji="🏫" farbe="teal" >}}
+### Technik-AG an der Drei-Auen-Grundschule
 
-1. **Kontakt aufnehmen:** [gregor@kidslab.de](mailto:gregor@kidslab.de) oder 0821-99951920 — wir beraten, welches Angebot zu eurer Schule passt.
-2. **Angebot einholen:** KidsLab erstellt ein schriftliches Angebot für das Honorar- oder Dienstleistungsvertrag.
-3. **Workshop durchführen:** Wir kommen mit allem Equipment direkt in eure Schule.
-4. **Rechnung über at:las:** Staatliche Schulen begleichen die Rechnung bequem über das at:las-Portal.
+Seit 2024 in Augsburg-Oberhausen, jedes Halbjahr ein neuer Schwerpunkt:
 
----
+- **Scratch:** eigene Spiele und Animationen ohne Vorkenntnisse
+- **GamesLab:** Spieleentwicklung – ein Teilnehmer gewann einen Kategorie-Preis beim Augsburger GamesPreis
+- **LEGO Spike Prime:** Roboter bauen und programmieren
+- **Stop-Motion (aktuell, 2025/26):** eigene Trickfilme
 
-## Unsere Erfahrung an Startchancen-Schulen
+> „Kaum lagen die Teile auf dem Tisch, wurde schon gebaut, gesteckt und getestet."
 
-KidsLab arbeitet bereits erfolgreich mit Startchancen-Schulen in Augsburg zusammen. Drei Beispiele aus der Praxis:
+[Zum Bericht über die Technik-AG](/blog/technik-ag-drei-auen-schule-startchancen/)
 
-### Drei-Auen-Grundschule Augsburg-Oberhausen
+### Demokratie in Minecraft an der Martinsschule
 
-Die Drei-Auen-Grundschule nimmt seit 2024 am Startchancen-Programm teil. KidsLab betreibt dort eine **Technik-AG**, die sich von Semester zu Semester weiterentwickelt:
+Schüler:innen planen gemeinsam eine digitale Stadt in Luanti (Open Source) und treffen Entscheidungen per Konsensomat. [Mehr zu Demokratie in Minecraft](/blog/demokratie-in-der-mincraft-welt-in-biberbach/)
 
-- **Phase 1:** Einstieg in die Programmierung mit **Scratch** — eigene Spiele und Animationen ohne Vorkenntnisse
-- **Phase 2:** Spieleentwicklung im **GamesLab** — ein Teilnehmer gewann einen **Kategorie-Preis** beim Augsburger GamesPreis (verliehen durch Digitalminister Mehring)
-- **Phase 3:** Robotik mit **LEGO Spike Prime** — eigene Roboter bauen, Motoren und Sensoren verbinden, per Programm steuern
-- **Phase 4 (aktuell, Schuljahr 2025/26):** **Stop-Motion-Videos** — die Schülerinnen und Schüler produzieren eigene Trickfilme und verbinden dabei Kreativität, Technik und Storytelling
+### MakerSpace-Aufbau
 
-> "Die Begeisterung war sofort spürbar: Kaum lagen die Teile auf dem Tisch, wurde schon gebaut, gesteckt und getestet."
+Wir beraten eine weitere Augsburger Startchancen-Schule beim eigenen MakerSpace – von Raum und Ausstattung bis zur Einführung der Lehrkräfte. [Zum MakerSpace-Angebot](/schulen/makerspace/)
+{{< /bereich >}}
 
-[Mehr zur Technik-AG an der Drei-Auen-Schule →](/blog/technik-ag-drei-auen-schule-startchancen/)
-
-### Demokratie in Minecraft — Martinsschule Augsburg
-
-An der Martinsschule in Augsburg führte KidsLab das Format **Demokratie in Minecraft** durch: Schülerinnen und Schüler planen und gestalten gemeinsam eine digitale Stadt in Luanti/Minetest (Open Source), treffen demokratische Entscheidungen per Konsensomat und erleben direkte Beteiligung — digital und analog zugleich.
-
-[Mehr zu Demokratie in Minecraft →](/blog/demokratie-in-der-mincraft-welt-in-biberbach/)
-
-### MakerSpace-Aufbau — Schule in Vorbereitung
-
-KidsLab berät aktuell eine weitere Startchancen-Schule in Augsburg beim Aufbau eines schuleigenen MakerSpaces: von der Raumplanung über die Ausstattung (3D-Drucker, Roboter, Coding-Material) bis zur Einführung von Lehrkräften. Das Format kombiniert Projekttag und Beratung.
-
-[Mehr zum MakerSpace-Angebot →](/schulen/makerspace/)
-
----
-
-## Für welche Schulen
-
-KidsLab richtet sich an alle Schulformen — mit dem Schwerpunkt auf Augsburg und Schwaben:
-
-| Schulform | Empfohlene Angebote |
+{{< bereich title="Welche Schulform?" emoji="🎒" farbe="lila" >}}
+| Schulform | Empfohlene Workshops |
 |-----------|---------------------|
 | Grundschule (Kl. 1–4) | Roboter-Maus, ScratchJr, LEGO Robotik, 3D-Druck |
 | Mittelschule (Kl. 5–9) | GamesLab, LEGO Robotik, 3D-Druck, KI-Workshop |
-| Gymnasium / Realschule | GamesLab, KI-Workshops, MakerSpace, Minecraft-Demokratie |
+| Gymnasium, Realschule | GamesLab, KI-Workshops, MakerSpace, Demokratie in Minecraft |
 | Förderschule | Roboter-Maus, ScratchJr (individuell angepasst) |
-| Lehrkräfte aller Schulformen | KI für Lehrkräfte (Fortbildung) |
+| Lehrkräfte | KI für Lehrkräfte (Fortbildung) |
+{{< /bereich >}}
 
-Wir sind **gemeinnützig**, haben keine kommerziellen Interessen und sind vollständig auf Bildung ausgerichtet. Alle Werkzeuge, die wir einsetzen (Scratch, Luanti/Minetest, TinkerCAD), sind kostenlos und datenschutzfreundlich.
+{{< bereich title="Häufige Fragen" emoji="❓" farbe="blau" >}}
+**Ist KidsLab nur für Startchancen-Schulen buchbar?**\
+Nein. Wir arbeiten mit allen Schulen in Augsburg und Schwaben. Ohne Startchancen-Status gibt es Schule+ (50 % Förderung) oder die reguläre Buchung. Wir beraten Sie gern zu den Fördermöglichkeiten.
 
----
+**Wie findet die Schulleitung externe Partner?**\
+Über die Startchancen-Pinnwand im bayerischen Schulportal (km.bayern.de), über Empfehlungen anderer Schulen oder direkt. KidsLab ist auf der Pinnwand eingetragen.
 
-## Häufige Fragen
+**Muss die Lehrkraft etwas vorbereiten?**\
+Nein. Unsere Mentor:innen leiten den Workshop und bringen alles mit. Die Lehrkraft braucht keine Vorkenntnisse.
 
-**Was kann ich mit dem Chancenbudget des Startchancen-Programms finanzieren?**
+**Welche Software setzen Sie ein?**\
+Kostenlose und datenschutzfreundliche Werkzeuge wie Scratch, Luanti/Minetest und TinkerCAD. Für die Schule entstehen keine Lizenzkosten.
+{{< /bereich >}}
 
-Das Chancenbudget (Säule II) finanziert außerschulische Angebote, AGs, Workshops und Kooperationen mit externen Partnern. Die Schulleitung entscheidet eigenständig — Bayern gibt keinen festen Katalog vor. Das durchschnittliche Budget liegt bei rund 82.000 € pro Schule und Jahr. Coding- und Maker-Workshops von KidsLab sind ein typisches Beispiel für förderfähige Maßnahmen.
+{{< /mehr-wissen >}}
 
-**Wer entscheidet über die Beauftragung externer Anbieter?**
-
-Die Schulleitung entscheidet eigenständig und bedarfsorientiert. Bayern schreibt — anders als z.B. Baden-Württemberg oder Berlin — keinen verbindlichen Maßnahmenkatalog vor. Das ist bewusst: Die Schulen sollen selbst wählen, was zu ihrer Situation passt.
-
-**Wie finde ich externe Partner für das Chancenbudget?**
-
-Über die **Startchancen-Pinnwand** im bayerischen Schulportal (km.bayern.de), über direkte Empfehlungen anderer Schulen oder über Internetrecherche. KidsLab ist auf der Pinnwand eingetragen und steht für direkte Anfragen zur Verfügung.
-
-**Ist KidsLab nur für Startchancen-Schulen?**
-
-Nein — KidsLab bietet Workshops für alle Schulen in Augsburg und Schwaben. Für Schulen ohne Startchancen-Status gibt es das Programm **Schule+** (50 % Förderung) oder reguläre Buchung. Wir beraten gerne zu Fördermöglichkeiten.
-
-**Welche Workshops eignen sich für die Grundschule?**
-
-Ab Klasse 1: Roboter-Maus (Programmieren ohne Bildschirm), ScratchJr/OctoStudio (Geschichten und Spiele). Ab Klasse 3: LEGO Robotik mit Spike Prime, 3D-Druck & CAD mit TinkerCAD. Alle Materialien werden mitgebracht.
-
-**Wie viele Startchancen-Schulen gibt es in Augsburg und Bayern?**
-
-Allein in Augsburg-Stadt nehmen 25 Schulen am Startchancen-Programm teil (Kohorten 2024/25 und 2025/26). Bayern gesamt: rund 580 Schulen, davon etwa 60 % Grundschulen und Förderschulen.
-
----
-
-## Kontakt
-
-**KidsLab gGmbH** — gemeinnützige Gesellschaft für digitale Bildung, Augsburg
-
-- E-Mail: [gregor@kidslab.de](mailto:gregor@kidslab.de)
-- Telefon / WhatsApp: [0821-99951920](tel:+498219995192)
-- Adresse: Augsburg, Bayern
-
-Wir antworten in der Regel innerhalb von 24 Stunden und vereinbaren gerne ein kurzes Telefonat, um das passende Angebot für eure Schule zu besprechen.
+{{< cta title="Passt das zu Ihrer Schule?" href="mailto:gregor@kidslab.de" button="Angebot anfragen" >}}
+Schreiben Sie uns kurz – wir antworten meist innerhalb von 24 Stunden. Oder rufen Sie an: [0821-99951920](tel:+498219995192) (auch WhatsApp).
+{{< /cta >}}
 
 {{< newsletter title="Infos für Schulen & Lehrkräfte" text="Neue Workshop-Angebote, Fortbildungen und Fördermöglichkeiten — direkt per E-Mail." >}}
-
-*Zuletzt aktualisiert: Juni 2026*
