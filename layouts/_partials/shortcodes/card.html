@@ -1,7 +1,7 @@
 {{- $link := .link -}}
 {{- $title := .title -}}
 {{- $icon := .icon -}}
-{{- $emoji := .emoji -}}
+{{- $emoji := .emoji -}}{{- /* KidsLab: Emoji als Bildmarke */ -}}
 {{- $subtitle := .subtitle -}}
 {{- $image := .image -}}
 {{- $alt := .alt | default $title -}}
@@ -9,7 +9,7 @@
 {{- $height := .height -}}
 {{- $imageStyle := .imageStyle -}}
 {{- $tag := .tag -}}
-{{- $tagColor := .tagColor | default .tagType | default "" -}}
+{{- $tagColor := .tagColor | default .tagType | default "" -}}{{- /* Compatibility with previous parameter. */ -}}
 {{- $tagBorder := not (eq .tagBorder false) | default true }}
 {{- $tagIcon := .tagIcon -}}
 
@@ -24,13 +24,9 @@
 {{- $external := strings.HasPrefix $link "http" -}}
 {{- $href := cond (strings.HasPrefix $link "/") ($link | relURL) $link -}}
 
-<a
-  class="hextra-card hx:group hx:flex hx:flex-col hx:justify-start hx:overflow-hidden hx:rounded-lg hx:border hx:border-gray-200 hx:text-current hx:no-underline hx:dark:shadow-none hx:hover:shadow-gray-100 hx:dark:hover:shadow-none hx:shadow-gray-100 hx:active:shadow-sm hx:active:shadow-gray-200 hx:transition-all hx:duration-200 {{ $linkClass }}"
-  {{- if $link -}}
-    href="{{ $href }}"
-    {{ with $external }}target="_blank" rel="noreferrer"{{ end -}}
-  {{- end -}}
->
+
+{{- /* Keep the opening tag on one line: when nested, a lone ">" is parsed as a blockquote marker. */ -}}
+<a class="hextra-card hx:group hx:flex hx:flex-col hx:justify-start hx:overflow-hidden hx:rounded-lg hx:border hx:border-gray-200 hx:text-current hx:no-underline hx:dark:shadow-none hx:hover:shadow-gray-100 hx:dark:hover:shadow-none hx:shadow-gray-100 hx:active:shadow-sm hx:active:shadow-gray-200 hx:transition-all hx:duration-200 {{ $linkClass }}"{{ if $link }} href="{{ $href }}"{{ with $external }} target="_blank" rel="noreferrer"{{ end }}{{ end }}>
   {{- with $image -}}
     <img
       alt="{{ $alt }}"
@@ -56,8 +52,8 @@
     {{- $padding = "hx:pt-2 hx:px-4" -}}
   {{- end -}}
 
-  <div class="hx:mt-auto {{ with $emoji }}hx:text-center{{ end }}">
-    <span class="hextra-card-icon hx:flex hx:font-semibold hx:items-start hx:gap-2 {{ $padding }} hx:text-gray-700 hx:hover:text-gray-900 hx:dark:text-neutral-200 hx:dark:hover:text-neutral-50 {{ with $emoji }}hx:justify-center{{ end }}">
+  <div class="{{ if or $image $emoji }}hx:mt-auto{{ end }}{{ with $emoji }} hx:text-center{{ end }}">
+    <span class="hextra-card-icon hx:flex hx:font-semibold hx:items-start hx:gap-2 {{ $padding }} hx:text-gray-700 hx:hover:text-gray-900 hx:dark:text-neutral-200 hx:dark:hover:text-neutral-50{{ with $emoji }} hx:justify-center{{ end }}">
       {{- with $icon }}{{ partial "utils/icon.html" (dict "name" $icon) -}}{{- end -}}
       {{- $title -}}
     </span>

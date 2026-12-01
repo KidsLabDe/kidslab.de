@@ -5,7 +5,7 @@ layout: blog-list
 aliases:
   - /neuigkeiten
 cascade:
-  - _target:
+  - target:
       kind: page
     type: blog
     sidebar:

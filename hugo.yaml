@@ -1,5 +1,5 @@
 baseURL: https://kidslab.de/
-languageCode: de
+locale: de
 defaultContentLanguage: de
 defaultContentLanguageInSubdir: false
 
@@ -85,8 +85,8 @@ params:
 # Languages
 languages:
   de:
-    languageName: Deutsch
-    languageCode: de
+    label: Deutsch
+    locale: de
     weight: 1
     title: "KidsLab – Digitale Bildung für junge Menschen ッ"
     params:
@@ -123,8 +123,8 @@ languages:
             icon: github
 
   en:
-    languageName: English
-    languageCode: en
+    label: English
+    locale: en
     weight: 2
     title: "KidsLab – Digital Education for Kids and Teens ッ"
     params:

@@ -3,7 +3,7 @@ title: KidsLab
 description: "KidsLab Augsburg: Coding and maker workshops for kids and schools. Robotics, Scratch, 3D printing, game development — nonprofit, inclusive, hands-on."
 type: docs
 cascade:
-  - _target:
+  - target:
       kind: '{page,section}'
     type: docs
 ---

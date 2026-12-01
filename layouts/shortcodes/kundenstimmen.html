@@ -3,7 +3,7 @@
   Params: tag (optional, filtert nach tags), limit (optional)
 */ -}}
 {{- $tag := .Get "tag" -}}
-{{- $items := site.Data.kundenstimmen | default slice -}}
+{{- $items := hugo.Data.kundenstimmen | default slice -}}
 {{- if $tag }}{{ $items = where $items "tags" "intersect" (slice $tag) }}{{ end -}}
 {{- $items = sort $items "datum" "desc" -}}
 {{- with .Get "limit" }}{{ $items = first (int .) $items }}{{ end -}}

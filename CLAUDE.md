@@ -26,6 +26,8 @@ hugo --minify
 
 ### Deployment
 
+- Hugo-Version ist in `.github/workflows/deploy.yml` fest gepinnt (aktuell 0.171.0, Hextra-Theme Stand Nov. 2026). Vor einem Update lokal mit der neuen Version bauen; Theme-Overrides (`layouts/_partials/sidebar.html`, `layouts/_partials/shortcodes/card.html`, `layouts/docs/single.html`) bei Theme-Updates mit der neuen Theme-Datei abgleichen.
+
 - **Production:** https://kidslab.de (auto-deploy via GitHub Action bei Push auf `main`)
 - GitHub Action: `.github/workflows/deploy.yml`
 - Docker: Multi-stage Build (hugomods/hugo → nginx:alpine), Image auf GHCR
