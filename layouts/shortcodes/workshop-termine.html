@@ -21,27 +21,50 @@
   <p>Alle aktuellen Termine und den Newsletter für neue Workshops findest du unter <a href="{{ relref .Page "/kurse/workshops" }}">Aktuelle Workshops</a>.</p>
 </div>
 {{- else -}}
-<div class="workshop-box">
-  <ul class="workshop-facts">
-    <li><strong>Preis:</strong> {{ $p.preis }}{{ if ne $p.preis "kostenlos" }} (<a href="{{ relref .Page "/ueber-kidslab/kursgebuehren" }}">Ermäßigung möglich</a>){{ end }}</li>
-    <li><strong>Ort:</strong> {{ $p.ort }}</li>
-    {{- if $p.ab_18 }}<li><strong>Für Erwachsene</strong></li>{{ end }}
-  </ul>
-  <h3 class="workshop-termine-titel">Termine</h3>
-  {{- range $p.termine }}
-  <div class="workshop-termin{{ if not .frei }} workshop-termin--voll{{ end }}">
-    <div class="workshop-termin-kopf">
-      <span>{{ with .titel }}{{ . }}{{ else }}{{ if eq .art "series" }}Kursreihe{{ else }}Einzeltermin{{ end }}{{ end }}
-        {{- if eq .art "series" }} · {{ len .daten }} Termine, nur zusammen buchbar{{ end }}</span>
-      <span class="workshop-status">{{ if .frei }}freie Plätze{{ else }}ausgebucht{{ end }}</span>
+{{- $eigene := eq $page .Page -}}
+<div class="kl-ws">
+  {{- if $eigene }}{{ with $p.image }}{{ with $page.Resources.GetMatch . }}
+  {{- $img := .Fill "1200x560 webp q80 Smart" }}
+  <img class="kl-ws__bild" src="{{ $img.RelPermalink }}" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="{{ $page.Title }}">
+  {{- end }}{{ end }}{{ end }}
+  <div class="kl-ws__box">
+    <div class="kl-ws__facts">
+      <span class="kl-tag kl-tag--orange">💶 {{ $p.preis }}</span>
+      {{- with $p.ort }}<span class="kl-tag kl-tag--blau">📍 {{ . }}</span>{{ end }}
+      {{- if $p.ab_18 }}<span class="kl-tag kl-tag--lila">Für Erwachsene</span>{{ end }}
+      {{- if ne $p.preis "kostenlos" }}<a class="kl-ws__erm" href="{{ relref .Page "/ueber-kidslab/kursgebuehren" }}">Ermäßigung möglich</a>{{ end }}
     </div>
-    <ul>
-      {{- range .daten }}
-      <li>{{ time.AsTime .datum | time.Format ":date_full" }}, {{ .start }}{{ with .ende }}–{{ . }}{{ end }} Uhr{{ if ne .ort $p.ort }} · {{ .ort }}{{ end }}</li>
+    {{- range $p.termine }}
+    {{- $t := . -}}
+    {{- $tage := slice -}}{{- $zeiten := slice -}}{{- $orte := slice -}}
+    {{- range .daten }}{{ $tage = $tage | append ((time.AsTime .datum).Weekday) }}{{ $zeiten = $zeiten | append (printf "%s-%s" .start .ende) }}{{ $orte = $orte | append .ort }}{{ end -}}
+    {{- $einheitlich := and (eq (len (uniq $zeiten)) 1) (eq (len (uniq $orte)) 1) -}}
+    <div class="kl-ws__termin{{ if not .frei }} kl-ws__termin--voll{{ end }}">
+      <div class="kl-ws__kopf">
+        <span class="kl-ws__titel">{{ with .titel }}{{ . }}{{ else }}{{ if eq $t.art "series" }}Kursreihe{{ else }}Einzeltermin{{ end }}{{ end }}</span>
+        <span class="kl-ws__status">{{ if .frei }}freie Plätze{{ else }}ausgebucht{{ end }}</span>
+      </div>
+      {{- if gt (len .daten) 0 }}
+      {{- $d0 := index .daten 0 }}
+      <p class="kl-ws__info">
+        {{- if eq .art "series" }}{{ len .daten }} Termine, nur zusammen buchbar{{ if $einheitlich }} · {{ end }}{{ end -}}
+        {{- if $einheitlich }}{{ if eq (len (uniq $tage)) 1 }}immer {{ lower (time.AsTime $d0.datum | time.Format "Monday") }}s, {{ end }}{{ $d0.start }}{{ with $d0.ende }}–{{ . }}{{ end }} Uhr{{ if ne $d0.ort $p.ort }} · {{ $d0.ort }}{{ end }}{{ end -}}
+      </p>
+      <ul class="kl-ws__daten">
+        {{- range .daten }}
+        {{- $dt := time.AsTime .datum }}
+        <li class="kl-ws__datum"><span class="kl-ws__wt">{{ $dt | time.Format "Mon" }}</span><span class="kl-ws__tag">{{ $dt | time.Format "2. Jan" }}</span>{{ if not $einheitlich }}<span class="kl-ws__zeit">{{ .start }}{{ with .ende }}–{{ . }}{{ end }}{{ if ne .ort $p.ort }} · {{ .ort }}{{ end }}</span>{{ end }}</li>
+        {{- end }}
+      </ul>
       {{- end }}
-    </ul>
+    </div>
+    {{- end }}
+    {{- $frei := where $p.termine "frei" true }}
+    {{- if $frei }}
+    <a class="kl-ws__cta" href="{{ $p.booking_url }}">Jetzt anmelden</a>
+    {{- else }}
+    <a class="kl-ws__cta kl-ws__cta--voll" href="{{ $p.booking_url }}">Ausgebucht – zur Anmeldeseite</a>
+    {{- end }}
   </div>
-  {{- end }}
-  <p class="workshop-cta"><a class="btn-shortcode btn-primary" href="{{ $p.booking_url }}">Jetzt anmelden</a></p>
 </div>
 {{- end -}}

@@ -823,3 +823,123 @@ nav .navbar-title,
 .dark .kl-post__media { background: #0f172a; }
 
 @media (prefers-reduced-motion: reduce) { .kl-post { transition: none; } }
+
+/* --------------------------------------------------------------------------
+   Workshop-Seiten aus MentiPlanner: Bild, Eckdaten-Chips, Datumskacheln
+   -------------------------------------------------------------------------- */
+
+.kl-ws { margin: 1rem 0 2rem; }
+
+.content .kl-ws__bild,
+.kl-ws__bild {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1200 / 560;
+  object-fit: cover;
+  border: 2px solid #1a1a1a;
+  border-radius: 16px;
+  box-shadow: 5px 5px 0 #1a1a1a;
+  margin: 0 0 1.5rem;
+}
+
+.kl-ws__box {
+  background: #ffffff;
+  border: 2px solid #1a1a1a;
+  border-radius: 12px;
+  padding: clamp(1rem, 3vw, 1.5rem);
+  box-shadow: 5px 5px 0 #F7D94C;
+}
+
+.kl-ws__facts {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+.kl-ws__facts .kl-tag { font-size: 0.9rem; padding: 0.45rem 0.8rem; }
+.kl-ws__erm { font-size: 0.875rem; margin-left: 0.25rem; }
+
+.kl-ws__termin {
+  border-top: 1px solid #E5DFD0;
+  padding: 1rem 0 0.25rem;
+}
+.kl-ws__kopf {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+}
+.kl-ws__titel { font-weight: 700; color: #111111; }
+.kl-ws__status {
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0.25rem 0.6rem;
+  border-radius: 999px;
+  background: #d8f0ea;
+  color: #0f6b5c;
+}
+.kl-ws__termin--voll .kl-ws__status { background: #fbd7d1; color: #7a1f12; }
+.kl-ws__termin--voll .kl-ws__daten { opacity: 0.55; }
+
+.content .kl-ws__info,
+.kl-ws__info { margin: 0.35rem 0 0.75rem; font-size: 0.9rem; color: #475569; }
+
+.content ul.kl-ws__daten,
+.kl-ws__daten {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(92px, 1fr));
+  gap: 0.5rem;
+}
+.content .kl-ws__daten li,
+.kl-ws__datum {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 0.5rem 0.25rem;
+  border: 1px solid #E5DFD0;
+  border-radius: 8px;
+  background: #FBF8F3;
+  line-height: 1.2;
+}
+.kl-ws__wt { font-size: 0.75rem; color: #64748b; text-transform: uppercase; letter-spacing: 0.02em; }
+.kl-ws__tag { font-weight: 700; color: #111111; font-size: 0.95rem; }
+.kl-ws__zeit { font-size: 0.75rem; color: #475569; margin-top: 0.15rem; }
+
+.content a.kl-ws__cta,
+.kl-ws__cta {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 48px;
+  margin-top: 1.25rem;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  background: #2563eb;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 1.05rem;
+  text-decoration: none;
+  transition: transform 120ms cubic-bezier(0.2, 0.7, 0.2, 1), background 120ms, box-shadow 120ms;
+}
+.content a.kl-ws__cta:hover,
+.kl-ws__cta:hover { background: #1d4ed8; color: #ffffff; transform: translateY(-1px); box-shadow: 0 4px 8px rgba(17, 17, 17, 0.12); }
+.kl-ws__cta:focus-visible { outline: 3px solid #F7D94C; outline-offset: 2px; }
+
+.dark .kl-ws__box { background: #1e293b; border-color: #f1f5f9; }
+.dark .kl-ws__titel, .dark .kl-ws__tag { color: #f1f5f9; }
+.dark .kl-ws__datum, .dark .content .kl-ws__daten li { background: #0f172a; border-color: rgba(255, 255, 255, 0.12); }
+.dark .kl-ws__info { color: #cbd5e1; }
+.dark .kl-ws__termin { border-color: rgba(255, 255, 255, 0.12); }
+.content a.kl-ws__cta--voll,
+.kl-ws__cta--voll { background: #ffffff; color: #1e293b; border: 2px solid #1a1a1a; }
+.content a.kl-ws__cta--voll:hover,
+.kl-ws__cta--voll:hover { background: #F3EDE1; color: #111111; }
+.dark .kl-ws__cta--voll { background: transparent; color: #f1f5f9; border-color: #f1f5f9; }

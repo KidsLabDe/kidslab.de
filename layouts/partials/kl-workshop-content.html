@@ -1,0 +1,51 @@
+{{- /*
+Inhalt einer aus MentiPlanner synchronisierten Workshop-Seite.
+Der Text kommt unverändert aus MentiPlanner; hier wird er nur gegliedert:
+der erste Abschnitt (und "Für wen?") bleibt sichtbar, alle weiteren
+h2-Abschnitte landen als Aufklapp-Chips unter "Mehr wissen".
+*/ -}}
+{{- $html := string .Content -}}
+{{- $parts := split $html "<h2" -}}
+{{- $sichtbar := index $parts 0 -}}
+{{- $chips := slice -}}
+{{- $emojis := dict
+    "ablauf" "🕹️" "so läuft" "🕹️" "termin" "📅" "brauchst" "🎒" "mitbringen" "🎒" "material" "🎒"
+    "sicherheit" "🔒" "kosten" "💶" "preis" "💶" "ort" "📍" "anfahrt" "📍" "lern" "🧠" "was ist" "💡"
+    "kontakt" "✉️" "eltern" "👪" "hinweis" "ℹ️" -}}
+{{- $farben := slice "orange" "teal" "lila" "blau" "coral" "gelb" "rot" -}}
+{{- range $i, $p := after 1 $parts -}}
+  {{- $sec := printf "<h2%s" $p -}}
+  {{- $kopf := index (findRESubmatch `(?s)^<h2[^>]*>(.*?)</h2>` $sec 1) 0 -}}
+  {{- $titel := trim (plainify (index $kopf 1)) " \n" -}}
+  {{- $id := "" -}}
+  {{- with findRESubmatch `id="([^"]+)"` (index $kopf 0) 1 }}{{ $id = index (index . 0) 1 }}{{ end -}}
+  {{- $body := strings.TrimPrefix (index $kopf 0) $sec -}}
+  {{- $lt := lower $titel -}}
+  {{- if or (eq $i 0) (findRE `für wen|alter` $lt 1) -}}
+    {{- $sichtbar = printf "%s%s" $sichtbar $sec -}}
+  {{- else -}}
+    {{- $emoji := "✨" -}}
+    {{- range $k, $v := $emojis }}{{ if in $lt $k }}{{ $emoji = $v }}{{ end }}{{ end -}}
+    {{- $chips = $chips | append (dict "id" $id "titel" $titel "emoji" $emoji "body" $body "farbe" (index $farben (mod (len $chips) (len $farben)))) -}}
+  {{- end -}}
+{{- end -}}
+{{- if le (len $chips) 1 -}}
+  {{ $html | safeHTML }}
+{{- else -}}
+  {{ $sichtbar | safeHTML }}
+  <h2 id="mehr-wissen">Mehr wissen</h2>
+  <div class="kl-mw" data-mehr-wissen>
+    <div class="kl-mw-chips" role="group" aria-label="Mehr wissen">
+      {{- range $chips }}
+      <button type="button" class="kl-chip kl-chip--{{ .farbe }}" aria-expanded="false" aria-controls="{{ .id }}"><span class="kl-chip__emoji" aria-hidden="true">{{ .emoji }}</span><span>{{ .titel }}</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5"/></svg></button>
+      {{- end }}
+      <button type="button" class="kl-mw-all" data-label-open="Alles anzeigen" data-label-close="Alles zuklappen">Alles anzeigen</button>
+    </div>
+    {{- range $chips }}
+    <div class="kl-mw-panel kl-mw-panel--{{ .farbe }}" id="{{ .id }}" hidden="until-found">
+      <div class="kl-mw-panel__title"><span aria-hidden="true">{{ .emoji }}</span> {{ .titel }}</div>
+      {{ .body | safeHTML }}
+    </div>
+    {{- end }}
+  </div>
+{{- end -}}
