@@ -11,8 +11,8 @@ dauer: "2 Stunden"
 ort: "KidsLab"
 ab_18: false
 archiviert: false
-naechster_termin: "2026-11-30"
-letzter_termin: "2026-11-23"
+naechster_termin: "2026-12-07"
+letzter_termin: "2026-11-30"
 image: "minnimakernachmittag-workshop-kinder-augsburg.webp"
 images: ["minnimakernachmittag-workshop-kinder-augsburg.webp"]
 termine:
@@ -21,10 +21,6 @@ termine:
     preis: "130,00 €"
     frei: false
     daten:
-      - datum: "2026-11-30"
-        start: "16:00"
-        ende: "18:00"
-        ort: "KidsLab"
       - datum: "2026-12-07"
         start: "16:00"
         ende: "18:00"
