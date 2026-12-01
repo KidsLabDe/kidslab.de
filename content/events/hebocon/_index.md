@@ -3,9 +3,30 @@ title: "Shitty Robots — HeboCon"
 linkTitle: Shitty Robots
 ---
 
-> Der Wettbewerb für die schlechtesten Roboter der Welt — je kaputter, desto besser! Roboter aus Schrott bauen, gegeneinander antreten lassen und dabei eine Menge lernen.
+> Der Wettbewerb für die schlechtesten Roboter der Welt – je kaputter, desto besser! Roboter aus Schrott bauen, gegeneinander antreten lassen und dabei eine Menge lernen.
 
+- **Alter:** ab 8 Jahren (mit Betreuung auch jünger)
+- **Gruppengröße:** 10–30 Kinder
+- **Dauer:** 2–4 Stunden, je nach Format
+- **Vorkenntnisse:** keine – das ist der Witz daran
 
+{{% steps %}}
+
+### Elektroschrott zerlegen
+
+Alte Wecker, Fernbedienungen, Handys, Taschenlampen – alles wird auseinandergenommen. Darin stecken Motoren, Zahnräder, LEDs und Schalter.
+
+### Roboter bauen
+
+Mit Heißkleber, Kabelbindern und viel Fantasie entstehen die Roboter. Keine Bauanleitung – Hauptsache, das Ding bewegt sich irgendwie.
+
+### Roboter-Battle!
+
+Wer schiebt wen von der Platte? Wer bleibt am längsten stehen? Preise gibt es in verschiedenen Kategorien – nicht nur für den „Besten".
+
+{{% /steps %}}
+
+{{< button href="/ueber-kidslab/kontakt/" text="Shitty Robots buchen" />}} für Schulen, Jugendzentren, Festivals oder Firmenevents – wir bringen das komplette Equipment mit.
 
 {{< gallery cols=3 >}}
   ![Kinder beim Zerlegen von Elektroschrott](shitty-robots-kinder-elektronik-werkstatt.jpg)
@@ -15,70 +36,37 @@ linkTitle: Shitty Robots
   ![Elektroschrott-Bauteile Nahaufnahme](shitty-robots-elektroschrott-bauteile.jpg)
 {{< /gallery >}}
 
-## Was ist HeboCon / Shitty Robots?
+{{< mehr-wissen title="Mehr wissen" >}}
 
-**HeboCon** ist ursprünglich in Japan entstanden — als Wettbewerb für alle, die keine Ahnung von Robotik haben, aber trotzdem Roboter bauen wollen. Der Begriff "Heboi" stammt aus dem Japanischen und bedeutet so viel wie "minderwertig" oder "schlecht gemacht".
+{{< bereich title="Was ist HeboCon?" emoji="🤖" farbe="orange" >}}
+**HeboCon** stammt aus Japan – ein Wettbewerb für alle, die keine Ahnung von Robotik haben, aber trotzdem Roboter bauen wollen. „Heboi" bedeutet so viel wie „minderwertig" oder „schlecht gemacht".
 
-Das Ziel ist nicht, den perfekten Hightech-Roboter zu erschaffen, sondern das Gegenteil: **möglichst schiefe, lustige, absurde, aus Schrott gebaute Maschinen**, die sich irgendwie bewegen — und am Ende gegeneinander "kämpfen". Das ist herrlich chaotisch, kreativ und voller Humor.
+Das Ziel ist nicht der perfekte Hightech-Roboter, sondern das Gegenteil: **möglichst schiefe, lustige, absurde Maschinen aus Schrott**, die sich irgendwie bewegen und am Ende gegeneinander „kämpfen". Herrlich chaotisch, kreativ und voller Humor.
+{{< /bereich >}}
 
-## So läuft ein Shitty-Robots-Workshop ab
+{{< bereich title="Was Kinder lernen" emoji="🧠" farbe="teal" >}}
+- **Wie Technik funktioniert** – Motoren, Schaltkreise, Mechanik zum Anfassen
+- **Improvisation und Kreativität** – es gibt kein „falsch", nur kreative Lösungen
+- **Teamarbeit** – gemeinsam planen, bauen, Probleme lösen
+- **Nachhaltigkeit** – Upcycling statt Wegwerfen
+- **Frustrationstoleranz** – wenn der Roboter nicht geht, wird umgebaut. Und nochmal.
+{{< /bereich >}}
 
-{{< callout type="info" title="1 — Elektroschrott zerlegen" >}}
-Alte Wecker, Fernbedienungen, Handys, Taschenlampen — alles wird auseinandergenommen. Die Kinder entdecken Motoren, Zahnräder, LEDs und Schalter in Geräten, die sie jeden Tag benutzen.
-{{< /callout >}}
+{{< bereich title="Was wird gebraucht?" emoji="🧰" farbe="lila" >}}
+**Wir bringen mit:** Werkzeug (Schraubenzieher, Zangen, Heißklebepistolen, Lötkolben), Bastelmaterial (Kabelbinder, Klebeband, Räder, Achsen), Batterien und Motoren als Backup und die Roboter-Arena.
 
-{{< callout type="info" title="2 — Roboter bauen" >}}
-Aus den gewonnenen Bauteilen, Heißkleber, Kabelbindern und jeder Menge Fantasie entstehen die Roboter. Es gibt keine Bauanleitung — nur das Ziel, dass sich das Ding irgendwie bewegt.
-{{< /callout >}}
+**Die Teilnehmenden bringen mit:** alte Elektrogeräte zum Zerlegen (Wecker, Fernbedienungen, Taschenlampen, kaputtes Spielzeug) – und keine Angst vor Chaos.
+{{< /bereich >}}
 
-{{< callout type="warning" title="3 — Roboter-Battle!" >}}
-Alle Roboter treten auf einer Arena gegeneinander an. Wer schiebt wen von der Platte? Wer bleibt am längsten stehen? Wer hat den lustigsten Roboter? Es gibt Preise für verschiedene Kategorien — nicht nur für den "Besten".
-{{< /callout >}}
-
-## Was lernen die Kinder dabei?
-
-- **Wie Technik funktioniert** — Motoren, Schaltkreise, Mechanik zum Anfassen
-- **Improvisation & Kreativität** — Es gibt kein "falsch", nur kreative Lösungen
-- **Teamarbeit** — Gemeinsam planen, bauen, Probleme lösen
-- **Nachhaltigkeit** — Aus Elektroschrott wird etwas Neues. Upcycling statt Wegwerfen.
-- **Frustrationstoleranz** — Wenn der Roboter nicht funktioniert, wird umgebaut. Und nochmal. Und nochmal.
-
-## Für wen ist das?
-
-- **Alter:** Ab 8 Jahren (mit Betreuung auch jünger)
-- **Gruppengröße:** 10–30 Kinder
-- **Dauer:** 2–4 Stunden (je nach Format)
-- **Vorkenntnisse:** Keine! Das ist der Witz daran.
-
-## Wo wir schon waren
-
-Wir veranstalten Shitty-Robots-Workshops regelmäßig bei verschiedenen Events:
-
-- **[lab30 Medienkunstfestival](https://www.lab30.de/programm-2025/shittyrobotssa)** in Augsburg — Workshops und Roboter-Battles im Rahmen des internationalen Festivals für Medienkunst
-- **KidsLab HackerWerkstatt** — als regelmäßiges Workshop-Format
-- **Schulen und Jugendzentren** — als Projekttag buchbar
-- **Ferienprogramme** — mehrtägige Workshops mit großem Abschluss-Battle
+{{< bereich title="Wo wir schon waren" emoji="📍" farbe="blau" >}}
+- **[lab30 Medienkunstfestival](https://www.lab30.de/programm-2025/shittyrobotssa)** in Augsburg – Workshops und Roboter-Battles beim internationalen Festival für Medienkunst
+- **KidsLab HackerWerkstatt** – als regelmäßiges Workshop-Format
+- **Schulen und Jugendzentren** – als Projekttag buchbar
+- **Ferienprogramme** – mehrtägig mit großem Abschluss-Battle
 
 {{< video src="shitty-robots-lab30-festival-start.mp4" width="50%" autoplay="true" loop="true" muted="true" >}}
 
-
-
 {{< video src="shitty-robots-workshop-ankuendigung.mp4" width="50%" autoplay="true" loop="true" muted="true" >}}
+{{< /bereich >}}
 
-## Was wird gebraucht?
-
-**Wir bringen mit:**
-- Werkzeug (Schraubenzieher, Zangen, Heißklebepistolen, Lötkolben)
-- Bastelmaterial (Kabelbinder, Klebeband, Räder, Achsen)
-- Batterien und Motoren als Backup
-- Die Roboter-Arena
-
-**Die Teilnehmer bringen mit:**
-- Alte Elektrogeräte zum Zerlegen (Wecker, Fernbedienungen, Taschenlampen, kaputte Spielzeuge)
-- Gute Laune und keine Angst vor Chaos
-
-## Shitty Robots buchen
-
-Shitty Robots eignet sich perfekt als Workshop für Schulen, Jugendzentren, Festivals oder Firmenevents. Wir kommen mit dem kompletten Equipment und betreuen den Workshop.
-
-{{< button href="/ueber-kidslab/kontakt/" >}}Anfragen & Buchung{{< /button >}}
+{{< /mehr-wissen >}}

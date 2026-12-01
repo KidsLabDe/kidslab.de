@@ -39,6 +39,8 @@ hugo --minify
 - `workshop-termine` – Termine, Preis und Anmelde-Button eines MentiPlanner-Workshops (liest Front Matter, wird vom Sync eingefügt). Param `workshop="<ordner>"` bindet die Termine eines Workshops aus `kurse/workshops` auf einer anderen Seite ein (z.B. HackerWerkstatt, MinniMaker).
 - `workshop-liste` – Cards aller Workshops aus `kurse/workshops`. Params: `archiv="true"` für vergangene, `cols`.
 - `button`, `cta`, `video`, `scratch-embed`, `download` – weitere Shortcodes
+- `mehr-wissen` + `bereich` – Aufklapp-Chips: Hauptinfos (für wen, wann, Preis, Anmeldung) bleiben sichtbar, Vertiefendes (Ablauf, Finanzierung, FAQ, Technik) kommt in Bereiche. `{{</* mehr-wissen title="Mehr wissen" */>}}{{</* bereich title="FAQ" emoji="❓" farbe="blau" */>}}Markdown{{</* /bereich */>}}{{</* /mehr-wissen */>}}`. Farben: orange, teal, lila, coral, blau, gelb, rot. Skript: `assets/js/mehr-wissen.js` (über `layouts/partials/custom/head-end.html`), Styles in `assets/css/custom.css`.
+- `button` mit `text=`-Parameter muss self-closing sein: `{{< button href="..." text="..." />}}`
 
 ### Workshop-Sync aus MentiPlanner
 
