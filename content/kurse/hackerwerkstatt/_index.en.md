@@ -19,7 +19,7 @@ Hacker Workshop runs in **series of 4–6 weeks**, each with its own topic. That
 
 ## Current series
 
-{{< card link="https://plan.kidslab.de/workshops/book/b66807dc-8c42-48e8-85dc-c9b933f48811" title="Series #4 – Robo-Buddy: Build your own Wi-Fi robot" subtitle="Starts: Friday, October 16, 2026 – 8 sessions" >}}
+{{< card link="https://plan.kidslab.de/workshops/book/b66807dc-8c42-48e8-85dc-c9b933f48811" title="Series #4 – Robo-Buddy: Build your own Wi-Fi robot" subtitle="Fridays, November 6 to December 18, 2026 – 6 sessions" >}}
 
 ## Tickets & dates
 

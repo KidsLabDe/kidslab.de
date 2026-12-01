@@ -1,0 +1,30 @@
+{{- /*
+  Zahlen-Kacheln im KidsLab-Sticker-Stil.
+  Eine Zeile pro Kachel: "Wert | Beschriftung"  (optional dritte Spalte: Fußnote)
+
+  {{< zahlen >}}
+  46 | Teilnehmende
+  10 | Projekte
+  {{< /zahlen >}}
+*/ -}}
+{{- $colors := slice "#F7D94C" "#4AB8A6" "#E98685" "#4FBFE8" "#A57BC3" "#F39A1B" -}}
+{{- $tilt := slice "-1.5deg" "1deg" "-0.5deg" "1.5deg" "-1deg" "0.5deg" -}}
+{{- $rows := slice -}}
+{{- range split (trim .Inner "\n ") "\n" -}}
+  {{- $l := trim . " " -}}
+  {{- if $l }}{{ $rows = $rows | append $l }}{{ end -}}
+{{- end -}}
+<div class="kl-zahlen" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(9.5rem, 1fr)); gap:1.25rem; margin:2rem 0 2.25rem;">
+  {{- range $i, $row := $rows }}
+  {{- $parts := split $row "|" -}}
+  {{- $c := index $colors (mod $i (len $colors)) -}}
+  {{- $t := index $tilt (mod $i (len $tilt)) -}}
+  <div style="background:{{ $c | safeCSS }}; color:#111; border:2px solid #1a1a1a; border-radius:12px; box-shadow:4px 4px 0 #1a1a1a; padding:1rem 1rem 0.9rem; transform:rotate({{ $t | safeCSS }}); display:flex; flex-direction:column; justify-content:flex-end; min-height:7.5rem;">
+    <div style="font-family:'Pixelify Sans', ui-rounded, system-ui, sans-serif; font-weight:700; font-size:clamp(2rem, 4.5vw, 2.75rem); line-height:1; letter-spacing:-0.01em;">{{ index $parts 0 | strings.TrimSpace | markdownify }}</div>
+    <div style="margin-top:0.4rem; font-size:0.95rem; font-weight:500; line-height:1.3;">{{ index $parts 1 | default "" | strings.TrimSpace | markdownify }}</div>
+    {{- if gt (len $parts) 2 }}
+    <div style="margin-top:0.25rem; font-size:0.78rem; line-height:1.3; opacity:0.75;">{{ index $parts 2 | strings.TrimSpace | markdownify }}</div>
+    {{- end }}
+  </div>
+  {{- end }}
+</div>
