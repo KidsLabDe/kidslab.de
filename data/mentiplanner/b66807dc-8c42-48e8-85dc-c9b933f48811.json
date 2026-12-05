@@ -2,7 +2,7 @@
   "dir": "hackerwerkstatt",
   "firstSeen": "2026-10-03",
   "image": "hackerwerkstatt-workshop-kinder-augsburg.webp",
-  "lastDate": "2026-11-27",
+  "lastDate": "2026-12-04",
   "lastUpcoming": "2026-12-18",
   "workshop": {
     "id": "b66807dc-8c42-48e8-85dc-c9b933f48811",
@@ -25,12 +25,6 @@
         "title": "RoboBuddy",
         "dates": [
           {
-            "date": "2026-12-04",
-            "startTime": "15:00",
-            "endTime": "16:30",
-            "location": null
-          },
-          {
             "date": "2026-12-11",
             "startTime": "15:00",
             "endTime": "16:30",
@@ -47,6 +41,6 @@
         "hasSpots": false
       }
     ],
-    "lastDate": "2026-11-27"
+    "lastDate": "2026-12-04"
   }
 }
