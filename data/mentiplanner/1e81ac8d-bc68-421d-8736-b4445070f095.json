@@ -1,0 +1,58 @@
+{
+  "dir": "vibe-coding-programmieren-mit-ki",
+  "firstSeen": "2026-12-09",
+  "image": "vibe-coding-programmieren-mit-ki-workshop-kinder-augsburg.webp",
+  "lastDate": null,
+  "lastUpcoming": "2027-02-04",
+  "workshop": {
+    "id": "1e81ac8d-bc68-421d-8736-b4445070f095",
+    "name": "Vibe-Coding – Programmieren mit KI",
+    "slug": "vibe-coding-programmieren-mit-ki",
+    "shortDescription": "Du hast eine Idee für ein Spiel, eine Webseite oder ein kleines Werkzeug, weißt aber nicht, wie man das programmiert? In vier Nachmittagen baust du es – mit einer KI an deiner Seite.",
+    "description": "Beim **Vibe-Coding** beschreibst du einer KI, was du bauen willst, und sie schreibt den Code. Klingt nach Zauberei, ist es aber nicht: Die KI versteht dich falsch, erfindet Dinge und baut manchmal Unsinn. Deine Aufgabe ist es, das zu merken, nachzufragen und dranzubleiben, bis dein Projekt so läuft, wie du es willst.\r\n\r\nDie Idee ist deine. Der Plan ist deiner. Die Entscheidungen triffst du. Die KI tippt.\r\n\r\nDas machst du:\r\n\r\n - eine eigene Projektidee finden und planen mit einem\r\n   KI-Coding-Assistenten deine Webseite, dein Spiel oder deine App bauen\r\n   verstehen, was im Code passiert – Schleifen, Variablen, Bedingungen\r\n   Fehler finden und der KI widersprechen, wenn sie danebenliegt deinen\r\n   Code mit Git speichern und teilen am letzten Termin dein Projekt\r\n   vorstellen\r\n\r\nWas du mitbringen musst: Neugier und Lust, Dinge auszuprobieren. Programmieren musst du nicht können. Lesen und Tippen solltest du sicher können, denn du beschreibst der KI in Worten, was du willst. Laptops stellen wir.\r\n\r\n**Für Eltern**\r\n\r\nWie wir mit KI arbeiten: Wir nutzen ausschließlich **Open-Source-Werkzeuge**. Die KI läuft mit einem offenen Sprachmodell auf einem eigenen Server des KidsLab – keine Eingaben Ihres Kindes gehen in die Cloud eines KI-Konzerns. Ihr Kind braucht kein eigenes Konto bei einem KI-Anbieter und keine E-Mail-Adresse.\r\n\r\n**Weitermachen zuhause:** Im Kurs stellen wir die Laptops. Nach dem Kurs kann Ihr Kind die Werkzeuge noch zwei Monate zuhause weiter nutzen, dafür braucht es einen eigenen Rechner (Windows, macOS oder Linux).\r\n\r\n**Warum Vibe-Coding?** Unser Motto ist „Hilf mir, es selbst zu tun“. Die KI nimmt Ihrem Kind das Tippen von Code ab, nicht das Denken. Idee, Plan, Entscheidungen, Dranbleiben und die Präsentation am Ende bleiben bei Ihrem Kind. Dabei lernt es auch, wo KI an Grenzen stößt: wann sie Dinge erfindet, was mit Daten passiert und wann man besser selbst nachdenkt.\r\n\r\nKosten: 90 € oder 45 € ermäßigt – die Ermäßigung wählen Sie beim Buchen selbst, ohne Nachweis. Wenn auch das nicht geht, schreiben Sie uns an team@kidslab.de. Wir finden eine Lösung, auch für 0 Euro.\r\n\r\nPlätze: max. 10",
+    "imageUrl": "https://plan.kidslab.de/img/workshop/1e81ac8d-bc68-421d-8736-b4445070f095",
+    "priceCents": 9000,
+    "durationHours": 2,
+    "location": "KidsLab",
+    "isAdultWorkshop": false,
+    "minAge": null,
+    "updatedAt": "2026-12-09T06:36:00.005Z",
+    "bookingUrl": "https://plan.kidslab.de/workshops/book/1e81ac8d-bc68-421d-8736-b4445070f095",
+    "upcoming": [
+      {
+        "kind": "series",
+        "id": "c481b052-10bb-4fe3-986a-3d4d65988a5f",
+        "title": "Kurs Frühjahr 2027",
+        "dates": [
+          {
+            "date": "2027-01-14",
+            "startTime": "15:00",
+            "endTime": "17:00",
+            "location": null
+          },
+          {
+            "date": "2027-01-21",
+            "startTime": "15:00",
+            "endTime": "17:00",
+            "location": null
+          },
+          {
+            "date": "2027-01-28",
+            "startTime": "15:00",
+            "endTime": "17:00",
+            "location": null
+          },
+          {
+            "date": "2027-02-04",
+            "startTime": "15:00",
+            "endTime": "17:00",
+            "location": null
+          }
+        ],
+        "priceCents": 9000,
+        "hasSpots": true
+      }
+    ],
+    "lastDate": null
+  }
+}
