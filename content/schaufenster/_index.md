@@ -39,6 +39,25 @@ slides:
     max: 6
 
   - type: project
+    title: "ZeFix!"
+    subtitle: "Code & Culture Jugend-Hackathon"
+    badge: "🛠️ Rückblick · November 2026"
+    teaser: "Ein Wochenende im Amerikahaus München: Jugendliche zwischen 12 und 18 haben ihre eigenen Ideen gebaut, programmiert und auf der Bühne gezeigt. Die Welt hat Bugs. Wir fixen sie."
+    stats:
+      - v: "46"
+        l: "Teilnehmende"
+      - v: "10"
+        l: "Projekte"
+      - v: "18"
+        l: "Mentis"
+    image: "/schaufenster/assets/zefix-hackathon.webp"
+    qr: "/schaufenster/assets/qr-zefix.png"
+    qr_label: "zefix.org"
+    bg: "#0D1B2A"
+    fg: "#FFE66D"
+    accent: "#FF6B6B"
+
+  - type: project
     title: "GamesLab"
     subtitle: "Game-Design-Workshops für Schulen"
     badge: "⭐ Für Schulen · kostenlos"
@@ -83,10 +102,10 @@ slides:
     tag: "#echtcooleprojekte"
     images:
       - "/schaufenster/assets/course-minnimaker-2.webp"
-      - "/schaufenster/assets/course-lego-2.webp"
+      - "/schaufenster/assets/zefix-sidequest-live-demo.webp"
       - "/schaufenster/assets/course-minnimaker-3.webp"
       - "/schaufenster/assets/gameslab-workshop.webp"
-      - "/schaufenster/assets/course-lego-3.webp"
+      - "/schaufenster/assets/zefix-app-praesentation.webp"
       - "/schaufenster/assets/gp-02.webp"
 
   - type: cta
