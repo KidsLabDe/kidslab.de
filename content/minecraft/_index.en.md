@@ -15,6 +15,12 @@ Minecraft is much more than a game. We use it as a creative learning environment
 - **Turtle programming** — programmable turtles in Minecraft
 - **Materials for teachers** — using Minecraft in the classroom
 
+## Online course: learn to code in Minecraft
+
+Over 8 weeks you'll teach the robot turtle Robokröti to build, dig, and think with your own code: a live stream every Tuesday, and in between on our TurtleCity server. For kids and teens aged 10 to 16.
+
+{{< button href="/en/minecraft/onlinekurs-programmieren-lernen-in-minecraft/" >}}Course details & registration{{< /button >}}
+
 <h2>Introduction to programming with Minecraft</h2><p>Minecraft isn't just an exceptionally creative computer game – it's also one of the most successful computer games in the world, loved by kids and adults alike. <strong>That enthusiasm can be put to use to learn something new: programming!</strong></p><p>In our world of <strong>ever-advancing digitalisation across practically every area of life, understanding IT processes matters more and more</strong>. Programmers are in high demand across every industry. They're the ones shaping our future.</p><p>The great thing is: <strong>programming</strong> (or "coding") is neither over-intellectual science nor abstract wizardry, but <strong>completely logical and easy to learn</strong>. And the easiest way to learn it is when you don't even notice you're learning — you're just <strong>having fun</strong>!</p><p>The whole thing is based on a Minecraft mod (an <a href="https://en.wikipedia.org/wiki/Mod_(video_gaming)">extension</a>) called ComputerCraftEdu. This extension adds <strong>programmable robot turtles to Minecraft</strong>: they can be programmed right inside the game and then act like real robots — solving difficult or tedious tasks, digging for valuable ores, protecting the player from dangerous monsters, and much more!</p>
 
 ![computer-craft-edu.gif](computer-craft-edu.gif)
@@ -46,4 +52,4 @@ Minecraft is much more than a game. We use it as a creative learning environment
 
 {{< button href="https://handbuch.kidslab.de/minecraft/turtlecity" >}}Everything about TurtleCity{{< /button >}}
 
-{{< newsletter title="Minecraft workshops & tutorials" text="New Minecraft courses, video tutorials, and workshop dates — straight to your inbox." >}}
+{{< newsletter kategorie="minecraft" title="Minecraft workshops & tutorials" text="New Minecraft courses, video tutorials, and workshop dates — straight to your inbox." >}}

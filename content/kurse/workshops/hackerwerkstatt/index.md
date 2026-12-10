@@ -11,8 +11,8 @@ dauer: "2 Stunden"
 ort: "KidsLab"
 ab_18: false
 archiviert: false
-naechster_termin: "2026-12-04"
-letzter_termin: "2026-11-27"
+naechster_termin: "2026-12-11"
+letzter_termin: "2026-12-04"
 image: "hackerwerkstatt-workshop-kinder-augsburg.webp"
 images: ["hackerwerkstatt-workshop-kinder-augsburg.webp"]
 termine:
@@ -21,10 +21,6 @@ termine:
     preis: "120,00 €"
     frei: false
     daten:
-      - datum: "2026-12-04"
-        start: "15:00"
-        ende: "16:30"
-        ort: "KidsLab"
       - datum: "2026-12-11"
         start: "15:00"
         ende: "16:30"

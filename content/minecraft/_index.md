@@ -15,6 +15,12 @@ Minecraft ist viel mehr als ein Spiel. Bei uns nutzen wir es als kreative Lernum
 - **Turtle Programming** — programmierbare Schildkröten in Minecraft
 - **Materialien für Lehrkräfte** — Minecraft im Unterricht einsetzen
 
+## Online-Kurs: Programmieren lernen in Minecraft
+
+In 8 Wochen bringst du die Robo-Schildkröte Robokröti mit eigenem Code zum Bauen, Graben und Denken: jeden Dienstag im Live-Stream, dazwischen auf unserem Server TurtleCity. Für Kinder und Jugendliche von 10 bis 16 Jahren. [Alle Infos zum Kurs]({{< relref "onlinekurs-programmieren-lernen-in-minecraft" >}})
+
+{{< workshop-termine workshop="online-programmieren-in-minecraft" >}}
+
 <h2>Einführung in das Programmieren mit Minecraft</h2><p>Minecraft ist ist nicht nur ein außergewöhnlich kreatives Computerspiel – es ist auch eines der erfolgreichsten Computerspiele der Welt und bei Groß und Klein gleichermaßen beliebt. <strong>Diese Begeisterung kann man nutzen, um Neues zu lernen: das Programmieren!&nbsp;</strong></p><p>In unserer Welt der<strong> fortschreitenden Digitalisierung praktisch aller Lebensbereiche wird ein Verständnis für IT-Prozesse immer wichtiger</strong>. Programmierer werden branchenübergreifend händeringend gesucht. Sie sind es, die unsere Zukunft gestalten.</p><p>Das Tolle ist: <strong>Programmieren</strong> (oder "Coden") ist weder verkopfte Wissenschaft noch abstraktes Hexenwerk, sondern <strong>ganz logisch und leicht zu lernen</strong>. Und am einfachsten lernt man dann, wenn man gar nicht merkt, dass man etwas lernt, sondern <strong>einfach Spaß hat</strong>!</p><p>Das ganze basiert auf einer Minecraft-Mod (=<a href="https://de.wikipedia.org/wiki/Mod_%28Computerspiel%29#Minecraft">Erweiterung</a>) namens ComputerCraftEdu. Diese Erweiterung fügt <strong>programmierbare Roboter-Schildkröten zu Minecraft hinzu</strong>: diese können direkt im Spiel programmiert werden und agieren dann im Spiel wie echte Roboter: sie lösen schwierige oder lästige Aufgaben, graben nach wertvollen Erzen, beschützen den Spieler vor gefährlichen Monstern und vieles mehr!</p>
 
 ![computer-craft-edu.gif](computer-craft-edu.gif)
@@ -46,4 +52,4 @@ Minecraft ist viel mehr als ein Spiel. Bei uns nutzen wir es als kreative Lernum
 
 {{< button href="https://handbuch.kidslab.de/minecraft/turtlecity" >}}Alles über TurtleCity{{< /button >}}
 
-{{< newsletter title="Minecraft-Workshops & Tutorials" text="Neue Minecraft-Kurse, Video-Tutorials und Workshop-Termine — direkt per E-Mail." >}}
+{{< newsletter kategorie="minecraft" title="Minecraft-Workshops & Tutorials" text="Neue Minecraft-Kurse, Video-Tutorials und Workshop-Termine — direkt per E-Mail." >}}

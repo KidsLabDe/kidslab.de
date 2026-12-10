@@ -3,7 +3,7 @@
 title: "MinniMakerNachmittag"
 description: "FunkelFabrik ✨ – Bling-Bling to go"
 date: "2026-10-25"
-lastmod: "2026-11-09T08:00:39.462Z"
+lastmod: "2026-12-01T11:58:24.603Z"
 mentiplanner_id: "be686b08-7622-4e8a-be99-a086cadd19e6"
 booking_url: "https://plan.kidslab.de/workshops/book/be686b08-7622-4e8a-be99-a086cadd19e6"
 preis: "130,00 €"
@@ -11,8 +11,8 @@ dauer: "2 Stunden"
 ort: "KidsLab"
 ab_18: false
 archiviert: false
-naechster_termin: "2026-12-07"
-letzter_termin: "2026-11-30"
+naechster_termin: "2026-12-14"
+letzter_termin: "2026-12-07"
 image: "minnimakernachmittag-workshop-kinder-augsburg.webp"
 images: ["minnimakernachmittag-workshop-kinder-augsburg.webp"]
 termine:
@@ -21,10 +21,6 @@ termine:
     preis: "130,00 €"
     frei: false
     daten:
-      - datum: "2026-12-07"
-        start: "16:00"
-        ende: "18:00"
-        ort: "KidsLab"
       - datum: "2026-12-14"
         start: "16:00"
         ende: "18:00"
@@ -37,25 +33,22 @@ termine:
 
 **FunkelFabrik ✨ – Bling-Bling to go**
 
- In diesem MinniMaker-Kurs bauen Kinder ihr eigenes Windlicht. Zuerst wird das Ausschnitt-Muster auf Papier entworfen und ausgeschnitten, dann wandert das Design in den Lasercutter und wird zum stabilen Grundgerüst aus Holz. Im Inneren sorgt eine selbst gelötete Rainbow-LED mit Schalter für bunten Lichtzauber. Am Ende nimmt jedes Kind sein eigenes, selbst gebautes Windlicht mit nach Hause und zeigt es stolz bei der kleinen Minni-Messe.
+In diesem MinniMaker-Kurs bauen Kinder ihr eigenes Windlicht. Zuerst wird das Ausschnitt-Muster auf Papier entworfen und ausgeschnitten, dann wandert das Design in den Lasercutter und wird zum stabilen Grundgerüst aus Holz. Im Inneren sorgt eine selbst gelötete Rainbow-LED mit Schalter für bunten Lichtzauber. Am Ende nimmt jedes Kind sein eigenes, selbst gebautes Windlicht mit nach Hause und zeigt es stolz bei der kleinen Minni-Messe.
 
- Für Kinder von 8 bis 12 Jahren, Montags 16:00 – 18 Uhr, 6 Termine (außer in den bayerischen Schulferien).
-
+Für Kinder von 8 bis 12 Jahren, Montags 16:00 – 18 Uhr, 6 Termine (außer in den bayerischen Schulferien).
  ---
-
- ## Projektbeschreibung für die Website (nach Muster "Beschreibung für Pretix")
 
  **MinniMakerNachmittag**
 
- Der MinniMakerNachmittag ist unser kreatives Werkstattformat, das über mehrere Wochen läuft. In jeder Runde gibt es ein Thema, zu dem wir gemeinsam tüfteln, gestalten und ausprobieren. So bleibt Raum für eigene Ideen – aber mit rotem Faden, Teamgefühl und greifbaren Ergebnissen.
+Der MinniMakerNachmittag ist unser kreatives Werkstattformat, das über mehrere Wochen läuft. In jeder Runde gibt es ein Thema, zu dem wir gemeinsam tüfteln, gestalten und ausprobieren. So bleibt Raum für eigene Ideen – aber mit rotem Faden, Teamgefühl und greifbaren Ergebnissen.
 
  **#1 – FunkelFabrik ✨ – Bling-Bling to go**
 
- In der FunkelFabrik baut jedes Kind sein eigenes Windlicht. Wir entwerfen ein eigenes Ausschnitt-Muster erst auf Papier, lasern daraus das Grundgerüst aus Holz und löten eine bunte Rainbow-LED mit Schalter als Innenleben ein.
+In der FunkelFabrik baut jedes Kind sein eigenes Windlicht. Wir entwerfen ein eigenes Ausschnitt-Muster erst auf Papier, lasern daraus das Grundgerüst aus Holz und löten eine bunte Rainbow-LED mit Schalter als Innenleben ein.
 
- Du entscheidest selbst, welches Motiv dein Windlicht bekommt – ob Sterne, Tiere, geometrische Muster oder dein eigener Namenszug. Wir zeigen dir, wie's geht!
+Du entscheidest selbst, welches Motiv dein Windlicht bekommt – ob Sterne, Tiere, geometrische Muster oder dein eigener Namenszug. Wir zeigen dir, wie's geht!
 
- Gemeinsam wird gezeichnet, geschnitten, gelasert, gelötet und ausprobiert. Am Ende präsentieren wir unsere Werke bei der kleinen Minni-Messe.
+Gemeinsam wird gezeichnet, geschnitten, gelasert, gelötet und ausprobiert. Am Ende präsentieren wir unsere Werke bei der kleinen Minni-Messe.
 
  📅 **Kursdetails**
  - Start: Montag, [09.11.26]
