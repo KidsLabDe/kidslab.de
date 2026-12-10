@@ -26,6 +26,12 @@ Das KidsLab ist eine gemeinnützige Organisation in Augsburg. Wir machen Maker E
 ![pxl_20230806_173757470.jpg](pxl_20230806_173757470.jpg)
 {{< /gallery >}}
 
+## Unsere Haltung zu KI
+
+KI verstärkt, was schon da ist – wo noch nichts da ist, ersetzt sie den Lernprozess, statt ihn zu unterstützen. Deshalb setzen wir KI bei uns offen und transparent ein, mit dem Blick „unter die Haube" und mit offenen Modellen auf unserer eigenen Hardware.
+
+{{< button href="/blog/ki-haltung-kidslab/" text="Unsere Haltung zu KI lesen" />}}
+
 ## Preise, Kursgebühren und Ermäßigungen
 
 <p>Wir kalkulieren kostendeckend und ohne versteckte Gebühren oder Gewinnabsichten. Als <strong>gemeinnützige Organisation</strong> verzichten wir bewusst auf Profite und orientieren uns ausschließlich am Kostendeckungsprinzip. <strong>Jeder Euro fließt direkt zurück in unsere Mission: die bestmögliche Förderung von Kindern und Jugendlichen.</strong> So können wir hochwertige Angebote zu erschwinglichen Preisen anbieten und gleichzeitig sicherstellen, dass kein Kind aufgrund finanzieller Hürden ausgeschlossen wird.</p>

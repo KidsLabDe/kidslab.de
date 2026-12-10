@@ -20,3 +20,5 @@ Wie kann Künstliche Intelligenz Lehrkräfte entlasten und den Unterricht indivi
 - **Zielgruppe**: Grundschule, weiterführende Schulen
 - **Dauer**: ab 2 Stunden
 - **Ausstattung**: Laptops/Tablets oder Smartphones, WLAN/Internet
+
+Wie wir im KidsLab grundsätzlich mit KI umgehen, steht in unserem Beitrag [KI – die Büchse ist offen](/blog/ki-haltung-kidslab/).

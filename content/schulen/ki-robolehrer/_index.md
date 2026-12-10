@@ -53,3 +53,5 @@ Alle Materialien sind Open Source (CC BY 4.0) und kostenlos – inklusive Ablauf
 {{< /bereich >}}
 
 {{< /mehr-wissen >}}
+
+Wie wir im KidsLab grundsätzlich mit KI umgehen, steht in unserem Beitrag [KI – die Büchse ist offen](/blog/ki-haltung-kidslab/).
