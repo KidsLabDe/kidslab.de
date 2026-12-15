@@ -10,21 +10,14 @@ preis: "130,00 €"
 dauer: "2 Stunden"
 ort: "KidsLab"
 ab_18: false
-archiviert: false
-naechster_termin: "2026-12-14"
-letzter_termin: "2026-12-07"
+archiviert: true
+naechster_termin: null
+letzter_termin: "2026-12-14"
 image: "minnimakernachmittag-workshop-kinder-augsburg.webp"
 images: ["minnimakernachmittag-workshop-kinder-augsburg.webp"]
-termine:
-  - art: "series"
-    titel: "Bling Bling to Go"
-    preis: "130,00 €"
-    frei: false
-    daten:
-      - datum: "2026-12-14"
-        start: "16:00"
-        ende: "18:00"
-        ort: "KidsLab"
+sidebar:
+  exclude: true
+termine: []
 ---
 
 <!-- mentiplanner:start – wird automatisch überschrieben, Änderungen in MentiPlanner machen -->

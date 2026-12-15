@@ -2,7 +2,7 @@
   "dir": "minnimakernachmittag",
   "firstSeen": "2026-10-25",
   "image": "minnimakernachmittag-workshop-kinder-augsburg.webp",
-  "lastDate": "2026-12-07",
+  "lastDate": "2026-12-14",
   "lastUpcoming": "2026-12-14",
   "workshop": {
     "id": "be686b08-7622-4e8a-be99-a086cadd19e6",
@@ -18,23 +18,7 @@
     "minAge": 8,
     "updatedAt": "2026-12-01T11:58:24.603Z",
     "bookingUrl": "https://plan.kidslab.de/workshops/book/be686b08-7622-4e8a-be99-a086cadd19e6",
-    "upcoming": [
-      {
-        "kind": "series",
-        "id": "c0fb9e70-bde7-423f-a442-dea2f3e26e9b",
-        "title": "Bling Bling to Go",
-        "dates": [
-          {
-            "date": "2026-12-14",
-            "startTime": "16:00",
-            "endTime": "18:00",
-            "location": null
-          }
-        ],
-        "priceCents": 13000,
-        "hasSpots": false
-      }
-    ],
-    "lastDate": "2026-12-07"
+    "upcoming": [],
+    "lastDate": "2026-12-14"
   }
 }
