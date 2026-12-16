@@ -16,6 +16,7 @@ Dank Stiftungen, Unternehmen, öffentlichen Einrichtungen und Kooperationspartne
 ## Bund, Länder & Kommunen
 
 {{< cards >}}
+{{< card link="https://www.stmd.bayern.de" image="/images/foerderung/bayerisches-staatsministerium-fuer-digitales-logo.jpg" title="Bayerisches Staatsministerium für Digitales" subtitle="Fördert das GamesLab 2027 – Schirmherr des GamesPreis ist Digitalminister Dr. Fabian Mehring" imageStyle="object-fit:contain;height:120px;padding:16px;background:#fff" >}}
 {{< card link="https://www.blz.bayern.de" image="blz-logo.jpg" title="Bayerische Landeszentrale für politische Bildungsarbeit" subtitle="Auftraggeber von Demokratie in Minecraft – über 1.100 Jugendliche erreicht" imageStyle="object-fit:contain;height:120px;padding:16px;background:#fff" >}}
 {{< /cards >}}
 
@@ -53,6 +54,8 @@ Dank Stiftungen, Unternehmen, öffentlichen Einrichtungen und Kooperationspartne
 {{< /bereich >}}
 
 {{< bereich title="Öffentliche Hand" emoji="🏢" farbe="teal" >}}
+**[Bayerisches Staatsministerium für Digitales](https://www.stmd.bayern.de)** – fördert das [GamesLab](/gameslab/) 2027, in dem Schulklassen im Unterricht eigene Computerspiele entwickeln. Digitalminister Dr. Fabian Mehring ist Schirmherr des Augsburger GamesPreis und überreicht die Hauptpreise persönlich. Vielen Dank!
+
 **[Bayerische Landeszentrale für politische Bildungsarbeit](https://www.blz.bayern.de)** – eine der zentralen Institutionen der politischen Bildung in Bayern. Mit Veröffentlichungen, Veranstaltungen und medialen Formaten informiert sie überparteilich über Politik und Demokratie. In ihrem Auftrag setzen wir seit 3 Jahren das Projekt [Digitale Zukunftsnächte – The Future is Yours!](/demokratie-in-minecraft/) um und haben bisher über 1.100 Jugendliche erreicht.
 {{< /bereich >}}
 
