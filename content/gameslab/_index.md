@@ -17,12 +17,15 @@ cascade:
 
 2027 kommt das GamesLab direkt an die Schule: Aus dem einen Workshop-Tag wird eine ganze Unterrichtsreihe. Unsere Mentor:innen starten mit der Klasse, danach baut die Klasse mit dem GamesLab-Handbuch ihre Spiele – bis zur Einreichung beim GamesPreis 2027.
 
+- **Kostenlos für Schulen** – gefördert durch das Bayerische Staatsministerium für Digitales
 - **6–8 Doppelstunden** im Informatik-, IT- oder Technikunterricht
 - **Zwei Doppelstunden mit unseren Mentor:innen** in der Klasse
 - **Die Lehrkraft braucht keine Programmierkenntnisse** – mit Handbuch, Schulung und WhatsApp-Hotline
 - **Programmiert wird mit Scratch** auf unserer eigenen Plattform, ohne Installation
 
 {{< button href="mailto:gameslab@kidslab.de" text="Für die nächste Runde vormerken" />}} Schreiben Sie uns an [gameslab@kidslab.de](mailto:gameslab@kidslab.de).
+
+**Ihre Schule ist nicht im Pilot?** Jede Lehrkraft kann das GamesLab selbst im Unterricht umsetzen – nach einer kostenlosen Schulung bei uns. [GamesLab für Lehrkräfte](/gameslab/fuer-lehrkraefte/)
 
 ## So läuft GamesLab Schule
 

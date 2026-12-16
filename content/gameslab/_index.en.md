@@ -1,6 +1,6 @@
 ---
 title: GamesLab
-description: "GamesLab Augsburg: Free game design workshops for grades 5–13. Students develop real computer games with Scratch. Over 1,500 participants since 2024."
+description: "GamesLab School: a teaching series in which classes build their own computer games with Scratch – with mentors, a handbook, our own platform and the GamesPreis 2027. Funded by the Bavarian State Ministry for Digital Affairs."
 weight: 4
 aliases:
   - /projekte/gameslab
@@ -13,111 +13,112 @@ cascade:
 
 {{< img src="gameslab-logo-quer.png" width="50%" alt="GamesLab Logo" >}}
 
-> Free game design workshops for students in grades 5 to 13.
+> **GamesLab School** – classes build their own computer games in regular lessons.
 
-Since 2024 we've been running GamesLab in Augsburg — three times so far, over 1,500 students, all school types. In one-day workshops, teenagers develop real computer games in teams: their own code, their own design, their own story.
+In 2027 GamesLab comes to the school: the single workshop day becomes a full teaching series. Our mentors start off with the class, then the class builds its games with the GamesLab handbook – all the way to submitting them to the GamesPreis 2027.
 
-**No prior knowledge needed. Free of charge.**
+- **Free of charge for schools** – funded by the Bavarian State Ministry for Digital Affairs
+- **6–8 double lessons** in computer science, IT or technology classes
+- **Two double lessons with our mentors** in the classroom
+- **Teachers need no programming skills** – with handbook, training and a WhatsApp hotline
+- **Programming with Scratch** on our own platform, nothing to install
 
----
+{{< button href="mailto:gameslab@kidslab.de" text="Register interest for the next round" />}} Write to [gameslab@kidslab.de](mailto:gameslab@kidslab.de).
 
-## What happens in a workshop?
+**Your school isn't part of the pilot?** Any teacher can run GamesLab in their own lessons – after a free training with us. [GamesLab for teachers](/en/gameslab/fuer-lehrkraefte/)
 
-A GamesLab day lasts a school morning. Students arrive as a class — and leave as game developers.
+## How GamesLab School works
 
-The morning starts with what makes a good game: game design, storytelling, and the question of why you'd actually want to play a game again. Then it's time to code — with Scratch, browser-based, no installation required. In small teams, playable prototypes emerge within a few hours.
+{{% steps %}}
 
-What happens along the way surprises us every time: students who are unassuming in regular class suddenly blossom. Groups who barely know each other work together with real focus. And by the end of the day, almost every team has something that actually works — and that they can be proud of.
+### Double lesson 1: Game ideas
 
-{{< img src="075_20231206_bbw_kidslab_stw_em220032-300x225.jpg" width="80%" alt="GamesLab workshop — kids programming games" >}}
+Two of our mentors visit the class. After a Kahoot quiz it's all about game design: what makes a game exciting? Every team ends up with its own game idea.
 
----
+### Double lesson 2: Scratch crash course
 
-## The GamesPreis
+Logging in to the GamesLab platform, first programming exercises, the first characters start to move.
 
-Every GamesLab ends with the **Augsburger GamesPreis**: an evening gala where the best games are reviewed and awarded by a jury.
+### Double lessons 3 to 8: The class builds
 
-The patron is Bavaria's Minister for Digital Affairs, Dr. Fabian Mehring — who has personally presented the top prizes since 2025. The GamesPreis is motivation, finale, and proof all at once: what can emerge from a single school day is more than just a school project.
+Now the teacher takes over. With the GamesLab handbook and its eight levels, the class builds its games until submission.
 
-{{< img src="gamespreis-gewinner.jpg" width="80%" alt="GamesPreis winners on stage" >}}
+### GamesPreis 2027
 
-{{< button href="/gameslab/gamespreis/" >}}See all winners and play the games{{< /button >}}
+The finished games compete for the GamesPreis 2027.
 
----
+{{% /steps %}}
 
-## Numbers from three years
+## GamesPreis 2027
+
+{{< zahlen >}}
+30.6. | Game submission deadline
+15.7. | Award ceremony at SparksCon
+{{< /zahlen >}}
+
+The main prizes will again be presented by Bavaria's Minister for Digital Affairs, Dr. Fabian Mehring – this time at **SparksCon on 15 July 2027 in Augsburg**. New this year: a **special prize for multiplayer games**. [All previous winners](/en/gameslab/gamespreis/)
+
+{{< mehr-wissen title="Learn more" >}}
+
+{{< bereich title="Pilot schools 2027" emoji="🏫" farbe="orange" >}}
+Five schools from four school types are part of the pilot:
+
+- **Kerschensteiner-Mittelschule**, Augsburg-Hochfeld
+- **Albert-Einstein-Mittelschule**, Augsburg-Haunstetten
+- **Franziskus-Schule** (special needs school), Gersthofen
+- **Realschule Affing**
+- **Gymnasium Wertingen**
+
+Teacher trainings take place at KidsLab as official further training via FIBS. From January 2027 our mentors visit the classes.
+{{< /bereich >}}
+
+{{< bereich title="The GamesLab platform" emoji="🕹️" farbe="teal" >}}
+Students program with Scratch on our own platform at [gameslab.kidslab.de](https://gameslab.kidslab.de):
+
+- **Login with five emojis:** no email address, no real name, no registration
+- **Class management for teachers:** create classes, generate logins, unlock units, view projects
+- **Runs in the browser**, nothing to install
+- **Submission to the GamesPreis** directly from the platform
+
+[More about GamesLab Studio](/en/gameslab/studio/)
+{{< /bereich >}}
+
+{{< bereich title="An arcade at school" emoji="👾" farbe="lila" >}}
+On request, a **GamesLab arcade** is set up at the school during the series: an arcade machine with the best games from previous years and, step by step, the class's own games. Each school decides whether it gets the arcade ready-built or as a kit, for example for a workshop class or a club.
+
+{{< img src="gameslab-arcade-spielautomat-schule-scratch-spiele.png" width="35%" alt="GamesLab arcade machine with joysticks and the Scratch games of GamesPreis winners" >}}
+{{< /bereich >}}
+
+{{< bereich title="Join without your school" emoji="🎮" farbe="blau" >}}
+In 2027 GamesLab is also back **outside of school at KidsLab**: in open workshops all children and teenagers can build their own game and submit it to the GamesPreis 2027 as well. No prior knowledge needed. Dates are listed in our [course programme](/en/kurse/).
+{{< /bereich >}}
+
+{{< bereich title="GamesLab 2024–2026" emoji="📊" farbe="coral" >}}
+From 2024 to 2026, school classes came to KidsLab for one-day workshops – over 1,500 students from all school types.
 
 | | 2024 | 2025 | 2026 |
 |---|---|---|---|
 | **Participants** | ~500 | ~700 | ~500 |
-| **Locations** | Augsburg | Augsburg, Traunstein | Augsburg + surrounding districts |
+| **Locations** | Augsburg | Augsburg, Traunstein | Augsburg + districts |
 
-In total, more than **1,500 students** have gone through GamesLab.
-
-Ratings: an average of **4.03 out of 5 points**, **83.8%** positive ratings (4–5 stars). **59%** of participants say they want to develop games themselves afterwards.
-
-Teachers rate the programme **4.51 out of 5 points**. 72% plan to integrate the content into their regular lessons.
+- Students rate GamesLab **4.03 out of 5**, **83.8 %** give 4–5 stars.
+- **59 %** want to develop games themselves afterwards.
+- Teachers rate it **4.51 out of 5**, 72 % plan to integrate the content into their lessons.
 
 {{< img src="gamespreis-mentoren.jpg" width="80%" alt="GamesLab mentor team" >}}
+{{< /bereich >}}
 
----
+{{< bereich title="GamesLab in your city" emoji="🗺️" farbe="gelb" >}}
+We want GamesLab to grow beyond Augsburg, eventually across Bavaria. We have the materials, the experience and the concept – we're looking for local partners who know their city. [More for partner organisations](/en/gameslab/partner/)
+{{< /bereich >}}
 
-## GamesLab Studio — the platform
+{{< /mehr-wissen >}}
 
-{{< gallery cols="3" >}}
-![GamesLab app dashboard](gameslab-app-dashboard.png)
-![GamesLab app rewards](gameslab-app-belohnungen.png)
-![GamesLab app learning](gameslab-app-lernen.png)
-{{< /gallery >}}
+## Funding
 
-With [GamesLab Studio](/gameslab/studio/), students can keep working independently: solving challenges, earning XP, submitting games. Teachers stay in the loop.
+![Logo of the Bavarian State Ministry for Digital Affairs](/images/foerderung/bayerisches-staatsministerium-fuer-digitales-logo.jpg)
 
-{{< button href="/gameslab/studio/" >}}More about GamesLab Studio{{< /button >}}
-
----
-
-## For schools
-
-Want to spice up your IT classes — or show your students what's possible with programming?
-
-We'll come to you, or you come to us. Participating schools get:
-
-- A free one-day workshop with professional supervision
-- A teaching handbook for classroom follow-up
-- Access to [GamesLab Studio](/gameslab/studio/) for continued independent work
-- Optional support integrating it into your curriculum
-
-{{< button href="mailto:gregor@kidslab.de" >}}Contact: gregor@kidslab.de{{< /button >}}
-
----
-
-## GamesLab in your city?
-
-We want to grow GamesLab — beyond Augsburg, and eventually across Bavaria.
-
-If you're an organisation, school, or initiative wanting to bring GamesLab to your area: we have the materials, the experience, and the concept. What we're looking for are local partners who know their city.
-
-{{< button href="mailto:gregor@kidslab.de" >}}Get in touch: gregor@kidslab.de{{< /button >}}
-
-### Rewards that motivate
-
-{{< gallery cols="3" >}}
-![Infinity Cube](infinity-cube.png)
-![Pixel pendant](pixl-anhaenger.jpg)
-![Wobbling dino](wackel-dino.png)
-{{< /gallery >}}
-
----
-
-## Screenshots & insights
-
-{{< gallery cols="2" >}}
-![Screenshot of the GamesLab website](screenshot-gameslab-site.png)
-![GamesLab workshop — students programming games](bildschirmfoto-vom-2026-02-09-17-26-31.png)
-![GamesLab workshop overview](width_550.png)
-{{< /gallery >}}
-
----
+GamesLab 2027 is funded by the **Bavarian State Ministry for Digital Affairs** (Bayerisches Staatsministerium für Digitales).
 
 ## Latest on GamesLab
 

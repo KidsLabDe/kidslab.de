@@ -2,13 +2,13 @@
 title: "GamesLab 2027: Diesmal kommen wir zu euch in die Schule"
 date: 2026-12-09
 draft: false
-description: "Das GamesLab 2027 dreht das Format um: Statt eines Ausflugs ins KidsLab entsteht an fünf Pilotschulen eine Unterrichtsreihe, in der Klassen eigene Computerspiele mit Scratch entwickeln. Unterstützt vom Digitalministerium, mit offenen Workshops im KidsLab und GamesPreis 2027 auf der SparksCon."
+description: "Das GamesLab 2027 dreht das Format um: Statt eines Ausflugs ins KidsLab entsteht an fünf Pilotschulen eine Unterrichtsreihe, in der Klassen eigene Computerspiele mit Scratch entwickeln. Gefördert durch das Bayerische Staatsministerium für Digitales, mit offenen Workshops im KidsLab und GamesPreis 2027 auf der SparksCon."
 image: gamespreis-gewinner-schueler-urkunden-kleiner-goldener-saal-augsburg.jpg
 tags: ["GamesLab", "GamesPreis", "Schule", "Scratch"]
 slug: gameslab-2027-gameslab-kommt-an-die-schule
 ---
 
-**Das GamesLab kommt an die Schule!** 2027 sind unsere Mentor:innen direkt in den Klassen unterwegs, und aus dem einen Workshop-Tag wird eine ganze Unterrichtsreihe. Unterstützt wird das GamesLab 2027 vom **Bayerischen Staatsministerium für Digitales**.
+**Das GamesLab kommt an die Schule!** 2027 sind unsere Mentor:innen direkt in den Klassen unterwegs, und aus dem einen Workshop-Tag wird eine ganze Unterrichtsreihe. Gefördert wird das GamesLab 2027 durch das **Bayerische Staatsministerium für Digitales**.
 
 ![Preisträgerinnen und Preisträger des GamesPreis mit Urkunden im Kleinen Goldenen Saal in Augsburg](gamespreis-gewinner-schueler-urkunden-kleiner-goldener-saal-augsburg.jpg)
 
@@ -90,3 +90,7 @@ Deine Schule ist nicht beim Pilot dabei? Macht nichts. Das GamesLab gibt es 2027
 {{< /callout >}}
 
 {{< button href="/gameslab/" text="Mehr zum GamesLab" />}}
+
+![Logo Bayerisches Staatsministerium für Digitales](/images/foerderung/bayerisches-staatsministerium-fuer-digitales-logo.jpg)
+
+*Das GamesLab 2027 wird gefördert durch das Bayerische Staatsministerium für Digitales.*

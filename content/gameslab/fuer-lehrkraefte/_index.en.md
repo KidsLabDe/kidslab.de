@@ -4,86 +4,75 @@ linkTitle: For Teachers
 weight: 99
 ---
 
-> IT classes that excite — instead of PowerPoint slides about "What is an algorithm?"
+> GamesLab in your own lessons: your class builds its own computer games with Scratch – and you don't need any programming skills.
 
-Want to show your students what's really possible with programming? We have everything you need: workshops, materials, a platform, training. And best of all: **free**.
+Any teacher can take part. We train you free of charge at KidsLab, then you run GamesLab yourself in your lessons – with a handbook, our own platform and the option to submit your class's games to the GamesPreis 2027.
 
-{{< callout type="info" title="Join now!" >}}
-Get in touch — we'll bring GamesLab to your school. Whether Mittelschule, Realschule, or Gymnasium, grades 5 to 13.
+- **Free of charge** – funded by the Bavarian State Ministry for Digital Affairs
+- **Free training** at KidsLab, as official further training via FIBS
+- **You teach the series yourself**, 6–8 double lessons, for all school types
+- **No programming skills needed** – the handbook guides you through eight levels
+- **GamesPreis 2027:** submission by 30 June, award ceremony on 15 July at SparksCon
 
-**Contact:** [gregor@kidslab.de](mailto:gregor@kidslab.de)
+{{< button href="mailto:gameslab@kidslab.de" text="Sign up for a training" />}} Write to [gameslab@kidslab.de](mailto:gameslab@kidslab.de).
+
+{{< callout type="info" >}}
+**Please note:** with this option we don't come to your school – you run the lessons yourself. Mentors in the classroom are only available at our [five pilot schools](/en/gameslab/) in 2027.
 {{< /callout >}}
 
-## What we offer you
+## Getting started
 
-{{< cards >}}
-  {{< card link="/gameslab/" title="Free workshop" subtitle="A whole school morning of game design & programming with Scratch — we come to you or you come to us" >}}
-  {{< card link="/gameslab/gameslab-handbuch/" title="Handbooks" subtitle="Teaching handbook + student handbook as PDF, eBook, and Word — for continued classroom use" >}}
-  {{< card link="/gameslab/studio/" title="GamesLab Studio" subtitle="Free online platform with emoji login, challenges, XP system — students keep working independently" >}}
-{{< /cards >}}
+{{% steps %}}
 
-## The complete package for your classroom
+### Attend the training
 
-### 1. Workshop at your school
+At KidsLab you log in just like your students, build a game, submit it and then find it again in the teacher view.
 
-We come to you with our team and all the equipment. A GamesLab workshop lasts one school morning (approx. 3–4 hours). Students learn:
+### Set up your class
 
-- **Game design** — what makes a good game? Storytelling, game mechanics, level design
-- **Programming with Scratch** — visual, browser-based, no installation needed
-- **Teamwork** — playable prototypes emerge in small teams
+Create your class on the GamesLab platform and generate the emoji logins.
 
-By the end of the day, every team has its own game — and the experience that programming has nothing to do with boredom.
+### Teach the series
 
-### 2. Handbooks for teaching and follow-up
+With the GamesLab handbook, your class develops its own games in 6–8 double lessons – from the first idea to the finished submission.
 
-Our didactic **teacher's handbook** prepares the workshop content for regular classroom use. The **student handbook** supports independent continued work. Both handbooks are **open source** (CC BY 4.0) — copying, adapting, and sharing is explicitly encouraged.
+### Submit to the GamesPreis
 
-Available as PDF, eBook (ePUB), and Word:
+Submit the finished games to the GamesPreis 2027 directly from the platform.
 
-{{< button href="/gameslab/gameslab-handbuch/" >}}Download handbooks{{< /button >}}
+{{% /steps %}}
 
-### 3. GamesLab Studio — the platform
+{{< mehr-wissen title="Learn more" >}}
 
-After the workshop, your students can keep working independently on [GamesLab Studio](/gameslab/studio/):
+{{< bereich title="The series" emoji="🎮" farbe="orange" >}}
+- **Double lesson 1 – Game ideas:** game design: what makes a game exciting? Every team develops its own idea.
+- **Double lesson 2 – Scratch crash course:** logging in to the platform, first programming exercises, the first characters move.
+- **Double lessons 3 to 8 – The class builds:** with the handbook and its eight levels, the games come together until submission.
+{{< /bereich >}}
 
-- **Emoji login** — no password, no email. 5 emojis are enough.
-- **Challenges** — structured programming tasks with increasing difficulty
-- **XP & leaderboard** — motivation through gamification
-- **Manage classes** — you keep track of progress
+{{< bereich title="Handbooks" emoji="📘" farbe="teal" >}}
+The **teacher handbook** prepares the content for your lessons, the **student handbook** accompanies the class. Both are open source (CC BY 4.0) – copying, adapting and sharing is explicitly welcome.
 
-The Studio is free, browser-based, and GDPR-compliant — no personal data needed.
+{{< button href="/gameslab/gameslab-handbuch/" text="Download handbooks" />}}
+{{< /bereich >}}
 
-### 4. Training & workshops
+{{< bereich title="The GamesLab platform" emoji="🕹️" farbe="lila" >}}
+Students program with Scratch on our own platform at [gameslab.kidslab.de](https://gameslab.kidslab.de):
 
-On request, we offer training for your staff:
+- **Login with five emojis:** no email address, no real name, no registration
+- **Class management:** create classes, generate logins, unlock units, view projects
+- **Runs in the browser**, nothing to install
+- **Submission to the GamesPreis** directly from the platform
+{{< /bereich >}}
 
-- **Scratch in the classroom** — an introduction to visual programming
-- **Game design as a method** — game development as a classroom project
-- **Using GamesLab Studio** — setting up the platform, creating classes, assigning challenges
+{{< bereich title="Ratings so far" emoji="⭐" farbe="blau" >}}
+From the GamesLab workshops 2024–2026: teachers rate GamesLab **4.51 out of 5**, **72 %** plan to integrate the content into their lessons. Students give **4.03 out of 5**, **59 %** want to develop games themselves afterwards.
+{{< /bereich >}}
 
-## What teachers say
+{{< /mehr-wissen >}}
 
-Teachers rate GamesLab **4.51 out of 5 points**. **72%** plan to integrate the content into their regular lessons.
+## Funding
 
-Students rate it **4.03 out of 5 points** — and **59%** say they want to develop games themselves afterwards.
+![Logo of the Bavarian State Ministry for Digital Affairs](/images/foerderung/bayerisches-staatsministerium-fuer-digitales-logo.jpg)
 
-## Who is GamesLab for?
-
-- **School types:** Mittelschule, Realschule, Gymnasium, FOS/BOS, Wirtschaftsschule
-- **Grades:** 5 to 13
-- **Subjects:** computer science, IT, media education, art, project days
-- **Prior knowledge:** none — neither for students nor teachers
-- **Cost:** none
-
-## How to get started
-
-{{< callout type="warning" title="3 steps to GamesLab" >}}
-**1.** Send us a short email at [gregor@kidslab.de](mailto:gregor@kidslab.de) with your school and grade level
-
-**2.** We'll get back to you within a few days with more info!
-{{< /callout >}}
-
-{{< button href="mailto:gregor@kidslab.de" >}}Inquire now: gregor@kidslab.de{{< /button >}}
-
----
-
+GamesLab 2027 is funded by the **Bavarian State Ministry for Digital Affairs** (Bayerisches Staatsministerium für Digitales).
