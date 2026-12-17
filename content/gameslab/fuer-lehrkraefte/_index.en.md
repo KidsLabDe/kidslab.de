@@ -12,12 +12,13 @@ Any teacher can take part. We train you free of charge at KidsLab, then you run 
 - **Free training** at KidsLab, as official further training via FIBS
 - **You teach the series yourself**, 6–8 double lessons, for all school types
 - **No programming skills needed** – the handbook guides you through eight levels
+- **GamesLab hotline via WhatsApp** – throughout the series, even in the middle of a lesson when something gets stuck
 - **GamesPreis 2027:** submission by 30 June, award ceremony on 15 July at SparksCon
 
 {{< button href="mailto:gameslab@kidslab.de" text="Sign up for a training" />}} Write to [gameslab@kidslab.de](mailto:gameslab@kidslab.de).
 
 {{< callout type="info" >}}
-**Please note:** with this option we don't come to your school – you run the lessons yourself. Mentors in the classroom are only available at our [five pilot schools](/en/gameslab/) in 2027.
+**Please note:** with this option we don't come to your school – you run the lessons yourself, with our hotline to back you up. Mentors in the classroom are only available at our [five pilot schools](/en/gameslab/) in 2027.
 {{< /callout >}}
 
 ## Getting started
@@ -34,7 +35,7 @@ Create your class on the GamesLab platform and generate the emoji logins.
 
 ### Teach the series
 
-With the GamesLab handbook, your class develops its own games in 6–8 double lessons – from the first idea to the finished submission.
+With the GamesLab handbook, your class develops its own games in 6–8 double lessons – from the first idea to the finished submission. If something gets stuck, reach us via the GamesLab WhatsApp hotline.
 
 ### Submit to the GamesPreis
 

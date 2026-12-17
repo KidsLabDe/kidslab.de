@@ -12,12 +12,13 @@ Jede Lehrkraft kann mitmachen. Wir schulen Sie kostenlos im KidsLab, danach setz
 - **Kostenlose Schulung** im KidsLab, als offizielle Fortbildung über FIBS
 - **Umsetzung im eigenen Unterricht**, 6–8 Doppelstunden, für alle Schularten
 - **Keine Programmierkenntnisse nötig** – das Handbuch führt in acht Leveln durch die Reihe
+- **GamesLab-Hotline per WhatsApp** – während der ganzen Reihe, auch mitten in der Stunde, wenn mal etwas klemmt
 - **GamesPreis 2027:** Einreichung bis 30. Juni, Verleihung am 15. Juli auf der SparksCon
 
 {{< button href="mailto:gameslab@kidslab.de" text="Zur Schulung anmelden" />}} Schreiben Sie uns an [gameslab@kidslab.de](mailto:gameslab@kidslab.de).
 
 {{< callout type="info" >}}
-**Wichtig:** Bei dieser Variante kommen wir nicht an Ihre Schule – den Unterricht gestalten Sie selbst. Mentor:innen in der Klasse gibt es 2027 nur an unseren [fünf Pilotschulen](/gameslab/).
+**Wichtig:** Bei dieser Variante kommen wir nicht an Ihre Schule – den Unterricht gestalten Sie selbst, mit unserer Hotline im Rücken. Mentor:innen in der Klasse gibt es 2027 nur an unseren [fünf Pilotschulen](/gameslab/).
 {{< /callout >}}
 
 ## So geht's los
@@ -34,7 +35,7 @@ Auf der GamesLab-Plattform legen Sie Ihre Klasse an und erzeugen die Emoji-Login
 
 ### Unterrichtsreihe durchführen
 
-Mit dem GamesLab-Handbuch entwickelt Ihre Klasse in 6–8 Doppelstunden eigene Spiele – von der Spielidee bis zur fertigen Einreichung.
+Mit dem GamesLab-Handbuch entwickelt Ihre Klasse in 6–8 Doppelstunden eigene Spiele – von der Spielidee bis zur fertigen Einreichung. Wenn etwas klemmt, erreichen Sie uns über die GamesLab-Hotline per WhatsApp.
 
 ### Beim GamesPreis einreichen
 
