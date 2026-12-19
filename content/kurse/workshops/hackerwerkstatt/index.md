@@ -10,21 +10,14 @@ preis: "120,00 €"
 dauer: "2 Stunden"
 ort: "KidsLab"
 ab_18: false
-archiviert: false
-naechster_termin: "2026-12-18"
-letzter_termin: "2026-12-11"
+archiviert: true
+naechster_termin: null
+letzter_termin: "2026-12-18"
 image: "hackerwerkstatt-workshop-kinder-augsburg.webp"
 images: ["hackerwerkstatt-workshop-kinder-augsburg.webp"]
-termine:
-  - art: "series"
-    titel: "RoboBuddy"
-    preis: "120,00 €"
-    frei: false
-    daten:
-      - datum: "2026-12-18"
-        start: "15:00"
-        ende: "16:30"
-        ort: "KidsLab"
+sidebar:
+  exclude: true
+termine: []
 ---
 
 <!-- mentiplanner:start – wird automatisch überschrieben, Änderungen in MentiPlanner machen -->
