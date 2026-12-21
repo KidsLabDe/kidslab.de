@@ -45,9 +45,9 @@ Pixel meets Paper ist ein gemeinsames Projekt der [Stadtbücherei Augsburg](http
 In den Faschingsferien 2026 fand die erste Projektwoche im GamesLab in der Augsburger Innenstadt statt. Die Kinder haben einen Dschungel, das alte Rom mit Kolosseum, ein griechisches Dorf und ein Schloss mit großer Halle gebaut und alles zum Abschluss vor vollem Haus präsentiert.
 
 {{< gallery cols="3" >}}
-![Präsentation der Minecraft-Welt auf dem großen Bildschirm im GamesLab](pixel-meets-paper-kinder-praesentieren-minecraft-welt-familien.jpg)
 ![Plakat der Kinder zu ihrer Dschungel- und Rom-Welt in Minecraft](pixel-meets-paper-plakat-dschungel-rom-kolosseum-minecraft.jpg)
 ![Plakat der Kinder zu ihrem griechischen Dorf in Minecraft](pixel-meets-paper-plakat-griechisches-dorf-minecraft.jpg)
+![Plakat zum Minecraft-Schloss mit großer Halle, Keller und Zauberschach](pixel-meets-paper-plakat-schloss-grosse-halle-minecraft.jpg)
 {{< /gallery >}}
 
 {{< button href="/blog/pixel-meets-paper/" text="Zum Rückblick mit allen Bildern" style="secondary" />}}

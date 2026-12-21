@@ -31,10 +31,6 @@ Bevor gebaut wurde, ging es in die Stadtbücherei: Wie sah das Kolosseum wirklic
 
 Zum Abschluss haben die Kinder ihre Welt im GamesLab vorgestellt, mit Plakaten an den Wänden und der Minecraft-Welt auf dem großen Bildschirm. Familien, Freunde und Gäste waren gekommen, und der Raum war richtig voll.
 
-{{< gallery cols="1" maxwidth="1000" >}}
-![Präsentation der Minecraft-Welt auf dem großen Bildschirm im GamesLab](pixel-meets-paper-kinder-praesentieren-minecraft-welt-familien.jpg)
-{{< /gallery >}}
-
 ## Danke!
 
 Pixel meets Paper ist ein gemeinsames Projekt der Stadtbücherei Augsburg, der Fachstelle Medienpädagogik der Stadt Augsburg und des KidsLab, gefördert im Programm „Kultur macht stark. Bündnisse für Bildung“. Danke an alle Kinder, Eltern, Helferinnen und Helfer, die die Woche möglich gemacht haben!
