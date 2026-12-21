@@ -12,7 +12,7 @@ aliases:
 
 ## Pixel meets Paper 2027
 
-- **Wann:** Montag, 8. bis Freitag, 12. Februar 2027 (Faschingsferien)
+- **Wann:** Montag, 8. bis Freitag, 12. Februar 2027 (Faschingsferien), Mo.–Do. 10 bis 17 Uhr und Fr. 12 bis 18 Uhr
 - **Wo:** Abenteuerspielplatz (ASP) Hammerschmiede, Neuburger Straße 299, 86169 Augsburg
 - **Für wen:** Kinder von 8 bis 12 Jahren, Vorkenntnisse sind nicht nötig
 - **Kosten:** kostenlos, die Plätze sind begrenzt
