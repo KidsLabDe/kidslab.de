@@ -1,40 +1,44 @@
 ---
-title: "Pixel meets Paper – Kreative Minecraft-Projektwoche in den Faschingsferien 2026"
-date: "2026-01-15"
+title: "Pixel meets Paper 2026 – Rückblick auf die Minecraft-Projektwoche"
+date: "2026-02-23"
+lastmod: "2026-12-21"
 tags:
   - "Minecraft"
-description: |
-  In den Faschingsferien 2026 erwartet euch ein ganz besonderes Projekt: Bei "Pixel meets Paper" tauchen Kinder von 8 bis 12 Jahren in spannende Welten ein – erst in Büchern, dann in Minecraft!Was...
+description: "Rückblick auf Pixel meets Paper 2026: In den Faschingsferien haben Kinder von 8 bis 12 Jahren im GamesLab Augsburg recherchiert und daraus einen Dschungel, das alte Rom, ein griechisches Dorf und ein Schloss in Minecraft gebaut."
 slug: "pixel-meets-paper"
 ---
 
-<div style="background: linear-gradient(135deg, #0F7AE5 0%, #0952A5 50%, #06D6A0 100%); border-radius: 16px; padding: 32px; margin-bottom: 24px; text-align: center; position: relative; overflow: hidden;">
-  <div style="position: absolute; top: -15px; right: -15px; width: 80px; height: 80px; background: rgba(255,255,255,0.1); border-radius: 50%;"></div>
-  <h2 style="color: white; font-size: 1.8rem; margin: 0 0 8px 0; text-shadow: 1px 1px 3px rgba(0,0,0,0.3);">Pixel meets Paper</h2>
-  <p style="color: rgba(255,255,255,0.9); font-size: 1.1rem; margin: 0;">Deine Story, deine Welt!</p>
-</div>
+{{< callout type="info" >}}
+**Pixel meets Paper geht weiter!** Vom 8. bis 12. Februar 2027 findet die nächste Projektwoche am Abenteuerspielplatz Hammerschmiede statt, wieder kostenlos für Kinder von 8 bis 12 Jahren. [Alle Infos und Anmeldung](/projekte/pixel-meets-paper/)
+{{< /callout >}}
 
-<p>In den <strong>Faschingsferien 2026</strong> erwartet euch ein ganz besonderes Projekt: Bei "Pixel meets Paper" tauchen Kinder von 8 bis 12 Jahren in spannende Welten ein – erst in Büchern, dann in Minecraft!</p><h3>Was passiert?</h3><p>Gemeinsam wählen die Teilnehmenden ein Thema – vielleicht die Tiefsee, das Mittelalter oder die Arktis? Dann wird recherchiert: Wie sieht es dort wirklich aus? Und schließlich bauen alle zusammen eine riesige Minecraft-Welt, die am Ende der Woche den Familien präsentiert wird.</p>
+In den Faschingsferien 2026 hieß es im GamesLab in der Augsburger Innenstadt eine Woche lang: erst lesen, dann bauen. Bei **Pixel meets Paper** haben Kinder von 8 bis 12 Jahren zu selbst gewählten Themen recherchiert und daraus gemeinsam eine Minecraft-Welt gestaltet.
 
-<div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin: 24px 0;">
-  <div style="background: linear-gradient(135deg, #0F7AE5 0%, #7C3AED 100%); border-radius: 10px; padding: 16px; text-align: center; color: white;">
-    <div style="font-size: 1.5rem;">&#128197;</div>
-    <div style="font-weight: bold;">16.–20. Feb 2026</div>
-  </div>
-  <div style="background: linear-gradient(135deg, #FF6B35 0%, #E11D48 100%); border-radius: 10px; padding: 16px; text-align: center; color: white;">
-    <div style="font-size: 1.5rem;">&#128205;</div>
-    <div style="font-weight: bold;">GamesLab Augsburg</div>
-  </div>
-  <div style="background: linear-gradient(135deg, #06D6A0 0%, #0F7AE5 100%); border-radius: 10px; padding: 16px; text-align: center; color: white;">
-    <div style="font-size: 1.5rem;">&#128103;</div>
-    <div style="font-weight: bold;">8–12 Jahre</div>
-  </div>
-  <div style="background: linear-gradient(135deg, #06D6A0 0%, #059669 100%); border-radius: 10px; padding: 16px; text-align: center; color: white;">
-    <div style="font-size: 1.5rem;">&#127873;</div>
-    <div style="font-weight: bold;">Kostenlos!</div>
-  </div>
-</div>
+## Von der Bücherei in die Minecraft-Welt
 
-<p>Vorkenntnisse sind nicht nötig – wir zeigen euch alles! Das Projekt wird gefördert durch "Kultur macht stark" vom Bundesministerium für Bildung und Forschung.</p><h3>Anmeldung</h3><p>Leider sind alle Plätze schon vergeben und es ist keine Anmeldung mehr möglich!</p>
+Am Anfang stand die Frage: Welche Welt wollen wir bauen? Herausgekommen sind gleich mehrere Themen: ein Dschungel, das alte Rom mit Kolosseum und Stadtplan, ein griechisches Dorf und ein Schloss mit großer Halle, Kellergewölbe und Zauberschach-Brett.
 
-{{< button href="/projekte/pixel-meets-paper/" >}}Mehr Infos zum Projekt{{< /button >}}
+Bevor gebaut wurde, ging es in die Stadtbücherei: Wie sah das Kolosseum wirklich aus? Wie haben die Menschen im alten Griechenland gewohnt? Was wächst im Dschungel? Aus den Antworten wurden Skizzen und Pläne, und daraus Gebäude, Landschaften und ganze Dörfer in Minecraft.
+
+{{< gallery cols="2" >}}
+![Plakat der Kinder zu ihrer Dschungel- und Rom-Welt in Minecraft mit Kolosseum und Stadtplan](pixel-meets-paper-plakat-dschungel-rom-kolosseum-minecraft.jpg)
+![Plakat der Kinder zu ihrem griechischen Dorf in Minecraft](pixel-meets-paper-plakat-griechisches-dorf-minecraft.jpg)
+![Plakat zum Minecraft-Schloss mit großer Halle, Keller und Zauberschach](pixel-meets-paper-plakat-schloss-grosse-halle-minecraft.jpg)
+![Kinderzeichnung zur Planung der Minecraft-Welt](pixel-meets-paper-kinderzeichnung-planung-minecraft-welt.jpg)
+{{< /gallery >}}
+
+## Die große Präsentation
+
+Zum Abschluss haben die Kinder ihre Welt im GamesLab vorgestellt, mit Plakaten an den Wänden und der Minecraft-Welt auf dem großen Bildschirm. Familien, Freunde und Gäste waren gekommen, und der Raum war richtig voll.
+
+{{< gallery cols="1" maxwidth="1000" >}}
+![Präsentation der Minecraft-Welt auf dem großen Bildschirm im GamesLab](pixel-meets-paper-kinder-praesentieren-minecraft-welt-familien.jpg)
+{{< /gallery >}}
+
+## Danke!
+
+Pixel meets Paper ist ein gemeinsames Projekt der Stadtbücherei Augsburg, der Fachstelle Medienpädagogik der Stadt Augsburg und des KidsLab, gefördert im Programm „Kultur macht stark. Bündnisse für Bildung“. Danke an alle Kinder, Eltern, Helferinnen und Helfer, die die Woche möglich gemacht haben!
+
+Fragen zum Projekt? Schreib uns an [team@kidslab.de](mailto:team@kidslab.de).
+
+{{< button href="/projekte/pixel-meets-paper/" text="Pixel meets Paper 2027: Infos und Anmeldung" />}}
